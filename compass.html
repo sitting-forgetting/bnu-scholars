@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <link rel="icon" href="favicon.svg?v=2" type="image/svg+xml">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>学术兴趣测试 · 京师学林</title>
+<title>学术方向探索 · 京师学林</title>
 <link rel="stylesheet" href="css/shared.css">
 <style>
   /* ---- 卷首 ---- */
@@ -27,6 +27,15 @@
     letter-spacing: .4px; margin-top: 16px;
   }
   .cp-meta i { font-style: normal; color: var(--faint); padding: 0 6px; }
+  .cp-disclaimer {
+    margin: 0 0 18px; padding: 10px 14px;
+    border-left: 3px solid var(--accent); background: var(--accent-wash);
+    font-family: var(--f-sans); font-size: 12px; line-height: 1.7; color: var(--ink-2);
+  }
+  .cp-master-note {
+    margin: 8px 0 0; font-family: var(--f-sans); font-size: 11px;
+    line-height: 1.7; color: var(--muted);
+  }
   .cp-compass { width: 220px; height: 220px; justify-self: end; }
   .cp-compass .needle {
     transform-origin: 100px 100px;
@@ -126,9 +135,11 @@
     filter: drop-shadow(0 0 18px rgba(190,212,255,.55));
     animation: cpBadgePop .7s var(--ease) .15s both;
   }
-  .cp-master-uni { position: absolute; z-index: 5; left: 4%; top: 5.5%; animation: cpFadeLeft .6s var(--ease) .35s both; }
-  .cp-master-uni .cn { font-size: max(3.9cqw, 17px); letter-spacing: .5cqw; font-weight: 700; line-height: 1.3; }
-  .cp-master-uni .en { font-family: var(--f-sans); font-size: max(1.15cqw, 10px); letter-spacing: .12cqw; color: rgba(255,255,255,.72); margin-top: .3cqw; }
+  .cp-master-logo {
+    position: absolute; z-index: 5; left: 4%; top: 5.2%;
+    width: 28%; height: auto; display: block;
+    animation: cpFadeLeft .6s var(--ease) .35s both;
+  }
   .cp-master-fig {
     position: absolute; z-index: 4; left: 5%; bottom: 0; height: 90%;
     display: flex; align-items: flex-end;
@@ -269,6 +280,33 @@
   }
   .cp-bar .track { display: block; height: 5px; background: var(--line-soft); overflow: hidden; }
   .cp-bar .fill { display: block; height: 100%; transition: width .7s var(--ease); }
+  .cp-why {
+    margin-top: 22px; padding: 18px 20px; border: 1px solid var(--line-soft);
+    background: color-mix(in srgb, var(--paper) 92%, var(--accent-wash));
+  }
+  .cp-why h3 {
+    font-family: var(--f-sans); font-size: 10.5px; letter-spacing: 2px;
+    color: var(--gold-deep); margin: 0 0 12px; font-weight: 700;
+  }
+  .cp-why ol { margin: 0; padding: 0; list-style: none; counter-reset: cpwhy; }
+  .cp-why li {
+    position: relative; padding: 10px 0 10px 42px; border-top: 1px dotted var(--line);
+    counter-increment: cpwhy;
+  }
+  .cp-why li:first-child { border-top: 0; padding-top: 0; }
+  .cp-why li::before {
+    content: counter(cpwhy); position: absolute; left: 0; top: 10px;
+    width: 26px; height: 26px; border: 1px solid var(--line-strong); border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    font-family: var(--f-sans); font-size: 11px; color: var(--gold-deep);
+  }
+  .cp-why li:first-child::before { top: 0; }
+  .cp-why .cp-why-key {
+    font-family: var(--f-sans); font-size: 10.5px; color: var(--muted); letter-spacing: .3px;
+  }
+  .cp-why .cp-why-choice { margin: 4px 0 2px; font-size: 14px; line-height: 1.7; color: var(--ink); font-weight: 700; }
+  .cp-why .cp-why-note { margin: 0; font-size: 12px; line-height: 1.75; color: var(--muted); }
+  .cp-why > p { margin: 10px 0 0; font-family: var(--f-sans); font-size: 10.5px; line-height: 1.7; color: var(--faint); }
   .cp-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 24px; }
   .cp-fine {
     font-size: 11.5px; line-height: 1.95; color: var(--muted);
@@ -302,13 +340,14 @@
     .cp-opt { font-size: 14px; padding: 13px 6px; }
     .cp-result h2 { font-size: 30px; }
     .cp-bar { grid-template-columns: 104px minmax(0, 1fr); gap: 8px; font-size: 11.5px; }
+    .cp-why { padding: 16px 14px; }
+    .cp-why li { padding-left: 36px; }
     .cp-actions .cp-btn { flex: 1 1 auto; text-align: center; }
     /* 窄屏改竖向构图：校徽与三角顶点保持在同一高度比例上 */
     .cp-master { aspect-ratio: 10 / 11; }
     .cp-master-badge { top: 14.7%; width: 14%; }
     .cp-ring { top: calc(14.7% + 7cqw); width: 14%; }
-    .cp-master-uni { top: 4.5%; }
-    .cp-master-uni .en { display: none; }
+    .cp-master-logo { top: 4.2%; width: 36%; }
     .cp-quote-box { top: 30%; width: 37%; }
     .cp-quote { font-size: 12px; line-height: 1.7; }
     .cp-quote-by { display: none; }
@@ -320,7 +359,7 @@
   @media (prefers-reduced-motion: reduce) {
     .cp-compass .needle, .cp-bar .fill, .cp-progress i { transition: none; }
     .cp-master, .cp-master-photo, .cp-master-tri line, .cp-ring, .cp-master-badge,
-    .cp-master-uni, .cp-master-fig, .cp-master-name, .cp-master-role,
+    .cp-master-logo, .cp-master-fig, .cp-master-name, .cp-master-role,
     .cp-quote-box, .cp-master-motto .lb, .cp-master-motto .ln { animation: none; }
     .cp-master-tri line { stroke-dashoffset: 0; }
     .cp-ring { display: none; }
@@ -333,10 +372,10 @@
 
   <section class="cp-hero">
     <div>
-      <div class="eyebrow">学术兴趣测试 · 十二题</div>
+      <div class="eyebrow">学术方向探索 · 十二题</div>
       <h1>如果我在师大中文系……</h1>
-      <p class="cp-lede">学术兴趣小测试，仅供参考。</p>
-      <p class="cp-meta">约 3 分钟<i>·</i>12 题<i>·</i>结果可存图<i>·</i>不采集任何个人信息</p>
+      <p class="cp-lede">课程自制的小测试：用十二个具体选择，看你更容易被哪类学术或实践工作吸引。非心理测量，不代表能力、水平或专业分流结论；十个方向也不排学科等级。</p>
+      <p class="cp-meta">约 3 分钟<i>·</i>12 题<i>·</i>结果可存图<i>·</i>答案仅存本机</p>
     </div>
     <svg class="cp-compass" viewBox="0 0 200 200" aria-hidden="true" focusable="false">
       <circle cx="100" cy="100" r="86" fill="none" stroke="var(--line)"/>
@@ -406,7 +445,7 @@
       tags: ["唐宋文学", "明清小说", "诗文批评", "文献"],
       people: ["bnu-054", "bnu-189", "bnu-055"],
       master: { name: "顾随", img: "assets/portraits/m010.jpg", cut: "assets/portraits/cut/m010.png",
-        years: "1897—1960", role: "曾任辅仁大学（今北京师范大学）中文系系主任", raw: false,
+        years: "1897—1960", role: "辅仁大学中文系教授（辅仁大学后并入北京师范大学）", raw: false,
         quote: "不要留恋过去，虽然过去确可留恋；不要希冀将来，虽然将来确可希冀。我们要努力现在。",
         src: "评晏殊《浣溪沙》语，据顾之京《我的父亲顾随》" },
     },
@@ -462,7 +501,7 @@
     },
     wx: {
       name: "文献学", disc: "文献学", color: "#8a6d3b", angle: 252,
-      desc: "从版本、目录、校勘、辑佚入手，先把材料弄对，再谈解释。库内可见启功→李山的博士师承，这条学问从这里生根。",
+      desc: "从版本、目录、校勘、辑佚入手，先把材料弄对，再谈解释。库内可见启功→李山的博士师承，这是一条可以继续追索的文献学脉络。",
       tags: ["版本", "目录", "校勘", "古籍整理"],
       people: ["bnu-086", "bnu-088", "bnu-089"],
       master: { name: "余嘉锡", img: "assets/portraits/extra/yujiaxi.png", cut: null,
@@ -500,7 +539,7 @@
         { t: "查版本、递藏、避讳字，先弄清它从哪来、被谁改过", d: "wx", s: "hy", n: "版本、递藏、避讳，是文献学判断「这份材料可不可信」的起点。" },
         { t: "通读一遍，把它放回唐宋诗文的地图里", d: "gd", s: "wx", n: "把作品放回文学史坐标，是古代文学最基本的读法。" },
         { t: "挑出俗字、异体字和音注，看语言怎么变", d: "hy", s: "yy", n: "从字词和音注入手，是汉语言文字学的看家功夫。" },
-        { t: "看后人怎么引用、重印、改编它", d: "xd", s: "bj", n: "关心后世的引用与改编，问题就落到了现当代的接受史。" },
+        { t: "追踪它后世的阅读、重印与改编", d: "bj", s: "wx", n: "追踪古书的后世阅读与改编，可进入接受史与跨传统比较，也接近文献史。" },
       ],
     },
     {
@@ -508,8 +547,8 @@
       opts: [
         { t: "它合不合语法？换个人说还成立吗？", d: "yy", s: "hy", n: "先检验语法合法性，是语言学式的提问。" },
         { t: "它美在哪？这个比喻为什么让人心里一动？", d: "wy", s: "bj", n: "先问「为什么动人」，是文艺学的入口。" },
-        { t: "它在原书上下文里什么意思？历代注家怎么解？", d: "gd", s: "wx", n: "先回到原书与历代注家，是古代文学的读法。" },
-        { t: "谁说的、说给谁听、在什么场合说的？", d: "ms", s: "gd", n: "先问场合、听众与讲述人，是民俗学的田野敏感。" },
+        { t: "它在原书上下文里什么意思？历代注家怎么解？", d: "wx", s: "gd", n: "核对原书与历代注家，是文献学的基本训练，也通向古代文学。" },
+        { t: "谁说的、说给谁听、在什么场合说的？", d: "ms", s: "yy", n: "从讲述人、听众与场合入手，既接近口头传统研究，也接近语用学。" },
       ],
     },
     {
@@ -517,14 +556,14 @@
       opts: [
         { t: "录一位老人把同一个故事讲三遍，比较不同讲述人的版本", d: "ms", s: "yy", n: "比较不同讲述人的版本，是民间文学的口述传统研究。" },
         { t: "去一个方言点记音，整理声韵调系统", d: "yy", s: "hy", n: "记音、归纳音系，是方言与历史语言学的田野。" },
-        { t: "找作家手稿、书信、日记，还原写作现场", d: "xd", s: "hy", n: "手稿、书信、日记，是现当代文学研究的一手材料。" },
+        { t: "找作家手稿、书信、日记，还原写作现场", d: "xd", s: "wx", n: "手稿、书信与日记是现当代文学的一手材料，整理时也需要文献学方法。" },
         { t: "访书院祠堂、抄碑刻，做考订", d: "wx", s: "ms", n: "碑刻与祠堂，是文献学在地面上的档案。" },
       ],
     },
     {
       q: "你更愿意把时间花在——",
       opts: [
-        { t: "一个字一个字校勘，最后写一条扎实的校记", d: "hy", s: "wx", n: "逐字校勘，是文献学也是汉语史的基本功。" },
+        { t: "把异文、音注和字义串起来，判断哪个字更合适", d: "hy", s: "wx", n: "结合异文、音注和字义作判断，是汉语言文字学与文献学的交汇。" },
         { t: "自己动手写，哪怕先写坏几篇", d: "cy", s: "xd", n: "自己动手写，是创意写作的起点。" },
         { t: "建一个可复用的语料库或工具，让研究更快", d: "yy", s: "hy", n: "建语料库与工具，是语言学的工程化路径。" },
         { t: "写一篇评论，把当下现象讲清楚", d: "xd", s: "cy", n: "写当下评论，是现当代文学的公共面向。" },
@@ -543,7 +582,7 @@
       q: "面对「文学是什么」，你更认同——",
       opts: [
         { t: "文学是语言的艺术，得从语言形式本身入手", d: "wy", s: "hy", n: "从语言形式入手，是文艺学的形式主义传统。" },
-        { t: "文学是历史中的行动，要放回现场看它怎么发生", d: "xd", s: "yw", n: "把文学放回历史现场，是现当代文学史的做法。" },
+        { t: "文学是历史中的行动，要放回现场看它怎么发生", d: "xd", s: "gd", n: "把文学放回历史现场，是文学史研究的基本读法。" },
         { t: "文学在世界中流通，必须跨语言比较", d: "bj", s: "wy", n: "跨语言流通，是比较文学的视野。" },
         { t: "文学首先是一种写作实践，我也想写", d: "cy", s: "xd", n: "把写作当作实践，是创意写作的立场。" },
       ],
@@ -552,7 +591,7 @@
       q: "系里让你参与一个中学语文教研项目，你最想负责——",
       opts: [
         { t: "设计整本书阅读课程，跟踪学生一学期的变化", d: "yw", s: "xd", n: "课程与学习追踪，是语文教育的核心工作。" },
-        { t: "编选注本与拓展阅读，把版本和注释做准", d: "wx", s: "yw", n: "注本与拓展阅读，靠的是文献学功底。" },
+        { t: "编选注本与拓展阅读，把版本和注释做准", d: "gd", s: "wx", n: "编选与注释古籍，属于古代文学实践，也需要版本与文献功夫。" },
         { t: "研究学生怎么写作文、语言能力怎么发展", d: "yy", s: "yw", n: "作文与语言发展，是语言学在课堂里的应用。" },
         { t: "带学生做戏剧、朗诵、创意写作", d: "cy", s: "yw", n: "戏剧、朗诵、写作工作坊，是创意写作进课堂。" },
       ],
@@ -580,32 +619,37 @@
       opts: [
         { t: "先编目、辨版本、查往来书信", d: "wx", s: "hy", n: "编目、辨版本、查书信，是文献学的第一步。" },
         { t: "先读内容，判断它在学术史上的位置", d: "gd", s: "wx", n: "判断学术史位置，是古代文学史的训练。" },
-        { t: "先辨认字迹、术语和修改痕迹", d: "hy", s: "ms", n: "辨字迹与修改痕迹，是汉语言文字学的细读。" },
-        { t: "先联系家属做口述史，保存记忆", d: "ms", s: "cy", n: "口述史与记忆保存，是民俗学的田野伦理。" },
+        { t: "先辨认字迹、术语和修改痕迹", d: "hy", s: "wx", n: "辨认字迹、术语与修改痕迹，是古文字识读与文献整理的交汇。" },
+        { t: "先联系家属做口述史，保存记忆", d: "ms", s: "xd", n: "口述史保存亲历者的记忆，可与民俗学、现代文学史料研究交叉。" },
       ],
     },
     {
       q: "你要报一个课题，最想选——",
       opts: [
-        { t: "一个理论概念在中国语境中的旅行", d: "bj", s: "cy", n: "概念旅行，是比较文学与理论的关键词。" },
+        { t: "一个理论概念在中国语境中的旅行", d: "bj", s: "wy", n: "概念在不同文化与理论传统中的旅行，是比较文学与文艺学的交叉题。" },
         { t: "一种语言现象在全国方言点的分布", d: "yy", s: "hy", n: "方言分布，是语言地理学的问题。" },
         { t: "一位作家的全集编年与佚文辑考", d: "xd", s: "gd", n: "全集编年与佚文，是现当代文学的史料工作。" },
-        { t: "一部经典在历代注本中的解释变化", d: "gd", s: "wx", n: "历代注本，是文献学与解释史的交汇。" },
+        { t: "一部经典在历代注本中的解释变化", d: "wx", s: "gd", n: "整理历代注本并追踪解释变化，是文献学与解释史的交汇。" },
       ],
     },
     {
       q: "你最不能忍受哪种错误？",
       opts: [
-        { t: "引文没核对版本，转引二手", d: "wx", s: "yy", n: "版本与转引，是文献学最不能让步的地方。" },
+        { t: "引文有歧义，却直接照抄别人的解释", d: "hy", s: "wx", n: "从字词、语法与上下文消解歧义，是汉语言文字学的基本训练。" },
         { t: "把一篇课文讲得学生听不懂", d: "yw", s: "xd", n: "学生听不懂，是语文教育要负责的效果。" },
         { t: "用理论硬套作品，过度解释", d: "wy", s: "bj", n: "理论硬套，是文艺学最警惕的过度解释。" },
-        { t: "把后代观念安到古人头上", d: "gd", s: "yw", n: "时代错置，是古代文学最基本的戒律。" },
+        { t: "把后代观念安到古人头上", d: "gd", s: "wy", n: "避免时代错置，是历史意识与文学研究的基本功。" },
       ],
     },
   ];
 
   const ORDER = Object.keys(DIRS);
   const TOTAL = QUESTIONS.length;
+  // 每个方向在本题库中逐题取其可得最高分，避免出现次数不同造成机会偏差。
+  const MAX_SCORE = Object.fromEntries(ORDER.map(k => [k, QUESTIONS.reduce((sum, q) => {
+    const best = Math.max(...q.opts.map(o => (o.d === k ? 3 : 0) + (o.s === k ? 1 : 0)));
+    return sum + best;
+  }, 0)]));
 
   const state = { i: 0, answers: new Array(TOTAL).fill(null) };
 
@@ -632,17 +676,38 @@
   }
 
   function rank() {
-    const score = {}, pri = {};
-    ORDER.forEach(k => { score[k] = 0; pri[k] = 0; });
+    const score = {};
+    ORDER.forEach(k => { score[k] = 0; });
     state.answers.forEach((v, i) => {
       if (v === null) return;
       const o = QUESTIONS[i].opts[v];
       if (!o) return;
-      score[o.d] += 3; pri[o.d] += 1;
+      score[o.d] += 3;
       if (o.s && o.s !== o.d) score[o.s] += 1;
     });
-    return ORDER.map(k => ({ k, score: score[k], pri: pri[k] }))
-      .sort((a, b) => b.score - a.score || b.pri - a.pri || ORDER.indexOf(a.k) - ORDER.indexOf(b.k));
+    return ORDER.map(k => ({
+      k, score: score[k], max: MAX_SCORE[k],
+      index: MAX_SCORE[k] ? score[k] / MAX_SCORE[k] * 100 : 0,
+    })).sort((a, b) => b.index - a.index || b.score - a.score || ORDER.indexOf(a.k) - ORDER.indexOf(b.k));
+  }
+
+  function contributions(k) {
+    return state.answers.map((v, i) => {
+      const o = QUESTIONS[i] && QUESTIONS[i].opts[v];
+      if (!o) return null;
+      const points = (o.d === k ? 3 : 0) + (o.s === k ? 1 : 0);
+      return points ? { i, o, points } : null;
+    }).filter(Boolean).sort((a, b) => b.points - a.points || a.i - b.i).slice(0, 3);
+  }
+
+  function summarize(r) {
+    const top = r[0], second = r[1];
+    const gap = Math.abs(top.index - second.index);
+    const tie = gap < 0.01 && top.score === second.score;
+    if (tie) return { tie, gap, text: `与「${DIRS[second.k].name}」并列；两个方向在你这里同样成立。` };
+    if (gap < 0.01) return { tie, gap, text: `与「${DIRS[second.k].name}」折算后同分，原始累计分略有不同。` };
+    if (gap <= 8) return { tie, gap, text: `次近：${DIRS[second.k].name}，折算倾向只差 ${Math.round(gap)} 点。` };
+    return { tie, gap, text: `另一条可能的路：${DIRS[second.k].name}。` };
   }
 
   function dirCount(k) {
@@ -729,17 +794,11 @@
 
   function renderResult(focus) {
     const r = rank();
-    const top = r[0], second = r[1];
-    const D = DIRS[top.k], S = DIRS[second.k];
-    const tie = top.score === second.score && top.pri === second.pri;
-    const gap = top.score - second.score;
-    const sub = tie
-      ? `与「${S.name}」并列；两个方向在你这里同样成立。`
-      : (gap === 0
-        ? `与「${S.name}」几乎并列；总分相同，主选分布略有不同。`
-        : (gap <= 2
-          ? `次近：${S.name}，两者只差 ${gap} 分。`
-          : `另一条可能的路：${S.name}。`));
+    const top = r[0];
+    const D = DIRS[top.k];
+    const summary = summarize(r);
+    const sub = summary.text;
+    const why = contributions(top.k);
 
     const edge = findEdge(top.k);
     const cross = edge && edge.a.discipline && edge.b.discipline && edge.a.discipline !== edge.b.discipline;
@@ -756,9 +815,10 @@
 
     stage.innerHTML = `
       <div class="cp-result">
+        <p class="cp-disclaimer">课程自制方向探索 · 非心理测量 · 不代表能力、专业水平或专业分流结论</p>
         <div class="cp-result-head">
           <div>
-            <div class="eyebrow">你的学脉偏向</div>
+            <div class="eyebrow">你当前偏好的方向</div>
             <h2>${D.name}</h2>
             <p class="cp-sub">${sub}</p>
           </div>
@@ -784,7 +844,7 @@
           </svg>
           <span class="cp-ring" aria-hidden="true"></span>
           <img class="cp-master-badge" src="assets/bnu_emblem.png" alt="北京师范大学校徽" loading="lazy">
-          <div class="cp-master-uni"><div class="cn">北京师范大学</div><div class="en">BEIJING NORMAL UNIVERSITY</div></div>
+          <img class="cp-master-logo" src="assets/bnu_logo_wordmark.png" alt="北京师范大学" loading="lazy">
           <span class="cp-master-fig${D.master.living ? " is-living" : ""}" style="${D.master.figStyle || ""}"><img class="cp-master-img" src="${D.master.cut || D.master.img}" alt="${D.master.name}肖像" loading="lazy"></span>
           <div class="cp-master-id">
             <div class="cp-master-name">${D.master.name}<span class="yr">${D.master.years}</span></div>
@@ -799,15 +859,16 @@
             <div class="ln">学为人师</div>
             <div class="ln">行为世范</div>
           </div>
-        </figure>` : ""}
+        </figure>
+        <p class="cp-master-note">人物卡是方向相关的学术精神示例，不表示严格的学科归属、官方推荐或你的师承关系。</p>` : ""}
 
         <div class="cp-grid">
           <section class="cp-panel">
-            <h3>本专业学者（部分）</h3>
+            <h3>本方向在库学者（部分）</h3>
             ${D.people.map(scholarRow).join("")}
           </section>
           <section class="cp-panel">
-            <h3>本专业学者谱系（部分）</h3>
+            <h3>本方向师承线索（部分）</h3>
             ${edgeHtml}
           </section>
         </div>
@@ -816,9 +877,22 @@
           ${r.slice(0, 4).map((x, i) => `
             <div class="cp-bar">
               <span>${DIRS[x.k].name}</span>
-              <span class="track"><span class="fill" style="width:${Math.max(4, Math.round(x.score / r[0].score * 100))}%;background:${DIRS[x.k].color}"></span></span>
+              <span class="track"><span class="fill" style="width:${Math.max(4, Math.round(x.index))}%;background:${DIRS[x.k].color}"></span></span>
             </div>`).join("")}
         </div>
+
+        <section class="cp-why" aria-labelledby="cp-why-title">
+          <h3 id="cp-why-title">你为什么得到这个方向</h3>
+          <ol>
+            ${why.map(x => `
+              <li>
+                <div class="cp-why-key">第 ${x.i + 1} 题 · ${DIRS[top.k].name} +${x.points}</div>
+                <p class="cp-why-choice">${BNU.esc(x.o.t)}</p>
+                <p class="cp-why-note">${BNU.esc(x.o.n)}</p>
+              </li>`).join("")}
+          </ol>
+          <p>这里列出对首选方向贡献最大的三次选择；其他选择也可能为邻近方向加分。</p>
+        </section>
 
         <div class="cp-actions">
           <button class="cp-btn primary" type="button" id="cp-save">保存结果卡</button>
@@ -827,7 +901,7 @@
         </div>
 
         <p class="cp-fine">
-          结果只由这 12 道题的选择累加而来：主选记 3 分，邻近方向记 1 分；条形只表示相对倾向，不是百分比，也不代表能力或水平。推荐仅基于库内 ${coveredCount()} 位有学科归属的学者，外源导师与未标学科者不计入。这是一个兴趣索引，不构成专业分流建议。先贤影像引自文学院官网「先贤名师」等栏目及维基共享资源（公有领域），校徽与校园照片引自北师大官网及英文官网；人物剪影系对原影像做背景分离（非生成、不修图），仅作人物见证，不作师承证据；名言与身份出处随人物标注。
+          结果由这 12 道题累加而来：主选记 3 分，邻近方向记 1 分；再按各方向在本题库中的逐题最高可得分折算为 0—100 的相对倾向指数，以校正出现机会差异。指数不是能力百分比；折算后同分时先比较原始累计分，仍相同则并列。十个方向中，创意写作与语文教育偏实践，其余偏学术研究，不构成学科等级。推荐仅基于库内 ${coveredCount()} 位有学科归属的学者，外源导师与未标学科者不计入。人物卡是方向相关的学术精神示例，不是严格的学科归属、官方推荐或师承结论。人物影像引自文学院官网「先贤名师」等栏目及维基共享资源（公有领域），校徽与校园照片引自北师大官网及英文官网；人物剪影系对原影像做背景分离（非生成、不修图），不作师承证据；名言与身份出处随人物标注。
         </p>
       </div>`;
 
@@ -925,30 +999,30 @@
     x.strokeStyle = "#dcded7"; x.lineWidth = 1; x.strokeRect(36.5, 36.5, 1007, 1367);
 
     x.fillStyle = "#171916"; x.font = `700 38px ${serif}`; x.fillText("京师学林", 96, 128);
-    x.fillStyle = "#6d726a"; x.font = `22px ${sans}`; x.fillText("学术兴趣测试 · 十二题", 96, 168);
+    x.fillStyle = "#6d726a"; x.font = `22px ${sans}`; x.fillText("学术方向探索 · 十二题", 96, 168);
     x.textAlign = "right"; x.fillText("BNU SCHOLARS", 984, 128); x.textAlign = "left";
 
     x.strokeStyle = "#171916"; x.lineWidth = 2; x.beginPath(); x.moveTo(96, 202); x.lineTo(984, 202); x.stroke();
+    x.fillStyle = "#8a6d3b"; x.font = `600 18px ${sans}`;
+    x.fillText("课程自制方向探索 · 非心理测量 · 不代表能力或专业分流结论", 96, 242);
 
-    x.fillStyle = "#8a6d3b"; x.font = `700 25px ${sans}`; x.fillText("我 的 学 脉 偏 向", 96, 278);
+    x.fillStyle = "#8a6d3b"; x.font = `700 25px ${sans}`; x.fillText("我 的 方 向 偏 好", 96, 278);
 
     const nameSize = D.name.length >= 9 ? 68 : (D.name.length >= 7 ? 78 : 94);
     x.fillStyle = "#171916"; x.font = `700 ${nameSize}px ${serif}`;
     x.fillText(D.name, 96, 382);
 
     x.fillStyle = "#6d726a"; x.font = `26px ${serif}`;
-    const gap = top.score - second.score;
-    const sub = (top.score === second.score && top.pri === second.pri)
-      ? `与「${DIRS[second.k].name}」并列`
-      : (gap === 0
-        ? `与「${DIRS[second.k].name}」几乎并列`
-        : (gap <= 2 ? `次近：${DIRS[second.k].name}` : `另一条可能的路：${DIRS[second.k].name}`));
+    const summary = summarize(r);
+    const sub = summary.tie ? `与「${DIRS[second.k].name}」并列` : summary.text.replace(/。$/, "");
     x.fillText(sub, 96, 432);
 
     x.strokeStyle = D.color; x.lineWidth = 3; x.beginPath(); x.moveTo(96, 468); x.lineTo(186, 468); x.stroke();
 
     x.fillStyle = "#40453e"; x.font = `31px ${serif}`;
-    const lines = wrapText(x, D.desc, 882).slice(0, 5);
+    const descLines = wrapText(x, D.desc, 882);
+    const lines = descLines.slice(0, 3);
+    if (descLines.length > lines.length) lines[lines.length - 1] = lines[lines.length - 1].slice(0, -1) + "…";
     lines.forEach((ln, i) => x.fillText(ln, 96, 528 + i * 54));
 
     let y = 528 + lines.length * 54 + 18;
@@ -957,16 +1031,18 @@
 
     if (D.master) {
       x.fillStyle = "#40453e"; x.font = `26px ${serif}`;
-      const qlines = wrapText(x, (D.master.raw ? D.master.quote : "「" + D.master.quote + "」") + "—— " + D.master.name, 882).slice(0, 2);
+      const qall = wrapText(x, (D.master.raw ? D.master.quote : "「" + D.master.quote + "」") + "—— " + D.master.name, 882);
+      const qlines = qall.slice(0, 2);
+      if (qall.length > qlines.length) qlines[qlines.length - 1] = qlines[qlines.length - 1].slice(0, -1) + "…";
       qlines.forEach((ln, i) => x.fillText(ln, 96, y + 48 + i * 42));
       y += 48 + qlines.length * 42;
     }
 
-    y += 58;
+    y += 36;
     x.strokeStyle = "#e8e9e4"; x.lineWidth = 1; x.beginPath(); x.moveTo(96, y); x.lineTo(984, y); x.stroke();
 
-    y += 46;
-    x.fillStyle = "#8a6d3b"; x.font = `700 21px ${sans}`; x.fillText("本 专 业 学 者（部 分）", 96, y);
+    y += 38;
+    x.fillStyle = "#8a6d3b"; x.font = `700 21px ${sans}`; x.fillText("本 方 向 在 库 学 者（部 分）", 96, y);
     y += 48;
     const names = D.people.map(id => {
       const s = data.scholars.find(v => v.id === id);
@@ -975,8 +1051,8 @@
     x.fillStyle = "#171916"; x.font = `36px ${serif}`;
     x.fillText(names.join("　·　"), 96, y);
 
-    y += 58;
-    x.fillStyle = "#8a6d3b"; x.font = `700 21px ${sans}`; x.fillText("本 专 业 学 者 谱 系（部 分）", 96, y);
+    y += 44;
+    x.fillStyle = "#8a6d3b"; x.font = `700 21px ${sans}`; x.fillText("本 方 向 师 承 线 索（部 分）", 96, y);
     y += 42;
     const edge = findEdge(top.k);
     x.fillStyle = "#40453e"; x.font = `28px ${serif}`;
@@ -986,16 +1062,15 @@
     x.fillText(edgeText, 96, y);
 
     // 相对倾向：只画前三条，避免把结果卡做成报表
-    y += 78;
+    y += 58;
     x.fillStyle = "#8a6d3b"; x.font = `700 21px ${sans}`; x.fillText("相 对 倾 向", 96, y);
-    const topScore = r[0].score || 1;
     r.slice(0, 3).forEach((row, i) => {
       const yy = y + 42 + i * 40;
       x.fillStyle = "#6d726a"; x.font = `20px ${sans}`;
       x.fillText(DIRS[row.k].name, 96, yy + 6);
       x.fillStyle = "#e8e9e4"; x.fillRect(330, yy - 4, 420, 7);
       x.fillStyle = DIRS[row.k].color;
-      x.fillRect(330, yy - 4, Math.max(10, Math.round(420 * row.score / topScore)), 7);
+      x.fillRect(330, yy - 4, Math.max(10, Math.round(420 * row.index / 100)), 7);
     });
 
     x.strokeStyle = "#dcded7"; x.lineWidth = 1; x.beginPath(); x.moveTo(96, 1250); x.lineTo(984, 1250); x.stroke();
@@ -1008,7 +1083,7 @@
     x.fillStyle = "#fdf9f3"; x.font = `700 52px ${serif}`; x.textAlign = "center";
     x.fillText("学", 930, 1340); x.textAlign = "left";
 
-    const filename = `京师学林_学术兴趣测试_${D.name}.png`;
+    const filename = `京师学林_学术方向探索_${D.name}.png`;
     c.toBlob(blob => {
       if (!blob) return;
       const a = document.createElement("a");
