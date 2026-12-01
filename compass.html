@@ -178,19 +178,12 @@
     margin-top: .9cqw; font-family: var(--f-sans); font-size: max(1.25cqw, 11px);
     line-height: 1.6; color: rgba(255,255,255,.6);
   }
-  .cp-master-motto { position: absolute; z-index: 5; right: 4%; bottom: 7%; }
-  .cp-master-motto .lb {
-    display: flex; align-items: center; gap: 1cqw; margin-bottom: .7cqw;
-    font-family: var(--f-sans); font-size: max(1.5cqw, 11px); letter-spacing: 1.1cqw;
-    color: rgba(255,255,255,.72); animation: cpFadeUp .5s var(--ease) 1.55s both;
+  .cp-master-motto { position: absolute; z-index: 5; right: 4.5%; bottom: 6.5%; }
+  .cp-master-motto img {
+    display: block; width: 15cqw; height: auto; max-width: none;
+    box-shadow: 0 .4cqw 1.6cqw rgba(0, 0, 0, .45), 0 0 0 1px rgba(255, 255, 255, .1);
+    animation: cpFadeUp .6s var(--ease) 1.6s both;
   }
-  .cp-master-motto .lb::before { content: ""; width: 2.6cqw; height: 1px; background: rgba(255,255,255,.6); }
-  .cp-master-motto .ln {
-    font-size: max(7.2cqw, 28px); letter-spacing: .6cqw; line-height: 1.34; font-weight: 700;
-    text-shadow: 0 2px 18px rgba(0,0,0,.5); animation: cpFadeUp .6s var(--ease) both;
-  }
-  .cp-master-motto .ln:nth-child(2) { animation-delay: 1.65s; }
-  .cp-master-motto .ln:nth-child(3) { animation-delay: 1.8s; }
   @keyframes cpCardFade { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
   @keyframes cpBadgePop { from { opacity: 0; transform: translateX(-50%) scale(.55); } to { opacity: 1; transform: translateX(-50%) scale(1); } }
   @keyframes cpRing { from { opacity: .9; transform: translate(-50%,-50%) scale(1); } to { opacity: 0; transform: translate(-50%,-50%) scale(2.6); } }
@@ -352,7 +345,7 @@
     .cp-quote { font-size: 12px; line-height: 1.7; }
     .cp-quote-by { display: none; }
     .cp-master-motto { top: 53%; bottom: auto; right: 5%; }
-    .cp-master-motto .ln { font-size: 25px; }
+    .cp-master-motto img { width: 22cqw; }
     .cp-master-fig { left: 4%; height: 62%; }
     .cp-master-role { max-width: 78cqw; }
   }
@@ -855,9 +848,7 @@
             <div class="cp-quote-by">—— ${D.master.name}　${D.master.src}</div>
           </div>
           <div class="cp-master-motto">
-            <div class="lb">校训</div>
-            <div class="ln">学为人师</div>
-            <div class="ln">行为世范</div>
+            <img src="assets/motto_qigong.jpg" alt="校训：学为人师，行为世范（启功手书，一九九七年夏）" loading="lazy">
           </div>
         </figure>
         <p class="cp-master-note">人物卡是方向相关的学术精神示例，不表示严格的学科归属、官方推荐或你的师承关系。</p>` : ""}
@@ -1082,6 +1073,14 @@
     x.fillStyle = "#004DA0"; x.fillRect(888, 1276, 84, 84);
     x.fillStyle = "#fdf9f3"; x.font = `700 52px ${serif}`; x.textAlign = "center";
     x.fillText("学", 930, 1340); x.textAlign = "left";
+
+    // 校训（启功手书）：与卡片右下角书法笺呼应
+    x.textAlign = "right";
+    x.fillStyle = "#40453e"; x.font = `26px ${serif}`;
+    x.fillText("学为人师　行为世范", 858, 1316);
+    x.fillStyle = "#8a6d3b"; x.font = `19px ${sans}`;
+    x.fillText("校训 · 一九九七年夏 启功敬书", 858, 1350);
+    x.textAlign = "left";
 
     const filename = `京师学林_学术方向探索_${D.name}.png`;
     c.toBlob(blob => {
