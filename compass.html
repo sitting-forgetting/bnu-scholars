@@ -179,10 +179,16 @@
     line-height: 1.6; color: rgba(255,255,255,.6);
   }
   .cp-master-motto { position: absolute; z-index: 5; right: 4.5%; bottom: 6.5%; }
+  .cp-master-motto { display: flex; flex-direction: row-reverse; align-items: flex-end; gap: 1.1cqw; }
   .cp-master-motto img {
-    display: block; width: 15cqw; height: auto; max-width: none;
-    box-shadow: 0 .4cqw 1.6cqw rgba(0, 0, 0, .45), 0 0 0 1px rgba(255, 255, 255, .1);
+    display: block; width: 10cqw; height: auto; max-width: none;
+    filter: drop-shadow(0 .3cqw 1.2cqw rgba(0, 0, 0, .5));
     animation: cpFadeUp .6s var(--ease) 1.6s both;
+  }
+  .cp-master-motto .lb {
+    writing-mode: vertical-rl; margin-bottom: .4cqw;
+    font-size: 1.9cqw; letter-spacing: .28em; color: rgba(255, 255, 255, .6);
+    animation: cpFadeUp .6s var(--ease) 1.8s both;
   }
   @keyframes cpCardFade { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
   @keyframes cpBadgePop { from { opacity: 0; transform: translateX(-50%) scale(.55); } to { opacity: 1; transform: translateX(-50%) scale(1); } }
@@ -344,8 +350,9 @@
     .cp-quote-box { top: 30%; width: 37%; }
     .cp-quote { font-size: 12px; line-height: 1.7; }
     .cp-quote-by { display: none; }
-    .cp-master-motto { top: 53%; bottom: auto; right: 5%; }
-    .cp-master-motto img { width: 22cqw; }
+    .cp-master-motto { top: 41%; bottom: auto; right: 5.5%; }
+    .cp-master-motto img { width: 12cqw; }
+    .cp-master-motto .lb { display: none; }
     .cp-master-fig { left: 4%; height: 62%; }
     .cp-master-role { max-width: 78cqw; }
   }
@@ -848,7 +855,8 @@
             <div class="cp-quote-by">—— ${D.master.name}　${D.master.src}</div>
           </div>
           <div class="cp-master-motto">
-            <img src="assets/motto_qigong.jpg" alt="校训：学为人师，行为世范（启功手书，一九九七年夏）" loading="lazy">
+            <img src="assets/motto_words.png" alt="校训：学为人师，行为世范（启功手书，一九九七年夏）" loading="lazy">
+            <span class="lb">校训</span>
           </div>
         </figure>
         <p class="cp-master-note">人物卡是方向相关的学术精神示例，不表示严格的学科归属、官方推荐或你的师承关系。</p>` : ""}
