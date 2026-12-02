@@ -110,27 +110,26 @@
     animation: cpTriOpen .9s var(--ease) .85s both;
   }
   .cp-master-photo img {
-    position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 46% 44%;
-    filter: grayscale(1) contrast(1.14) brightness(.8);
+    position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 50%;
+    filter: grayscale(1) contrast(1.14) brightness(.84);
   }
   .cp-master-photo::after {
     content: ""; position: absolute; inset: 0;
-    background: linear-gradient(180deg, rgba(12,33,80,.42) 0%, rgba(12,33,80,.28) 30%, rgba(10,27,66,.6) 62%, rgba(6,17,44,.92) 100%);
+    background: linear-gradient(180deg, rgba(12,33,80,.16) 0%, rgba(12,33,80,.08) 32%, rgba(10,27,66,.3) 64%, rgba(6,17,44,.8) 100%);
   }
   .cp-master-photo img { animation: cpPhotoPulse .6s ease-in-out 2.4s infinite alternate; }
   @keyframes cpPhotoPulse {
-    from { filter: grayscale(1) contrast(1.22) brightness(.56); }
-    to   { filter: grayscale(1) contrast(1.26) brightness(.68); }
+    from { filter: grayscale(1) contrast(1.04) brightness(1); }
+    to   { filter: grayscale(1) contrast(1.1) brightness(1.18); }
   }
   /* 建筑光影：校徽下竖直光柱 + 左右对称扇形斜光 + 立面整体轻微呼吸 */
   .cp-master-glow {
     position: absolute; inset: 0; z-index: 1; pointer-events: none;
     clip-path: polygon(50% 21.1%, 100% 100%, 0% 100%);
     background:
-      radial-gradient(9% 9% at 50% 21.5%, rgba(255,255,255,.78) 0%, rgba(255,255,255,.3) 44%, rgba(255,255,255,0) 74%),
-      radial-gradient(46% 22% at 50% 30%, rgba(255,255,255,.3) 0%, rgba(255,255,255,.1) 44%, rgba(255,255,255,0) 78%),
-      radial-gradient(42% 18% at 50% 88%, rgba(255,255,255,.2) 0%, rgba(255,255,255,0) 76%),
-      radial-gradient(9% 46% at 50% 56%, rgba(255,255,255,.14) 0%, rgba(255,255,255,.05) 46%, rgba(255,255,255,0) 78%);
+      radial-gradient(10% 10% at 50% 22%, rgba(255,255,255,.5) 0%, rgba(255,255,255,.18) 46%, rgba(255,255,255,0) 76%),
+      radial-gradient(26% 24% at 50% 74%, rgba(255,255,255,.42) 0%, rgba(255,255,255,.14) 46%, rgba(255,255,255,0) 78%),
+      radial-gradient(56% 18% at 50% 92%, rgba(255,255,255,.2) 0%, rgba(255,255,255,0) 76%);
     mix-blend-mode: screen;
     animation: cpGlowBreath .6s ease-in-out 2.4s infinite alternate;
   }
@@ -139,27 +138,15 @@
     content: ""; position: absolute; inset: 0;
     background: conic-gradient(from 0deg at 50% 21.1%,
       rgba(255,255,255,0) 0deg 122deg,
-      rgba(255,255,255,.26) 132deg,
+      rgba(255,255,255,.2) 132deg,
       rgba(255,255,255,0) 142deg 218deg,
-      rgba(255,255,255,.26) 228deg,
+      rgba(255,255,255,.2) 228deg,
       rgba(255,255,255,0) 238deg 360deg);
     -webkit-mask-image: radial-gradient(58% 62% at 50% 21.1%, #000 0%, rgba(0,0,0,.55) 42%, rgba(0,0,0,0) 82%);
     mask-image: radial-gradient(58% 62% at 50% 21.1%, #000 0%, rgba(0,0,0,.55) 42%, rgba(0,0,0,0) 82%);
     filter: blur(3px);
   }
-  /* 中央竖直光柱：上窄下略宽，强脉动 */
-  .cp-master-glow::before {
-    content: ""; position: absolute; left: 50%; top: 20%;
-    width: 8%; height: 82%; margin-left: -4%;
-    clip-path: polygon(46% 0, 54% 0, 68% 100%, 32% 100%);
-    background: linear-gradient(180deg, rgba(255,255,255,1) 0%, rgba(255,255,255,.92) 14%, rgba(255,255,255,.76) 36%, rgba(255,255,255,.52) 60%, rgba(255,255,255,.3) 82%, rgba(255,255,255,.1) 100%);
-    -webkit-mask-image: linear-gradient(90deg, rgba(0,0,0,0) 0%, rgba(0,0,0,.35) 30%, #000 48%, #000 52%, rgba(0,0,0,.35) 70%, rgba(0,0,0,0) 100%);
-    mask-image: linear-gradient(90deg, rgba(0,0,0,0) 0%, rgba(0,0,0,.35) 30%, #000 48%, #000 52%, rgba(0,0,0,.35) 70%, rgba(0,0,0,0) 100%);
-    filter: blur(2.6px);
-    animation: cpShaftPulse .6s ease-in-out 2.4s infinite alternate;
-  }
-  @keyframes cpShaftPulse { from { opacity: .1 } to { opacity: 1 } }
-  @keyframes cpGlowBreath { from { opacity: .7 } to { opacity: 1 } }
+  @keyframes cpGlowBreath { from { opacity: .45 } to { opacity: 1 } }
   .cp-master-tri {
     position: absolute; inset: 0; z-index: 1; width: 100%; height: 100%; overflow: visible;
     filter: drop-shadow(0 0 6px rgba(120,170,255,.75)) drop-shadow(0 0 14px rgba(90,140,230,.35));
@@ -392,7 +379,6 @@
     .cp-actions .cp-btn { flex: 1 1 auto; text-align: center; }
     /* 窄屏改竖向构图：校徽与三角顶点保持在同一高度比例上 */
     .cp-master { aspect-ratio: 10 / 11; }
-    .cp-master-glow::before { width: 5.5%; margin-left: -2.75%; }
     .cp-master-badge { top: 14.7%; width: 14%; }
     .cp-ring { top: calc(14.7% + 7cqw); width: 14%; }
     .cp-master-logo { top: 4.2%; width: 36%; }
@@ -407,7 +393,7 @@
   }
   @media (prefers-reduced-motion: reduce) {
     .cp-compass .needle, .cp-bar .fill, .cp-progress i { transition: none; }
-    .cp-master, .cp-master-photo, .cp-master-photo img, .cp-master-glow, .cp-master-glow::before, .cp-master-tri line, .cp-ring, .cp-master-badge,
+    .cp-master, .cp-master-photo, .cp-master-photo img, .cp-master-glow , .cp-master-tri line, .cp-ring, .cp-master-badge,
     .cp-master-logo, .cp-master-fig, .cp-master-name, .cp-master-role,
     .cp-quote-box, .cp-master-motto .lb, .cp-master-motto .ln { animation: none; }
     .cp-master-tri line { stroke-dashoffset: 0; }
@@ -877,7 +863,7 @@
         <div class="cp-tags">${D.tags.map(t => `<span>${t}</span>`).join("")}</div>
         ${D.master ? `
         <figure class="cp-master" aria-label="${D.master.name}人物卡">
-          <div class="cp-master-photo"><img src="assets/campus_motto.jpg" alt="校园内的启功校训碑" loading="lazy"></div>
+          <div class="cp-master-photo"><img src="assets/campus_fountain.jpg" alt="北师大主楼与京师广场喷泉" loading="lazy"></div>
           <div class="cp-master-glow" aria-hidden="true"></div>
           <svg class="cp-master-tri" viewBox="0 0 160 90" preserveAspectRatio="none" aria-hidden="true" focusable="false">
             <line x1="80" y1="19" x2="0" y2="90" pathLength="1"/>
@@ -901,7 +887,7 @@
           </div>
         </figure>
         <p class="cp-master-note">人物卡是方向相关的学术精神示例，不表示严格的学科归属、官方推荐或你的师承关系。</p>
-        <p class="cp-master-note cp-credit">卡面照片为校园内的启功校训碑，取自公开网络图片，仅作教学示意。</p>` : ""}
+        <p class="cp-master-note cp-credit">卡面照片为北师大主楼与京师广场喷泉，取自公开网络图片，仅作教学示意。</p>` : ""}
 
         <div class="cp-grid">
           <section class="cp-panel">
