@@ -125,9 +125,13 @@
     position: absolute; inset: 0; z-index: 1; pointer-events: none;
     clip-path: polygon(50% 21.1%, 100% 100%, 0% 100%);
     background:
-      radial-gradient(56% 34% at 50% 22%, rgba(255,255,255,.58) 0%, rgba(214,231,255,.26) 40%, rgba(255,255,255,0) 74%),
-      linear-gradient(200deg, rgba(255,255,255,0) 30%, rgba(255,255,255,.11) 44%, rgba(255,255,255,0) 58%);
+      radial-gradient(4.2% 92% at 50% 13%, rgba(255,255,255,.72) 0%, rgba(255,255,255,.46) 22%, rgba(255,255,255,.18) 50%, rgba(255,255,255,.05) 74%, rgba(255,255,255,0) 92%),
+      radial-gradient(1.6% 78% at 50% 11%, rgba(255,255,255,.95) 0%, rgba(255,255,255,.42) 38%, rgba(255,255,255,.1) 70%, rgba(255,255,255,0) 90%),
+      radial-gradient(5.5% 5% at 50% 20%, rgba(255,255,255,.9) 0%, rgba(255,255,255,.3) 44%, rgba(255,255,255,0) 78%),
+      radial-gradient(26% 11% at 50% 19%, rgba(255,255,255,.4) 0%, rgba(255,255,255,.12) 40%, rgba(255,255,255,0) 78%),
+      radial-gradient(24% 12% at 50% 66%, rgba(255,255,255,.15) 0%, rgba(255,255,255,0) 74%);
     mix-blend-mode: screen; opacity: .78;
+    filter: blur(2.5px);
     animation: cpGlowBreath .8s ease-in-out 2.4s infinite alternate;
   }
   @keyframes cpGlowBreath { from { opacity: .38 } to { opacity: 1 } }
