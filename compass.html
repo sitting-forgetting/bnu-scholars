@@ -111,15 +111,28 @@
   }
   .cp-master-photo img {
     position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 38%;
-    filter: grayscale(1) contrast(1.08) brightness(.7);
+    filter: grayscale(1) contrast(1.12) brightness(.84);
   }
   .cp-master-photo::after {
     content: ""; position: absolute; inset: 0;
-    background: linear-gradient(180deg, rgba(12,33,80,.9) 0%, rgba(12,33,80,.38) 50%, rgba(7,20,51,.9) 100%);
+    background: linear-gradient(180deg, rgba(12,33,80,.42) 0%, rgba(12,33,80,.28) 30%, rgba(10,27,66,.6) 62%, rgba(6,17,44,.92) 100%);
   }
-  .cp-master-tri { position: absolute; inset: 0; z-index: 1; width: 100%; height: 100%; overflow: visible; }
+  .cp-master-glow {
+    position: absolute; inset: 0; z-index: 1; pointer-events: none;
+    clip-path: polygon(50% 21.1%, 100% 100%, 0% 100%);
+    background:
+      radial-gradient(56% 34% at 50% 22%, rgba(255,255,255,.58) 0%, rgba(214,231,255,.26) 40%, rgba(255,255,255,0) 74%),
+      linear-gradient(200deg, rgba(255,255,255,0) 30%, rgba(255,255,255,.11) 44%, rgba(255,255,255,0) 58%);
+    mix-blend-mode: screen; opacity: .78;
+    animation: cpGlowBreath 7s ease-in-out 2.2s infinite alternate;
+  }
+  @keyframes cpGlowBreath { from { opacity: .52 } to { opacity: .95 } }
+  .cp-master-tri {
+    position: absolute; inset: 0; z-index: 1; width: 100%; height: 100%; overflow: visible;
+    filter: drop-shadow(0 0 6px rgba(120,170,255,.75)) drop-shadow(0 0 14px rgba(90,140,230,.35));
+  }
   .cp-master-tri line {
-    stroke: rgba(176,200,255,.85); stroke-width: .3; stroke-linecap: round;
+    stroke: rgba(216,232,255,.95); stroke-width: .32; stroke-linecap: round;
     stroke-dasharray: 1; stroke-dashoffset: 1;
     animation: cpDraw .8s cubic-bezier(.2,.7,.2,1) .5s both;
   }
@@ -359,7 +372,7 @@
   }
   @media (prefers-reduced-motion: reduce) {
     .cp-compass .needle, .cp-bar .fill, .cp-progress i { transition: none; }
-    .cp-master, .cp-master-photo, .cp-master-tri line, .cp-ring, .cp-master-badge,
+    .cp-master, .cp-master-photo, .cp-master-glow, .cp-master-tri line, .cp-ring, .cp-master-badge,
     .cp-master-logo, .cp-master-fig, .cp-master-name, .cp-master-role,
     .cp-quote-box, .cp-master-motto .lb, .cp-master-motto .ln { animation: none; }
     .cp-master-tri line { stroke-dashoffset: 0; }
@@ -839,6 +852,7 @@
         ${D.master ? `
         <figure class="cp-master" aria-label="${D.master.name}人物卡">
           <div class="cp-master-photo"><img src="assets/campus_bnu.jpg" alt="" loading="lazy"></div>
+          <div class="cp-master-glow" aria-hidden="true"></div>
           <svg class="cp-master-tri" viewBox="0 0 160 90" preserveAspectRatio="none" aria-hidden="true" focusable="false">
             <line x1="80" y1="19" x2="0" y2="90" pathLength="1"/>
             <line x1="80" y1="19" x2="160" y2="90" pathLength="1"/>
