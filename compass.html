@@ -110,17 +110,17 @@
     animation: cpTriOpen .9s var(--ease) .85s both;
   }
   .cp-master-photo img {
-    position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 50%;
+    position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 46% 44%;
     filter: grayscale(1) contrast(1.14) brightness(.84);
   }
   .cp-master-photo::after {
     content: ""; position: absolute; inset: 0;
-    background: linear-gradient(180deg, rgba(12,33,80,.16) 0%, rgba(12,33,80,.08) 32%, rgba(10,27,66,.3) 64%, rgba(6,17,44,.8) 100%);
+    background: linear-gradient(180deg, rgba(12,33,80,.3) 0%, rgba(12,33,80,.18) 32%, rgba(10,27,66,.46) 64%, rgba(6,17,44,.88) 100%);
   }
   .cp-master-photo img { animation: cpPhotoPulse .6s ease-in-out 2.4s infinite alternate; }
   @keyframes cpPhotoPulse {
-    from { filter: grayscale(1) contrast(1.04) brightness(1); }
-    to   { filter: grayscale(1) contrast(1.1) brightness(1.18); }
+    from { filter: grayscale(1) contrast(1.12) brightness(.72); }
+    to   { filter: grayscale(1) contrast(1.18) brightness(.88); }
   }
   /* 建筑光影：校徽下竖直光柱 + 左右对称扇形斜光 + 立面整体轻微呼吸 */
   .cp-master-glow {
@@ -128,8 +128,8 @@
     clip-path: polygon(50% 21.1%, 100% 100%, 0% 100%);
     background:
       radial-gradient(10% 10% at 50% 22%, rgba(255,255,255,.5) 0%, rgba(255,255,255,.18) 46%, rgba(255,255,255,0) 76%),
-      radial-gradient(26% 24% at 50% 74%, rgba(255,255,255,.42) 0%, rgba(255,255,255,.14) 46%, rgba(255,255,255,0) 78%),
-      radial-gradient(56% 18% at 50% 92%, rgba(255,255,255,.2) 0%, rgba(255,255,255,0) 76%);
+      radial-gradient(30% 26% at 50% 46%, rgba(255,255,255,.3) 0%, rgba(255,255,255,.1) 46%, rgba(255,255,255,0) 78%),
+      radial-gradient(52% 18% at 50% 86%, rgba(255,255,255,.16) 0%, rgba(255,255,255,0) 76%);
     mix-blend-mode: screen;
     animation: cpGlowBreath .6s ease-in-out 2.4s infinite alternate;
   }
@@ -863,7 +863,7 @@
         <div class="cp-tags">${D.tags.map(t => `<span>${t}</span>`).join("")}</div>
         ${D.master ? `
         <figure class="cp-master" aria-label="${D.master.name}人物卡">
-          <div class="cp-master-photo"><img src="assets/campus_fountain.jpg" alt="北师大主楼与京师广场喷泉" loading="lazy"></div>
+          <div class="cp-master-photo"><img src="assets/campus_motto.jpg" alt="校园内的启功校训碑" loading="lazy"></div>
           <div class="cp-master-glow" aria-hidden="true"></div>
           <svg class="cp-master-tri" viewBox="0 0 160 90" preserveAspectRatio="none" aria-hidden="true" focusable="false">
             <line x1="80" y1="19" x2="0" y2="90" pathLength="1"/>
@@ -887,7 +887,7 @@
           </div>
         </figure>
         <p class="cp-master-note">人物卡是方向相关的学术精神示例，不表示严格的学科归属、官方推荐或你的师承关系。</p>
-        <p class="cp-master-note cp-credit">卡面照片为北师大主楼与京师广场喷泉，取自公开网络图片，仅作教学示意。</p>` : ""}
+        <p class="cp-master-note cp-credit">卡面照片为校园内的启功校训碑，取自公开网络图片，仅作教学示意。</p>` : ""}
 
         <div class="cp-grid">
           <section class="cp-panel">
