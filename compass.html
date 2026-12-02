@@ -790,7 +790,7 @@
           : '<span class="cp-kbd">按 1–4 选择</span>'}</div>
         <div>${picked !== null
           ? `<button class="cp-btn primary" type="button" id="cp-next">${state.i === TOTAL - 1 ? "看结果" : "下一题"} →</button>`
-          : '<span class="cp-kbd">选择后按 Enter 继续</span>'}</div>
+          : `<span class="cp-kbd">${state.i === TOTAL - 1 ? "选完点「看结果」" : "选完自动进入下一题"}</span>`}</div>
       </div>`;
 
     if (focus === "q") {
@@ -933,19 +933,33 @@
   }
 
   function goResult(focus) {
+    cancelAuto();
     save();
     renderResult(focus);
   }
 
+  /* 选完即自动进入下一题；末题仍由「看结果」显式提交 */
+  let autoTimer = null;
+  function cancelAuto() { if (autoTimer) { clearTimeout(autoTimer); autoTimer = null; } }
+
   function select(j, viaKeyboard) {
+    cancelAuto();
     state.answers[state.i] = j;
     save();
     renderQuestion(viaKeyboard ? "next" : null);
     const q = QUESTIONS[state.i];
     announce(`已选择 ${LETTERS[j]}。${q.opts[j].n}`);
+    if (state.i < TOTAL - 1) {
+      const at = state.i;
+      autoTimer = setTimeout(() => {
+        autoTimer = null;
+        if (state.i === at && state.answers[at] !== null) next();
+      }, 400);
+    }
   }
 
   function next() {
+    cancelAuto();
     if (state.answers[state.i] === null) return;
     if (state.i === TOTAL - 1) { goResult(true); return; }
     state.i += 1;
@@ -953,6 +967,7 @@
   }
 
   function back() {
+    cancelAuto();
     if (state.i === 0) return;
     state.i -= 1;
     renderQuestion("q");
@@ -964,6 +979,7 @@
     if (e.target.closest("#cp-next")) { next(); return; }
     if (e.target.closest("#cp-back")) { back(); return; }
     if (e.target.closest("#cp-restart")) {
+      cancelAuto();
       clear();
       state.answers = new Array(TOTAL).fill(null);
       state.i = 0;
