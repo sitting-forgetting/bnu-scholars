@@ -9,7 +9,8 @@
 <style>
   /* ---- 卷首 ---- */
   .cp-hero {
-    display: block;
+    display: grid; grid-template-columns: minmax(0, 1fr) 230px;
+    gap: 48px; align-items: center;
     border-top: 1px solid var(--ink); border-bottom: 1px solid var(--line);
     padding: 36px 0 34px; margin: 0 0 28px;
   }
@@ -246,7 +247,7 @@
 
   /* ---- 结果 ---- */
   .cp-result-head {
-    display: grid; grid-template-columns: minmax(0, 1fr) 160px;
+    display: grid; grid-template-columns: minmax(0, 1fr);
     gap: 24px; align-items: center;
     border-bottom: 1px solid var(--line); padding-bottom: 20px;
   }
@@ -400,6 +401,26 @@
       <p class="cp-lede">课程自制的小测试：用十二个具体选择，看你更容易被哪类学术或实践工作吸引。非心理测量，不代表能力、水平或专业分流结论；十个方向也不排学科等级。</p>
       <p class="cp-meta">约 3 分钟<i>·</i>12 题<i>·</i>结果可存图<i>·</i>答案仅存本机</p>
     </div>
+    <svg class="cp-compass" viewBox="0 0 200 200" aria-hidden="true" focusable="false">
+      <circle cx="100" cy="100" r="86" fill="none" stroke="var(--line)"/>
+      <circle cx="100" cy="100" r="62" fill="none" stroke="var(--line-soft)" stroke-dasharray="1 5"/>
+      <g class="tick">
+        <line x1="100" y1="10" x2="100" y2="20"/><line x1="100" y1="180" x2="100" y2="190"/>
+        <line x1="10" y1="100" x2="20" y2="100"/><line x1="180" y1="100" x2="190" y2="100"/>
+        <line x1="36.4" y1="36.4" x2="43.5" y2="43.5"/><line x1="156.5" y1="156.5" x2="163.6" y2="163.6"/>
+        <line x1="163.6" y1="36.4" x2="156.5" y2="43.5"/><line x1="43.5" y1="156.5" x2="36.4" y2="163.6"/>
+      </g>
+      <g class="tick major">
+        <line x1="100" y1="14" x2="100" y2="26"/><line x1="100" y1="174" x2="100" y2="186"/>
+        <line x1="14" y1="100" x2="26" y2="100"/><line x1="174" y1="100" x2="186" y2="100"/>
+      </g>
+      <g class="needle">
+        <path d="M100 30 L109 100 L100 114 L91 100 Z" fill="var(--accent)"/>
+        <path d="M100 170 L104 116 L100 108 L96 116 Z" fill="var(--line-strong)"/>
+      </g>
+      <circle cx="100" cy="100" r="4.5" fill="var(--seal)"/>
+      <text x="100" y="72" text-anchor="middle" font-family="var(--f-serif)" font-size="11" fill="var(--muted)">学</text>
+    </svg>
   </section>
 
   <p class="sr-only" id="cp-status" aria-live="polite"></p>
@@ -825,15 +846,6 @@
             <h2>${D.name}</h2>
             <p class="cp-sub">${sub}</p>
           </div>
-          <svg class="cp-compass" viewBox="0 0 200 200" style="--needle:${D.angle}deg" aria-hidden="true" focusable="false">
-            <circle cx="100" cy="100" r="86" fill="none" stroke="var(--line)"/>
-            <circle cx="100" cy="100" r="62" fill="none" stroke="var(--line-soft)" stroke-dasharray="1 5"/>
-            <g class="needle">
-              <path d="M100 30 L109 100 L100 114 L91 100 Z" fill="${D.color}"/>
-              <path d="M100 170 L104 116 L100 108 L96 116 Z" fill="var(--line-strong)"/>
-            </g>
-            <circle cx="100" cy="100" r="4.5" fill="var(--seal)"/>
-          </svg>
         </div>
 
         <p class="cp-desc">${D.desc}</p>
