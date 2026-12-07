@@ -53,7 +53,7 @@
   "@id": "https://sitting-forgetting.github.io/bnu-scholars/data/lineage.jsonld",
   "@type": "schema:Dataset",
   "name": "京师学林 · 北师大中文系师承谱系（Linked Data 导出）",
-  "description": "268 条师承传承事件（每条挂证据原文与来源 URL）与 334 位谱系人物。与 site/data/lineage.js 同源生成，只含库内已存储字段，不做推断性补写；无年份的边保持无 startDate（留空即结论）。",
+  "description": "269 条师承传承事件（每条挂证据原文与来源 URL）与 336 位谱系人物。与 site/data/lineage.js 同源生成，只含库内已存储字段，不做推断性补写；无年份的边保持无 startDate（留空即结论）。",
   "dateModified": "2026-12-08",
   "version": "v20261208",
   "usageInfo": "https://sitting-forgetting.github.io/bnu-scholars/data-sources.html",
@@ -3768,6 +3768,27 @@
       "asStudent": 2
     },
     {
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-188",
+      "@type": [
+        "crm:E21_Person",
+        "schema:Person"
+      ],
+      "name": "王长潇",
+      "kind": "scholar",
+      "jobTitle": "教授",
+      "affiliation": "新闻传播学院（跨院）",
+      "knowsAbout": [
+        "新闻学",
+        "电视传播理论与业务",
+        "视听新媒体研究"
+      ],
+      "description": "跨院收录：新闻传播学院教授、博导（原文学院新闻传播研究所，后独立建院），不计入中文系 12 个研究所统计。其在珠海校区为汉语言文学专业本科生授课并指导科研训练：文学院官网成长导师名单记其为「文学院 教授 传播学 指导汉语言文学」（https://wxy.bnu.edu.cn/xyzy/cyxz/204330.html，页面已改版，经检索快照）；珠海校区 2021 年本科生科研训练立项公示中为汉语言文学专业学生项目指导教师（https://cef.bnu.edu.cn/xwgg/tzgg/80de5bef66e4476fbdd6ec40f54838b8.htm）。籍贯与出生年份官网未载，留空不推断。　｜师承补录（2026-12-08）　｜据王长潇专著《当代中国电视文化传播论纲》（山东人民出版社，2005，ISBN 9787209037303）线索，博士导师为张骏德。用户提供书目线索，后记原文未在本库自动核验流程中逐字读取，页码待补，暂列间接档。公开资料交叉佐证（不写导师姓名）：北师大新闻传播学院官网、百度百科与多所高校讲座简介均记其「山东大学硕士、复旦大学新闻学院博士」；复旦新闻学院官网记张骏德为该院教授、博导、广播电视专业主任（1964 年留校任教），研究方向与王长潇电视传播研究吻合。　｜书目：https://baike.baidu.com/item/%E5%BD%93%E4%BB%A3%E4%B8%AD%E5%9B%BD%E7%94%B5%E8%A7%86%E6%96%87%E5%8C%96%E4%BC%A0%E6%92%AD%E8%AE%BA%E7%BA%B2　｜导师身份：https://xwxy.fudan.edu.cn/ab/4f/c41191a502607/page.htm　｜本馆主页：https://xwcb.bnu.edu.cn/as/pf/114727.html",
+      "url": "https://xwcb.bnu.edu.cn/as/pf/114727.html",
+      "recordSource": "https://xwcb.bnu.edu.cn/as/pf/114727.html",
+      "fetched": "2026-10-28",
+      "asStudent": 1
+    },
+    {
       "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-189",
       "@type": [
         "crm:E21_Person",
@@ -6269,6 +6290,23 @@
         "@type": "xsd:gYear"
       },
       "description": "由师承关系接入的外源导师（非中文系师资名录）",
+      "asMentor": 1
+    },
+    {
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-%E5%BC%A0%E9%AA%8F%E5%BE%B7",
+      "@type": [
+        "crm:E21_Person",
+        "schema:Person"
+      ],
+      "name": "张骏德",
+      "kind": "external",
+      "jobTitle": "外源导师",
+      "affiliation": "外源导师",
+      "knowsAbout": [
+        "新闻学 / 广播电视学"
+      ],
+      "description": "复旦大学新闻学院教授、博士生导师（1942 年 3 月生，上海嘉定人）。1964 年 7 月复旦大学新闻系（五年制）毕业留校任教，历任新闻系采访写作教研室副主任、广播电视专业主任、广播电视新闻系主任、复旦大学信息与传播研究中心副主任；2006 年起任上海建桥学院文化传播系主任，2011—2013 年任新闻传播学院首任院长。研究实用新闻传播学与广播电视学，著有《现代广播电视新闻学》（获上海市高校优秀教材奖）、《新闻心理学》（与刘海贵合著）。（据复旦大学新闻学院官网与上海建桥学院官网，身份可核；与王长潇的师承关系另见该边「特别说明」。）",
+      "bioConfidence": "高",
       "asMentor": 1
     },
     {
@@ -14840,6 +14878,35 @@
           "@type": "bnu:Evidence",
           "description": "基于汉字构形学理论的甲骨文已释字分类整理与研究（2020，博士后研究报告）｜北师大图书馆学位论文库题录，导师：张荣强（历史学院）",
           "url": "https://etdlib.bnu.edu.cn/"
+        }
+      ]
+    },
+    {
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-188#edge-ext-张骏德",
+      "@type": [
+        "crm:E7_Activity",
+        "schema:Event"
+      ],
+      "name": "张骏德 → 王长潇（博士）",
+      "student": {
+        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-188",
+        "name": "王长潇"
+      },
+      "mentor": {
+        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-%E5%BC%A0%E9%AA%8F%E5%BE%B7",
+        "name": "张骏德"
+      },
+      "relType": "博士",
+      "strength": "间接",
+      "channel": "博士阶段（复旦大学新闻学院；年份待核；后记原文待逐字复核）",
+      "source": [
+        "学者库既有边（用户提供线索（王长潇专著《当代中国电视文化传播论纲》；页码待补））"
+      ],
+      "evidence": [
+        {
+          "@type": "bnu:Evidence",
+          "description": "王长潇专著《当代中国电视文化传播论纲》（山东人民出版社，2005，ISBN 9787209037303，收入「复旦光华新闻传播学青年学者书系」）线索记博士导师为张骏德。据用户提供的书目线索录入；后记原文未在本库自动核验流程中逐字读取，页码待补，暂列间接档。旁证只核求学时点、不写导师姓名：北师大新闻传播学院官网与多所高校讲座简介记王长潇「先后在山东大学文学与新闻传播学院、复旦大学新闻学院获得硕士、博士学位」；复旦大学新闻学院官网记张骏德为该院教授、博士生导师，1964 年 7 月复旦新闻系毕业留校任教，曾任广播电视专业主任，研究实用新闻传播学与广播电视学，开设《广播电视专题研究》（博士生课）。",
+          "url": "https://baike.baidu.com/item/%E5%BD%93%E4%BB%A3%E4%B8%AD%E5%9B%BD%E7%94%B5%E8%A7%86%E6%96%87%E5%8C%96%E4%BC%A0%E6%92%AD%E8%AE%BA%E7%BA%B2"
         }
       ]
     },

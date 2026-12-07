@@ -2643,6 +2643,21 @@ window.LINEAGE_DATA = {
    "ab": "zfy"
   },
   {
+   "id": "bnu-188",
+   "asMentor": 0,
+   "asStudent": 1,
+   "name": "王长潇",
+   "kind": "scholar",
+   "title": "教授",
+   "org": "新闻传播学院（跨院）",
+   "discipline": "新闻学",
+   "birth": null,
+   "death": null,
+   "year": null,
+   "py": "wangzhangxiao",
+   "ab": "wzx"
+  },
+  {
    "id": "bnu-189",
    "asMentor": 4,
    "asStudent": 1,
@@ -4668,6 +4683,25 @@ window.LINEAGE_DATA = {
    "bioSource": "",
    "py": "liuxiqing",
    "ab": "lxq"
+  },
+  {
+   "id": "ext-张骏德",
+   "asMentor": 1,
+   "asStudent": 0,
+   "name": "张骏德",
+   "kind": "external",
+   "title": "外源导师",
+   "org": "外源导师",
+   "discipline": "",
+   "birth": null,
+   "death": null,
+   "year": null,
+   "identity": "复旦大学新闻学院教授、博士生导师（1942 年 3 月生，上海嘉定人）。1964 年 7 月复旦大学新闻系（五年制）毕业留校任教，历任新闻系采访写作教研室副主任、广播电视专业主任、广播电视新闻系主任、复旦大学信息与传播研究中心副主任；2006 年起任上海建桥学院文化传播系主任，2011—2013 年任新闻传播学院首任院长。研究实用新闻传播学与广播电视学，著有《现代广播电视新闻学》（获上海市高校优秀教材奖）、《新闻心理学》（与刘海贵合著）。（据复旦大学新闻学院官网与上海建桥学院官网，身份可核；与王长潇的师承关系另见该边「特别说明」。）",
+   "field": "新闻学 / 广播电视学",
+   "bioConfidence": "高",
+   "bioSource": "https://xwxy.fudan.edu.cn/ab/4f/c41191a502607/page.htm",
+   "py": "zhangjunde",
+   "ab": "zjd"
   },
   {
    "id": "ext-曹卫东",
@@ -9469,6 +9503,24 @@ window.LINEAGE_DATA = {
     "北师大官网（文学院·先贤名师 / 民俗典籍文字研究中心·学者春秋）原文直录"
    ],
    "channel": "博士后合作导师（出站报告）"
+  },
+  {
+   "student": "bnu-188",
+   "mentor": "ext-张骏德",
+   "year": null,
+   "type": "博士",
+   "strength": "间接",
+   "evidence": [
+    {
+     "text": "王长潇专著《当代中国电视文化传播论纲》（山东人民出版社，2005，ISBN 9787209037303，收入「复旦光华新闻传播学青年学者书系」）线索记博士导师为张骏德。据用户提供的书目线索录入；后记原文未在本库自动核验流程中逐字读取，页码待补，暂列间接档。旁证只核求学时点、不写导师姓名：北师大新闻传播学院官网与多所高校讲座简介记王长潇「先后在山东大学文学与新闻传播学院、复旦大学新闻学院获得硕士、博士学位」；复旦大学新闻学院官网记张骏德为该院教授、博士生导师，1964 年 7 月复旦新闻系毕业留校任教，曾任广播电视专业主任，研究实用新闻传播学与广播电视学，开设《广播电视专题研究》（博士生课）。",
+     "url": "https://baike.baidu.com/item/%E5%BD%93%E4%BB%A3%E4%B8%AD%E5%9B%BD%E7%94%B5%E8%A7%86%E6%96%87%E5%8C%96%E4%BC%A0%E6%92%AD%E8%AE%BA%E7%BA%B2"
+    }
+   ],
+   "sources": [
+    "学者库既有边（用户提供线索（王长潇专著《当代中国电视文化传播论纲》；页码待补））"
+   ],
+   "channel": "博士阶段（复旦大学新闻学院；年份待核；后记原文待逐字复核）",
+   "flag": "后记待逐字复核：博士导师为张骏德据用户提供的王长潇专著《当代中国电视文化传播论纲》（山东人民出版社，2005）线索；后记原文未在本库自动核验流程中读取，页码待补，暂列间接档。北师大新闻传播学院官网等多方简介可核王长潇为「复旦大学新闻学院博士」，复旦新闻学院官网可核张骏德为该院教授、博导、广播电视专业主任，方向吻合但旁证不写导师姓名；博士年份未见，留空。"
   },
   {
    "student": "bnu-189",
@@ -19253,18 +19305,18 @@ window.LINEAGE_DATA = {
   }
  ],
  "stats": {
-  "edges": 268,
-  "fromLibrary": 103,
+  "edges": 269,
+  "fromLibrary": 104,
   "fromSearch": 165,
-  "scholarNodes": 191,
+  "scholarNodes": 192,
   "masterNodes": 28,
-  "externalNodes": 115,
+  "externalNodes": 116,
   "colleagueEdges": 777,
-  "totalScholars": 216,
-  "extWithBio": 108,
+  "totalScholars": 217,
+  "extWithBio": 109,
   "memoirEdges": 7,
   "relTypes": {
-   "博士": 149,
+   "博士": 150,
    "硕士": 70,
    "受业": 18,
    "博士后": 11,
