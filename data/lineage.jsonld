@@ -53,7 +53,7 @@
   "@id": "https://sitting-forgetting.github.io/bnu-scholars/data/lineage.jsonld",
   "@type": "schema:Dataset",
   "name": "京师学林 · 北师大中文系师承谱系（Linked Data 导出）",
-  "description": "264 条师承传承事件（每条挂证据原文与来源 URL）与 330 位谱系人物。与 site/data/lineage.js 同源生成，只含库内已存储字段，不做推断性补写；无年份的边保持无 startDate（留空即结论）。",
+  "description": "265 条师承传承事件（每条挂证据原文与来源 URL）与 331 位谱系人物。与 site/data/lineage.js 同源生成，只含库内已存储字段，不做推断性补写；无年份的边保持无 startDate（留空即结论）。",
   "dateModified": "2026-12-08",
   "version": "v20261208",
   "usageInfo": "https://sitting-forgetting.github.io/bnu-scholars/data-sources.html",
@@ -1006,10 +1006,11 @@
       "knowsAbout": [
         "文艺学"
       ],
-      "description": "教师系统主页（未抓取正文）；籍贯据人工核实：陶冉,安徽六安人,首都师范大学文学学士,南京大学文学硕士,香港中文大学哲学博士,北京大学中国语言文学系博士后。主要研究方向为中国文学理论批评史、音乐与诗学、乐府学、古琴文化。　｜籍贯　｜北京师范大学教师个人主页（官方）　｜https://faculty.bnu.edu.cn/taoran/zh_CN/index.htm",
+      "description": "教师系统主页（未抓取正文）；籍贯据人工核实：陶冉,安徽六安人,首都师范大学文学学士,南京大学文学硕士,香港中文大学哲学博士,北京大学中国语言文学系博士后。主要研究方向为中国文学理论批评史、音乐与诗学、乐府学、古琴文化。　｜籍贯　｜北京师范大学教师个人主页（官方）　｜https://faculty.bnu.edu.cn/taoran/zh_CN/index.htm　｜硕士阶段（2026-12-08 补录）　｜据用户提供的 CNKI 学位论文摘要页线索，硕士导师为许结；该页自动访问被安全验证拦截，导师栏未能逐字复核，暂列间接档、特别说明已在世表标出。北师大教师主页记「南京大学文学硕士」；南大文学院 2016 年硕士统考拟录取名单列「102846210804809 陶冉」，2019 届优秀毕业生院系推荐名单列「陶冉 MG1608048」，二者可核求学时段，不证导师。　｜https://kns.cnki.net/kcms2/article/abstract?v=ztslYhGLiG547BRE-7HTJmThYtAV5h7rjC6DfSUqYb_FjrjEgtuGkDQ7dlZ1wLFgFuIOzablzyuL2ayzWnpMJmndrAL45_4GyFkGZBWBFirLLgKTpAIFrUZqCv2vpmYYQkdvlskgbtSSLV57iN_j4w==&uniplatform=NZKPT&language=CHS　｜旁证：https://chin.nju.edu.cn/tzgg/yjs/20160323/i35741.html　｜旁证：https://chin.nju.edu.cn/tzgg/yjs/20190412/i36270.html",
       "url": "http://faculty.bnu.edu.cn/~RNNbee/zh_CN/index.htm",
       "recordSource": "https://wxy.bnu.edu.cn/yjdw/wyxyjs/index.htm",
-      "fetched": "2026-10-21"
+      "fetched": "2026-10-21",
+      "asStudent": 1
     },
     {
       "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-044",
@@ -6341,6 +6342,23 @@
       "asMentor": 1
     },
     {
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-%E8%AE%B8%E7%BB%93",
+      "@type": [
+        "crm:E21_Person",
+        "schema:Person"
+      ],
+      "name": "许结",
+      "kind": "external",
+      "jobTitle": "外源导师",
+      "affiliation": "外源导师",
+      "knowsAbout": [
+        "中国古代文学 / 辞赋学"
+      ],
+      "description": "南京大学文学院教授、中国古代文学专业博士生导师，南京大学辞赋研究所所长，中国赋学会会长；治辞赋与中国古代文学批评，著《汉代文学思想史》《中国辞赋理论通史》等。（据南京大学官网人物报道，身份可核；与陶冉的师承关系另见该边「特别说明」。）",
+      "bioConfidence": "高",
+      "asMentor": 1
+    },
+    {
       "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=master-003",
       "@type": [
         "crm:E21_Person",
@@ -9170,6 +9188,35 @@
           "@type": "bnu:Evidence",
           "description": "艰难的自我：1924-1925年鲁迅思想研究（2009）｜北师大图书馆学位论文库题录",
           "url": "https://etdlib.bnu.edu.cn/"
+        }
+      ]
+    },
+    {
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-043#edge-ext-许结",
+      "@type": [
+        "crm:E7_Activity",
+        "schema:Event"
+      ],
+      "name": "许结 → 陶冉（硕士）",
+      "student": {
+        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-043",
+        "name": "陶冉"
+      },
+      "mentor": {
+        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-%E8%AE%B8%E7%BB%93",
+        "name": "许结"
+      },
+      "relType": "硕士",
+      "strength": "间接",
+      "channel": "硕士阶段（南京大学文学院中国语言文学；2016 拟录取，2019 届毕业；题录待核）",
+      "source": [
+        "学者库既有边（用户提供线索（中国知网 CNKI 学位论文摘要页；安全验证未复核））"
+      ],
+      "evidence": [
+        {
+          "@type": "bnu:Evidence",
+          "description": "用户提供线索：陶冉硕士导师为许结，给出 CNKI 学位论文摘要页链接；该页自动访问被安全验证拦截，导师栏未能逐字复核。可核旁证：北京师范大学教师主页记「南京大学文学硕士」；南京大学文学院 2016 年硕士统考拟录取名单中国语言文学栏列「102846210804809 陶冉」；南京大学文学院 2019 届优秀毕业生院系推荐名单列「陶冉 MG1608048」。年份留空，待 CNKI 题录页面或学位原件复核。",
+          "url": "https://kns.cnki.net/kcms2/article/abstract?v=ztslYhGLiG547BRE-7HTJmThYtAV5h7rjC6DfSUqYb_FjrjEgtuGkDQ7dlZ1wLFgFuIOzablzyuL2ayzWnpMJmndrAL45_4GyFkGZBWBFirLLgKTpAIFrUZqCv2vpmYYQkdvlskgbtSSLV57iN_j4w==&uniplatform=NZKPT&language=CHS"
         }
       ]
     },

@@ -635,7 +635,7 @@ window.LINEAGE_DATA = {
   {
    "id": "bnu-043",
    "asMentor": 0,
-   "asStudent": 0,
+   "asStudent": 1,
    "name": "陶冉",
    "kind": "scholar",
    "title": "",
@@ -4746,6 +4746,25 @@ window.LINEAGE_DATA = {
    "ab": "wyj"
   },
   {
+   "id": "ext-许结",
+   "asMentor": 1,
+   "asStudent": 0,
+   "name": "许结",
+   "kind": "external",
+   "title": "外源导师",
+   "org": "外源导师",
+   "discipline": "",
+   "birth": null,
+   "death": null,
+   "year": null,
+   "identity": "南京大学文学院教授、中国古代文学专业博士生导师，南京大学辞赋研究所所长，中国赋学会会长；治辞赋与中国古代文学批评，著《汉代文学思想史》《中国辞赋理论通史》等。（据南京大学官网人物报道，身份可核；与陶冉的师承关系另见该边「特别说明」。）",
+   "field": "中国古代文学 / 辞赋学",
+   "bioConfidence": "高",
+   "bioSource": "https://www.nju.edu.cn/info/3191/234021.htm",
+   "py": "xujie",
+   "ab": "xj"
+  },
+  {
    "id": "master-003",
    "asMentor": 0,
    "asStudent": 1,
@@ -6314,6 +6333,24 @@ window.LINEAGE_DATA = {
     "学者库既有边（学位论文题录）"
    ],
    "channel": ""
+  },
+  {
+   "student": "bnu-043",
+   "mentor": "ext-许结",
+   "year": null,
+   "type": "硕士",
+   "strength": "间接",
+   "evidence": [
+    {
+     "text": "用户提供线索：陶冉硕士导师为许结，给出 CNKI 学位论文摘要页链接；该页自动访问被安全验证拦截，导师栏未能逐字复核。可核旁证：北京师范大学教师主页记「南京大学文学硕士」；南京大学文学院 2016 年硕士统考拟录取名单中国语言文学栏列「102846210804809 陶冉」；南京大学文学院 2019 届优秀毕业生院系推荐名单列「陶冉 MG1608048」。年份留空，待 CNKI 题录页面或学位原件复核。",
+     "url": "https://kns.cnki.net/kcms2/article/abstract?v=ztslYhGLiG547BRE-7HTJmThYtAV5h7rjC6DfSUqYb_FjrjEgtuGkDQ7dlZ1wLFgFuIOzablzyuL2ayzWnpMJmndrAL45_4GyFkGZBWBFirLLgKTpAIFrUZqCv2vpmYYQkdvlskgbtSSLV57iN_j4w==&uniplatform=NZKPT&language=CHS"
+    }
+   ],
+   "sources": [
+    "学者库既有边（用户提供线索（中国知网 CNKI 学位论文摘要页；安全验证未复核））"
+   ],
+   "channel": "硕士阶段（南京大学文学院中国语言文学；2016 拟录取，2019 届毕业；题录待核）",
+   "flag": "题录待核：硕士导师为许结据用户提供的 CNKI 学位论文摘要页线索；页面自动访问被安全验证拦截，导师栏未能逐字复核，暂列间接档。南大文学院 2016 拟录取名单与 2019 届优秀毕业生名单仅能核其求学时段，不证导师。"
   },
   {
    "student": "bnu-044",
@@ -19102,274 +19139,22 @@ window.LINEAGE_DATA = {
      "url": "https://m.thepaper.cn/yidian_promDetail.jsp?contid=2551434&from=yidian"
     }
    ]
-  },
-  {
-   "a": "ext-王炳照",
-   "b": "ext-曹卫东",
-   "org": "外源导师",
-   "label": "同事：外源导师",
-   "evidence": [
-    {
-     "text": "外源导师 师资名单",
-     "url": ""
-    }
-   ]
-  },
-  {
-   "a": "ext-王炳照",
-   "b": "ext-刘锡庆",
-   "org": "外源导师",
-   "label": "同事：外源导师",
-   "evidence": [
-    {
-     "text": "外源导师 师资名单",
-     "url": ""
-    }
-   ]
-  },
-  {
-   "a": "ext-王炳照",
-   "b": "ext-刘宁",
-   "org": "外源导师",
-   "label": "同事：外源导师",
-   "evidence": [
-    {
-     "text": "外源导师 师资名单",
-     "url": ""
-    }
-   ]
-  },
-  {
-   "a": "ext-王炳照",
-   "b": "ext-杨庆蕙",
-   "org": "外源导师",
-   "label": "同事：外源导师",
-   "evidence": [
-    {
-     "text": "外源导师 师资名单",
-     "url": ""
-    }
-   ]
-  },
-  {
-   "a": "ext-王炳照",
-   "b": "ext-刘石",
-   "org": "外源导师",
-   "label": "同事：外源导师",
-   "evidence": [
-    {
-     "text": "外源导师 师资名单",
-     "url": ""
-    }
-   ]
-  },
-  {
-   "a": "ext-王炳照",
-   "b": "ext-王韫佳",
-   "org": "外源导师",
-   "label": "同事：外源导师",
-   "evidence": [
-    {
-     "text": "外源导师 师资名单",
-     "url": ""
-    }
-   ]
-  },
-  {
-   "a": "ext-曹卫东",
-   "b": "ext-刘锡庆",
-   "org": "外源导师",
-   "label": "同事：外源导师",
-   "evidence": [
-    {
-     "text": "外源导师 师资名单",
-     "url": ""
-    }
-   ]
-  },
-  {
-   "a": "ext-曹卫东",
-   "b": "ext-刘宁",
-   "org": "外源导师",
-   "label": "同事：外源导师",
-   "evidence": [
-    {
-     "text": "外源导师 师资名单",
-     "url": ""
-    }
-   ]
-  },
-  {
-   "a": "ext-曹卫东",
-   "b": "ext-杨庆蕙",
-   "org": "外源导师",
-   "label": "同事：外源导师",
-   "evidence": [
-    {
-     "text": "外源导师 师资名单",
-     "url": ""
-    }
-   ]
-  },
-  {
-   "a": "ext-曹卫东",
-   "b": "ext-刘石",
-   "org": "外源导师",
-   "label": "同事：外源导师",
-   "evidence": [
-    {
-     "text": "外源导师 师资名单",
-     "url": ""
-    }
-   ]
-  },
-  {
-   "a": "ext-曹卫东",
-   "b": "ext-王韫佳",
-   "org": "外源导师",
-   "label": "同事：外源导师",
-   "evidence": [
-    {
-     "text": "外源导师 师资名单",
-     "url": ""
-    }
-   ]
-  },
-  {
-   "a": "ext-刘锡庆",
-   "b": "ext-刘宁",
-   "org": "外源导师",
-   "label": "同事：外源导师",
-   "evidence": [
-    {
-     "text": "外源导师 师资名单",
-     "url": ""
-    }
-   ]
-  },
-  {
-   "a": "ext-刘锡庆",
-   "b": "ext-杨庆蕙",
-   "org": "外源导师",
-   "label": "同事：外源导师",
-   "evidence": [
-    {
-     "text": "外源导师 师资名单",
-     "url": ""
-    }
-   ]
-  },
-  {
-   "a": "ext-刘锡庆",
-   "b": "ext-刘石",
-   "org": "外源导师",
-   "label": "同事：外源导师",
-   "evidence": [
-    {
-     "text": "外源导师 师资名单",
-     "url": ""
-    }
-   ]
-  },
-  {
-   "a": "ext-刘锡庆",
-   "b": "ext-王韫佳",
-   "org": "外源导师",
-   "label": "同事：外源导师",
-   "evidence": [
-    {
-     "text": "外源导师 师资名单",
-     "url": ""
-    }
-   ]
-  },
-  {
-   "a": "ext-刘宁",
-   "b": "ext-杨庆蕙",
-   "org": "外源导师",
-   "label": "同事：外源导师",
-   "evidence": [
-    {
-     "text": "外源导师 师资名单",
-     "url": ""
-    }
-   ]
-  },
-  {
-   "a": "ext-刘宁",
-   "b": "ext-刘石",
-   "org": "外源导师",
-   "label": "同事：外源导师",
-   "evidence": [
-    {
-     "text": "外源导师 师资名单",
-     "url": ""
-    }
-   ]
-  },
-  {
-   "a": "ext-刘宁",
-   "b": "ext-王韫佳",
-   "org": "外源导师",
-   "label": "同事：外源导师",
-   "evidence": [
-    {
-     "text": "外源导师 师资名单",
-     "url": ""
-    }
-   ]
-  },
-  {
-   "a": "ext-杨庆蕙",
-   "b": "ext-刘石",
-   "org": "外源导师",
-   "label": "同事：外源导师",
-   "evidence": [
-    {
-     "text": "外源导师 师资名单",
-     "url": ""
-    }
-   ]
-  },
-  {
-   "a": "ext-杨庆蕙",
-   "b": "ext-王韫佳",
-   "org": "外源导师",
-   "label": "同事：外源导师",
-   "evidence": [
-    {
-     "text": "外源导师 师资名单",
-     "url": ""
-    }
-   ]
-  },
-  {
-   "a": "ext-刘石",
-   "b": "ext-王韫佳",
-   "org": "外源导师",
-   "label": "同事：外源导师",
-   "evidence": [
-    {
-     "text": "外源导师 师资名单",
-     "url": ""
-    }
-   ]
   }
  ],
  "stats": {
-  "edges": 264,
-  "fromLibrary": 99,
+  "edges": 265,
+  "fromLibrary": 100,
   "fromSearch": 165,
   "scholarNodes": 191,
   "masterNodes": 28,
-  "externalNodes": 111,
-  "colleagueEdges": 798,
-  "totalScholars": 212,
-  "extWithBio": 104,
+  "externalNodes": 112,
+  "colleagueEdges": 777,
+  "totalScholars": 213,
+  "extWithBio": 105,
   "memoirEdges": 7,
   "relTypes": {
    "博士": 147,
-   "硕士": 69,
+   "硕士": 70,
    "受业": 18,
    "博士后": 10,
    "就学期间受教": 9,

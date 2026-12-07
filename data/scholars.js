@@ -1044,12 +1044,25 @@ window.BNU_DATA = {
    "birthplace": "安徽省",
    "studyProv": "",
    "almaMater": "",
-   "career": [],
+   "career": [
+    {
+     "year": 2016,
+     "text": "南京大学文学院中国语言文学硕士拟录取（南大文学院官网）"
+    },
+    {
+     "year": 2019,
+     "text": "南京大学优秀毕业生院系推荐（南大文学院官网）"
+    },
+    {
+     "year": null,
+     "text": "硕士导师许结据用户提供 CNKI 线索待复核"
+    }
+   ],
    "works": [],
    "homepage": "http://faculty.bnu.edu.cn/~RNNbee/zh_CN/index.htm",
    "source": "https://wxy.bnu.edu.cn/yjdw/wyxyjs/index.htm",
    "fetched": "2026-10-21",
-   "note": "教师系统主页（未抓取正文）；籍贯据人工核实：陶冉,安徽六安人,首都师范大学文学学士,南京大学文学硕士,香港中文大学哲学博士,北京大学中国语言文学系博士后。主要研究方向为中国文学理论批评史、音乐与诗学、乐府学、古琴文化。　｜籍贯　｜北京师范大学教师个人主页（官方）　｜https://faculty.bnu.edu.cn/taoran/zh_CN/index.htm",
+   "note": "教师系统主页（未抓取正文）；籍贯据人工核实：陶冉,安徽六安人,首都师范大学文学学士,南京大学文学硕士,香港中文大学哲学博士,北京大学中国语言文学系博士后。主要研究方向为中国文学理论批评史、音乐与诗学、乐府学、古琴文化。　｜籍贯　｜北京师范大学教师个人主页（官方）　｜https://faculty.bnu.edu.cn/taoran/zh_CN/index.htm　｜硕士阶段（2026-12-08 补录）　｜据用户提供的 CNKI 学位论文摘要页线索，硕士导师为许结；该页自动访问被安全验证拦截，导师栏未能逐字复核，暂列间接档、特别说明已在世表标出。北师大教师主页记「南京大学文学硕士」；南大文学院 2016 年硕士统考拟录取名单列「102846210804809 陶冉」，2019 届优秀毕业生院系推荐名单列「陶冉 MG1608048」，二者可核求学时段，不证导师。　｜https://kns.cnki.net/kcms2/article/abstract?v=ztslYhGLiG547BRE-7HTJmThYtAV5h7rjC6DfSUqYb_FjrjEgtuGkDQ7dlZ1wLFgFuIOzablzyuL2ayzWnpMJmndrAL45_4GyFkGZBWBFirLLgKTpAIFrUZqCv2vpmYYQkdvlskgbtSSLV57iN_j4w==&uniplatform=NZKPT&language=CHS　｜旁证：https://chin.nju.edu.cn/tzgg/yjs/20160323/i35741.html　｜旁证：https://chin.nju.edu.cn/tzgg/yjs/20190412/i36270.html",
    "org": "文艺学研究所",
    "demo": false
   },
@@ -5285,6 +5298,27 @@ window.BNU_DATA = {
    "org": "外源导师",
    "external": true,
    "demo": false
+  },
+  {
+   "id": "ext-许结",
+   "name": "许结",
+   "gender": "",
+   "birth": null,
+   "title": "外源导师",
+   "discipline": "",
+   "interests": [],
+   "birthplace": "",
+   "studyProv": "",
+   "almaMater": "",
+   "career": [],
+   "works": [],
+   "homepage": "",
+   "source": "",
+   "fetched": "",
+   "note": "由师承关系接入的外源导师（非中文系师资名录）",
+   "org": "外源导师",
+   "external": true,
+   "demo": false
   }
  ],
  "masters": [
@@ -7584,6 +7618,20 @@ window.BNU_DATA = {
    "note": "北京大学研究生院「博士论文答辩」公告：「张高媛　王韫佳　中国语言文学系　汉语言文字学　清末以来北京话的押韵实践与当代北京话押韵感知研究　20230523 09:00　中文系人文学苑115室」。按：这是答辩公告，答辩时间不等于学位授予年，故年份留空；导师据公告导师栏，论文题据公告原题照录。",
    "channel": "",
    "sourceType": "学者库既有边（北京大学研究生院博士论文答辩公告）"
+  },
+  {
+   "student": "bnu-043",
+   "mentor": "ext-许结",
+   "type": "硕士",
+   "evidence": [
+    {
+     "text": "用户提供线索：陶冉硕士导师为许结，给出 CNKI 学位论文摘要页链接；该页自动访问被安全验证拦截，导师栏未能逐字复核。可核旁证：北京师范大学教师主页记「南京大学文学硕士」；南京大学文学院 2016 年硕士统考拟录取名单中国语言文学栏列「102846210804809 陶冉」；南京大学文学院 2019 届优秀毕业生院系推荐名单列「陶冉 MG1608048」。年份留空，待 CNKI 题录页面或学位原件复核。",
+     "url": "https://kns.cnki.net/kcms2/article/abstract?v=ztslYhGLiG547BRE-7HTJmThYtAV5h7rjC6DfSUqYb_FjrjEgtuGkDQ7dlZ1wLFgFuIOzablzyuL2ayzWnpMJmndrAL45_4GyFkGZBWBFirLLgKTpAIFrUZqCv2vpmYYQkdvlskgbtSSLV57iN_j4w==&uniplatform=NZKPT&language=CHS"
+    }
+   ],
+   "note": "用户提供线索：陶冉硕士导师为许结，给出 CNKI 学位论文摘要页链接；该页自动访问被安全验证拦截，导师栏未能逐字复核。可核旁证：北京师范大学教师主页记「南京大学文学硕士」；南京大学文学院 2016 年硕士统考拟录取名单中国语言文学栏列「102846210804809 陶冉」；南京大学文学院 2019 届优秀毕业生院系推荐名单列「陶冉 MG1608048」。年份留空，待 CNKI 题录页面或学位原件复核。",
+   "channel": "硕士阶段（南京大学文学院中国语言文学；2016 拟录取，2019 届毕业；题录待核）",
+   "sourceType": "用户提供线索（中国知网 CNKI 学位论文摘要页；安全验证未复核）"
   }
  ],
  "coauthorEdges": [],
@@ -17686,279 +17734,6 @@ window.BNU_DATA = {
     {
      "text": "清华大学中文系（曾执教北师大） 师资名单",
      "url": "https://m.thepaper.cn/yidian_promDetail.jsp?contid=2551434&from=yidian"
-    }
-   ]
-  },
-  {
-   "source": "ext-王炳照",
-   "target": "ext-曹卫东",
-   "type": "colleague",
-   "label": "同事：外源导师",
-   "org": "外源导师",
-   "evidence": [
-    {
-     "text": "外源导师 师资名单",
-     "url": ""
-    }
-   ]
-  },
-  {
-   "source": "ext-王炳照",
-   "target": "ext-刘锡庆",
-   "type": "colleague",
-   "label": "同事：外源导师",
-   "org": "外源导师",
-   "evidence": [
-    {
-     "text": "外源导师 师资名单",
-     "url": ""
-    }
-   ]
-  },
-  {
-   "source": "ext-王炳照",
-   "target": "ext-刘宁",
-   "type": "colleague",
-   "label": "同事：外源导师",
-   "org": "外源导师",
-   "evidence": [
-    {
-     "text": "外源导师 师资名单",
-     "url": ""
-    }
-   ]
-  },
-  {
-   "source": "ext-王炳照",
-   "target": "ext-杨庆蕙",
-   "type": "colleague",
-   "label": "同事：外源导师",
-   "org": "外源导师",
-   "evidence": [
-    {
-     "text": "外源导师 师资名单",
-     "url": ""
-    }
-   ]
-  },
-  {
-   "source": "ext-王炳照",
-   "target": "ext-刘石",
-   "type": "colleague",
-   "label": "同事：外源导师",
-   "org": "外源导师",
-   "evidence": [
-    {
-     "text": "外源导师 师资名单",
-     "url": ""
-    }
-   ]
-  },
-  {
-   "source": "ext-王炳照",
-   "target": "ext-王韫佳",
-   "type": "colleague",
-   "label": "同事：外源导师",
-   "org": "外源导师",
-   "evidence": [
-    {
-     "text": "外源导师 师资名单",
-     "url": ""
-    }
-   ]
-  },
-  {
-   "source": "ext-曹卫东",
-   "target": "ext-刘锡庆",
-   "type": "colleague",
-   "label": "同事：外源导师",
-   "org": "外源导师",
-   "evidence": [
-    {
-     "text": "外源导师 师资名单",
-     "url": ""
-    }
-   ]
-  },
-  {
-   "source": "ext-曹卫东",
-   "target": "ext-刘宁",
-   "type": "colleague",
-   "label": "同事：外源导师",
-   "org": "外源导师",
-   "evidence": [
-    {
-     "text": "外源导师 师资名单",
-     "url": ""
-    }
-   ]
-  },
-  {
-   "source": "ext-曹卫东",
-   "target": "ext-杨庆蕙",
-   "type": "colleague",
-   "label": "同事：外源导师",
-   "org": "外源导师",
-   "evidence": [
-    {
-     "text": "外源导师 师资名单",
-     "url": ""
-    }
-   ]
-  },
-  {
-   "source": "ext-曹卫东",
-   "target": "ext-刘石",
-   "type": "colleague",
-   "label": "同事：外源导师",
-   "org": "外源导师",
-   "evidence": [
-    {
-     "text": "外源导师 师资名单",
-     "url": ""
-    }
-   ]
-  },
-  {
-   "source": "ext-曹卫东",
-   "target": "ext-王韫佳",
-   "type": "colleague",
-   "label": "同事：外源导师",
-   "org": "外源导师",
-   "evidence": [
-    {
-     "text": "外源导师 师资名单",
-     "url": ""
-    }
-   ]
-  },
-  {
-   "source": "ext-刘锡庆",
-   "target": "ext-刘宁",
-   "type": "colleague",
-   "label": "同事：外源导师",
-   "org": "外源导师",
-   "evidence": [
-    {
-     "text": "外源导师 师资名单",
-     "url": ""
-    }
-   ]
-  },
-  {
-   "source": "ext-刘锡庆",
-   "target": "ext-杨庆蕙",
-   "type": "colleague",
-   "label": "同事：外源导师",
-   "org": "外源导师",
-   "evidence": [
-    {
-     "text": "外源导师 师资名单",
-     "url": ""
-    }
-   ]
-  },
-  {
-   "source": "ext-刘锡庆",
-   "target": "ext-刘石",
-   "type": "colleague",
-   "label": "同事：外源导师",
-   "org": "外源导师",
-   "evidence": [
-    {
-     "text": "外源导师 师资名单",
-     "url": ""
-    }
-   ]
-  },
-  {
-   "source": "ext-刘锡庆",
-   "target": "ext-王韫佳",
-   "type": "colleague",
-   "label": "同事：外源导师",
-   "org": "外源导师",
-   "evidence": [
-    {
-     "text": "外源导师 师资名单",
-     "url": ""
-    }
-   ]
-  },
-  {
-   "source": "ext-刘宁",
-   "target": "ext-杨庆蕙",
-   "type": "colleague",
-   "label": "同事：外源导师",
-   "org": "外源导师",
-   "evidence": [
-    {
-     "text": "外源导师 师资名单",
-     "url": ""
-    }
-   ]
-  },
-  {
-   "source": "ext-刘宁",
-   "target": "ext-刘石",
-   "type": "colleague",
-   "label": "同事：外源导师",
-   "org": "外源导师",
-   "evidence": [
-    {
-     "text": "外源导师 师资名单",
-     "url": ""
-    }
-   ]
-  },
-  {
-   "source": "ext-刘宁",
-   "target": "ext-王韫佳",
-   "type": "colleague",
-   "label": "同事：外源导师",
-   "org": "外源导师",
-   "evidence": [
-    {
-     "text": "外源导师 师资名单",
-     "url": ""
-    }
-   ]
-  },
-  {
-   "source": "ext-杨庆蕙",
-   "target": "ext-刘石",
-   "type": "colleague",
-   "label": "同事：外源导师",
-   "org": "外源导师",
-   "evidence": [
-    {
-     "text": "外源导师 师资名单",
-     "url": ""
-    }
-   ]
-  },
-  {
-   "source": "ext-杨庆蕙",
-   "target": "ext-王韫佳",
-   "type": "colleague",
-   "label": "同事：外源导师",
-   "org": "外源导师",
-   "evidence": [
-    {
-     "text": "外源导师 师资名单",
-     "url": ""
-    }
-   ]
-  },
-  {
-   "source": "ext-刘石",
-   "target": "ext-王韫佳",
-   "type": "colleague",
-   "label": "同事：外源导师",
-   "org": "外源导师",
-   "evidence": [
-    {
-     "text": "外源导师 师资名单",
-     "url": ""
     }
    ]
   }
