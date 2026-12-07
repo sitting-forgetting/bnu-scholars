@@ -1565,7 +1565,7 @@ window.LINEAGE_DATA = {
   {
    "id": "bnu-105",
    "asMentor": 0,
-   "asStudent": 0,
+   "asStudent": 1,
    "name": "史玲玲",
    "kind": "scholar",
    "title": "讲师",
@@ -4689,6 +4689,25 @@ window.LINEAGE_DATA = {
    "ab": "cwd"
   },
   {
+   "id": "ext-李强",
+   "asMentor": 1,
+   "asStudent": 0,
+   "name": "李强",
+   "kind": "external",
+   "title": "外源导师",
+   "org": "外源导师",
+   "discipline": "",
+   "birth": null,
+   "death": null,
+   "year": null,
+   "identity": "社会学家（1950—2023）。1978—1985 年就读中国人民大学国际政治系，获法学学士、硕士学位；1985—1999 年在中国人民大学社会学研究所、社会学系任教，历任讲师、副教授、教授、系主任，1995 年评定为博士生导师。1999 年 9 月调入清华大学，任社会学系首任系主任、人文社会科学学院院长、社会科学学院首任院长，2018 年入选清华大学首批文科资深教授。研究社会分层与流动、贫困问题、收入分配。（据中国人民大学社会学视野网人物页与中国社会学会讣告，身份可核；与史玲玲的师承关系另见该边「特别说明」。）",
+   "field": "社会学 / 社会分层与流动",
+   "bioConfidence": "高",
+   "bioSource": "https://sociologyol.ruc.edu.cn/shxyj/xjrw/qb/qbL/db07073d2ed845658879f7b6f73f618f.htm",
+   "py": "liqiang",
+   "ab": "lq"
+  },
+  {
    "id": "ext-杨庆蕙",
    "asMentor": 1,
    "asStudent": 0,
@@ -7764,6 +7783,24 @@ window.LINEAGE_DATA = {
     "北京大学研究生院官方优博名单\"导师\"栏"
    ],
    "channel": "北京大学艺术学院艺术学理论博士（2012.8—2016.7）"
+  },
+  {
+   "student": "bnu-105",
+   "mentor": "ext-李强",
+   "year": null,
+   "type": "博士",
+   "strength": "直接",
+   "evidence": [
+    {
+     "text": "中国人民大学图书馆「云书房」馆藏学位论文题录逐字记录：「【题名/责任者】项目嵌入与大众反应:社会影响评价的理论、方法和实证研究.史玲玲」；「【出版发行项】北京:中国人民大学,2009」；「【个人责任者】史玲玲 博士」；「【个人次要责任者】李强」；「【团体次要责任者】225社会学所（系）」；「【学位论文附注】博士论文:中国人民大学:2009」；索书号 D-2009-030301-001。学位论文题录中「个人次要责任者」即导师位置，故据此录博士师承。旁证：社会学视野数据库作者页记「毕业于中国人民大学，获法学（社会学）博士学位」。",
+     "url": "https://vstudy.ruc.edu.cn/mystudy/searchDetail/m7ae535f1567cd2652cc53830e41413d0"
+    }
+   ],
+   "sources": [
+    "学者库既有边（中国人民大学图书馆馆藏学位论文题录（官方书目））"
+   ],
+   "channel": "博士阶段（中国人民大学社会学系；2009；馆藏索书号 D-2009-030301-001）",
+   "flag": "字段语义说明：人大图书馆馆藏题录原文为「个人次要责任者：李强」「学位论文附注：博士论文:中国人民大学:2009」，未出现「导师」二字；本库按学位论文编目惯例把「个人次要责任者」视为导师位置，故列直接档。李强 1985—1999 年任中国人民大学社会学系教授、系主任，1995 年评为博导，1999 年调清华；题录仍记其为次要责任者，不据此推断实际指导地点或授课形式。"
   },
   {
    "student": "bnu-106",
@@ -19216,18 +19253,18 @@ window.LINEAGE_DATA = {
   }
  ],
  "stats": {
-  "edges": 267,
-  "fromLibrary": 102,
+  "edges": 268,
+  "fromLibrary": 103,
   "fromSearch": 165,
   "scholarNodes": 191,
   "masterNodes": 28,
-  "externalNodes": 114,
+  "externalNodes": 115,
   "colleagueEdges": 777,
-  "totalScholars": 215,
-  "extWithBio": 107,
+  "totalScholars": 216,
+  "extWithBio": 108,
   "memoirEdges": 7,
   "relTypes": {
-   "博士": 148,
+   "博士": 149,
    "硕士": 70,
    "受业": 18,
    "博士后": 11,

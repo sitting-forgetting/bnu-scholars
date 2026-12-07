@@ -53,7 +53,7 @@
   "@id": "https://sitting-forgetting.github.io/bnu-scholars/data/lineage.jsonld",
   "@type": "schema:Dataset",
   "name": "京师学林 · 北师大中文系师承谱系（Linked Data 导出）",
-  "description": "267 条师承传承事件（每条挂证据原文与来源 URL）与 333 位谱系人物。与 site/data/lineage.js 同源生成，只含库内已存储字段，不做推断性补写；无年份的边保持无 startDate（留空即结论）。",
+  "description": "268 条师承传承事件（每条挂证据原文与来源 URL）与 334 位谱系人物。与 site/data/lineage.js 同源生成，只含库内已存储字段，不做推断性补写；无年份的边保持无 startDate（留空即结论）。",
   "dateModified": "2026-12-08",
   "version": "v20261208",
   "usageInfo": "https://sitting-forgetting.github.io/bnu-scholars/data-sources.html",
@@ -2394,9 +2394,10 @@
       "knowsAbout": [
         "民俗学（民间文学）"
       ],
-      "description": "籍贯据人工核实：史玲玲(1974-),女,内蒙古自治区呼和浩特市人,清华大学社会学系讲师,主要从事社会影响评价研究,清华大学人文社会科学学院,北京100084　｜籍贯　｜《河北学刊》2010年第1期第106—112页《探索适合中国国情的社会影响评价指标体系》「作者简介」栏（时代人物智库转载全文）　｜https://ems86.com/（学习者已确认：此条与本人为同一人，证据可用）",
+      "description": "籍贯据人工核实：史玲玲(1974-),女,内蒙古自治区呼和浩特市人,清华大学社会学系讲师,主要从事社会影响评价研究,清华大学人文社会科学学院,北京100084　｜籍贯　｜《河北学刊》2010年第1期第106—112页《探索适合中国国情的社会影响评价指标体系》「作者简介」栏（时代人物智库转载全文）　｜https://ems86.com/（学习者已确认：此条与本人为同一人，证据可用）　｜师承补录（2026-12-08）　｜中国人民大学图书馆「云书房」馆藏学位论文题录逐字记：题名/责任者「项目嵌入与大众反应:社会影响评价的理论、方法和实证研究.史玲玲」；出版发行项「北京:中国人民大学,2009」；个人责任者「史玲玲 博士」；个人次要责任者「李强」；团体次要责任者「225社会学所（系）」；学位论文附注「博士论文:中国人民大学:2009」；索书号 D-2009-030301-001。学位论文题录的「个人次要责任者」为导师位置，故录史玲玲←李强博士边（直接档）。旁证：中国社会科学网社会学视野数据库作者页记史玲玲「毕业于中国人民大学，获法学（社会学）博士学位」，与李强长期合作署名《探索适合中国国情的社会影响评价指标体系》《「社会影响评价」及其在我国的应用》（李强第一作者）。　｜题录：https://vstudy.ruc.edu.cn/mystudy/searchDetail/m7ae535f1567cd2652cc53830e41413d0　｜导师身份：https://sociologyol.ruc.edu.cn/shxyj/xjrw/qb/qbL/db07073d2ed845658879f7b6f73f618f.htm　｜生平：http://csa.cass.cn/xxdt/xhdt/202312/t20231216_5717605.shtml",
       "recordSource": "https://wxy.bnu.edu.cn/yjdw/mjwxyjs/2e711049f31847079fd2fa9d994031fc.htm",
-      "fetched": "2026-10-21"
+      "fetched": "2026-10-21",
+      "asStudent": 1
     },
     {
       "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-106",
@@ -6286,6 +6287,23 @@
       },
       "description": "由师承关系接入的外源导师（非中文系师资名录）",
       "asMentor": 2
+    },
+    {
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-%E6%9D%8E%E5%BC%BA",
+      "@type": [
+        "crm:E21_Person",
+        "schema:Person"
+      ],
+      "name": "李强",
+      "kind": "external",
+      "jobTitle": "外源导师",
+      "affiliation": "外源导师",
+      "knowsAbout": [
+        "社会学 / 社会分层与流动"
+      ],
+      "description": "社会学家（1950—2023）。1978—1985 年就读中国人民大学国际政治系，获法学学士、硕士学位；1985—1999 年在中国人民大学社会学研究所、社会学系任教，历任讲师、副教授、教授、系主任，1995 年评定为博士生导师。1999 年 9 月调入清华大学，任社会学系首任系主任、人文社会科学学院院长、社会科学学院首任院长，2018 年入选清华大学首批文科资深教授。研究社会分层与流动、贫困问题、收入分配。（据中国人民大学社会学视野网人物页与中国社会学会讣告，身份可核；与史玲玲的师承关系另见该边「特别说明」。）",
+      "bioConfidence": "高",
+      "asMentor": 1
     },
     {
       "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-%E6%9D%A8%E5%BA%86%E8%95%99",
@@ -11793,6 +11811,35 @@
           "@type": "bnu:Evidence",
           "description": "北京大学研究生院《2016年度北京大学优秀博士学位论文名单》第55行：\"55 艺术学院 唐璐璐 艺术学理论 文化遗产保护与旅游开发的协调机制研究——基于比利时布鲁日案例 叶朗\"。表头：\"序号／系所名称／作者姓名／专业名称／论文题目／导师\"。",
           "url": "https://grs.pku.edu.cn/tzgg/50118yjsy260200.htm"
+        }
+      ]
+    },
+    {
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-105#edge-ext-李强",
+      "@type": [
+        "crm:E7_Activity",
+        "schema:Event"
+      ],
+      "name": "李强 → 史玲玲（博士）",
+      "student": {
+        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-105",
+        "name": "史玲玲"
+      },
+      "mentor": {
+        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-%E6%9D%8E%E5%BC%BA",
+        "name": "李强"
+      },
+      "relType": "博士",
+      "strength": "直接",
+      "channel": "博士阶段（中国人民大学社会学系；2009；馆藏索书号 D-2009-030301-001）",
+      "source": [
+        "学者库既有边（中国人民大学图书馆馆藏学位论文题录（官方书目））"
+      ],
+      "evidence": [
+        {
+          "@type": "bnu:Evidence",
+          "description": "中国人民大学图书馆「云书房」馆藏学位论文题录逐字记录：「【题名/责任者】项目嵌入与大众反应:社会影响评价的理论、方法和实证研究.史玲玲」；「【出版发行项】北京:中国人民大学,2009」；「【个人责任者】史玲玲 博士」；「【个人次要责任者】李强」；「【团体次要责任者】225社会学所（系）」；「【学位论文附注】博士论文:中国人民大学:2009」；索书号 D-2009-030301-001。学位论文题录中「个人次要责任者」即导师位置，故据此录博士师承。旁证：社会学视野数据库作者页记「毕业于中国人民大学，获法学（社会学）博士学位」。",
+          "url": "https://vstudy.ruc.edu.cn/mystudy/searchDetail/m7ae535f1567cd2652cc53830e41413d0"
         }
       ]
     },
