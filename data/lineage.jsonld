@@ -53,9 +53,9 @@
   "@id": "https://sitting-forgetting.github.io/bnu-scholars/data/lineage.jsonld",
   "@type": "schema:Dataset",
   "name": "京师学林 · 北师大中文系师承谱系（Linked Data 导出）",
-  "description": "242 条师承传承事件（每条挂证据原文与来源 URL）与 313 位谱系人物。与 site/data/lineage.js 同源生成，只含库内已存储字段，不做推断性补写；无年份的边保持无 startDate（留空即结论）。",
-  "dateModified": "2026-11-26",
-  "version": "v20261126",
+  "description": "263 条师承传承事件（每条挂证据原文与来源 URL）与 329 位谱系人物。与 site/data/lineage.js 同源生成，只含库内已存储字段，不做推断性补写；无年份的边保持无 startDate（留空即结论）。",
+  "dateModified": "2026-12-07",
+  "version": "v20261207",
   "usageInfo": "https://sitting-forgetting.github.io/bnu-scholars/data-sources.html",
   "@graph": [
     {
@@ -788,14 +788,14 @@
         "文艺学"
       ],
       "inLineageYear": {
-        "@value": "2002",
+        "@value": "1990",
         "@type": "xsd:gYear"
       },
       "description": "籍贯据官网简介原文：山西晋城人（看。请升级您的浏览器到\n山西晋城人，文学博士，）",
       "recordSource": "https://wxy.bnu.edu.cn/yjdw/wyxyjs/f7b887bd868f46da899b3fb3564e935b.htm",
       "fetched": "2026-10-21",
       "asMentor": 1,
-      "asStudent": 1
+      "asStudent": 2
     },
     {
       "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-034",
@@ -835,13 +835,13 @@
         "主要从事文学理论和现代诗学研究"
       ],
       "inLineageYear": {
-        "@value": "2002",
+        "@value": "1997",
         "@type": "xsd:gYear"
       },
       "description": "籍贯据官网简介原文：浙江省仙居县（个人简介\n1971年生于浙江省仙居县，现为北京师范大学）",
       "recordSource": "https://wxy.bnu.edu.cn/yjdw/wyxyjs/7ca7038689634227a31316bfa2c47544.htm",
       "fetched": "2026-10-21",
-      "asStudent": 1
+      "asStudent": 2
     },
     {
       "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-036",
@@ -2649,7 +2649,7 @@
       "recordSource": "https://wxy.bnu.edu.cn/yjdw/ltxls/5cbc7d9b2c5541a78527cc648b8c7d3a.htm",
       "fetched": "2026-10-21",
       "asMentor": 2,
-      "asStudent": 1
+      "asStudent": 2
     },
     {
       "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-118",
@@ -3148,6 +3148,10 @@
       "knowsAbout": [
         "从事当代文学批评、文艺理论、媒介文化、传播学理论研究"
       ],
+      "inLineageYear": {
+        "@value": "1988",
+        "@type": "xsd:gYear"
+      },
       "recordSource": "https://wxy.bnu.edu.cn/yjdw/ltxls/4f54f3986a464945aebe0431ac064d32.htm",
       "fetched": "2026-10-21",
       "asStudent": 1
@@ -3816,7 +3820,399 @@
       "asStudent": 1
     },
     {
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-191",
+      "@type": [
+        "crm:E21_Person",
+        "schema:Person"
+      ],
+      "name": "罗钢",
+      "kind": "scholar",
+      "jobTitle": "教授",
+      "affiliation": "清华大学中文系（曾执教北师大）",
+      "knowsAbout": [
+        "文艺学",
+        "西方文论",
+        "叙事学",
+        "文化研究",
+        "中国现代文艺思想史"
+      ],
+      "birthDate": {
+        "@value": "1954",
+        "@type": "xsd:gYear"
+      },
+      "inLineageYear": {
+        "@value": "1987",
+        "@type": "xsd:gYear"
+      },
+      "description": "学脉收录（现已不在北师大）：现任清华大学中文系教授，本库因其为北师大文艺学博士点首届博士、文艺学教研室「四大金刚」之一而收录。博士导师黄药眠，据北师大学位论文服务系统题录（1987，《历史汇流中的抉择》，导师黄药眠）。题录年份 1987 为论文年，官方记 1988 年获学位（皮书数据库作者简介、澎湃新闻「开山大师兄」访谈），两说并存不合并。童庆炳口述史载 1984 年首届博士生三人：王一川、罗钢、张本楠，黄药眠任导师、童庆炳任副导师。另：本库已排除同名之法学院 2011 级法律硕士罗钢（导师林艳琴）。",
+      "url": "https://www.zhongwen.tsinghua.edu.cn/info/1192/1865.htm",
+      "recordSource": "https://m.thepaper.cn/yidian_promDetail.jsp?contid=2551434&from=yidian",
+      "fetched": "2026-12-07",
+      "asStudent": 1
+    },
+    {
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-192",
+      "@type": [
+        "crm:E21_Person",
+        "schema:Person"
+      ],
+      "name": "王一川",
+      "kind": "scholar",
+      "jobTitle": "教授",
+      "affiliation": "北京大学艺术学院（曾执教北师大）",
+      "knowsAbout": [
+        "文艺学",
+        "美学",
+        "艺术学理论",
+        "修辞论美学",
+        "中国现代学",
+        "文化研究"
+      ],
+      "birthDate": {
+        "@value": "1959",
+        "@type": "xsd:gYear"
+      },
+      "inLineageYear": {
+        "@value": "1987",
+        "@type": "xsd:gYear"
+      },
+      "description": "学脉收录（现已不在北师大）：2011 年 1 月起任北京大学艺术学院院长，现兼北京师范大学文学院文艺学研究所教授、北师大文艺学研究中心学术委员会原主任。本库因其为北师大文艺学博士点首届博士、「四大金刚」之一、并为本库陈太胜的博士导师而由外源节点升为正式学者。博士导师黄药眠，据北师大学位论文服务系统题录（1987，《意义的瞬间生成——西方体验美学的超越性结构（下）》，中文系，导师黄药眠）。题录 1987 为论文年，北大官网记 1988 年获博士学位，两说并存。北大官网记其 1984 年起任教北师大，李春青回忆文记 1985 年经齐大卫推荐来校，两说并存。",
+      "url": "https://www.art.pku.edu.cn/bflm/wyc/index.htm",
+      "recordSource": "http://scholar.pku.edu.cn/ycwang/bio",
+      "fetched": "2026-12-07",
+      "asMentor": 1,
+      "asStudent": 1
+    },
+    {
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-193",
+      "@type": [
+        "crm:E21_Person",
+        "schema:Person"
+      ],
+      "name": "张海明",
+      "kind": "scholar",
+      "jobTitle": "教授",
+      "affiliation": "清华大学中文系（曾执教北师大）",
+      "knowsAbout": [
+        "中国古代文学",
+        "中国古代文论",
+        "魏晋玄学与文学",
+        "中国古典文献学"
+      ],
+      "birthDate": {
+        "@value": "1957",
+        "@type": "xsd:gYear"
+      },
+      "inLineageYear": {
+        "@value": "1985",
+        "@type": "xsd:gYear"
+      },
+      "description": "学脉收录（现已不在北师大）：2007 年 7 月调任清华大学中文系教授，本库因其为北师大文艺学教研室「四大金刚」之一而收录。师承分硕博两阶段，非两说冲突：硕士 1985 年文艺学（清华官网载学历段，未载导师姓名；李春青回忆文称其为钟子翱学生，该条标回忆转述）；博士 1991—1994 中国古典文献学，师从启功（清华新闻网原文「1991年在职师从启功先生攻读中国古典文献学专业博士，1994年7月获博士学位」，与学位论文题录 1994《玄学与魏晋六朝文学》导师启功互证）。回忆文记书名作《经与纬的交织》，官方作《经与纬的交结》，以官方为准。籍贯官方未载，留空不推断。",
+      "url": "https://www.zhongwen.tsinghua.edu.cn/info/1192/1867.htm",
+      "recordSource": "https://www.tsinghua.edu.cn/info/1907/75435.htm",
+      "fetched": "2026-12-07",
+      "asStudent": 2
+    },
+    {
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-194",
+      "@type": [
+        "crm:E21_Person",
+        "schema:Person"
+      ],
+      "name": "黄卓越",
+      "kind": "scholar",
+      "jobTitle": "教授",
+      "affiliation": "北京语言大学（曾求学北师大）",
+      "knowsAbout": [
+        "文艺学",
+        "中国文学批评史",
+        "明代文学思想",
+        "文化研究",
+        "国际汉学"
+      ],
+      "birthDate": {
+        "@value": "1957",
+        "@type": "xsd:gYear"
+      },
+      "inLineageYear": {
+        "@value": "1988",
+        "@type": "xsd:gYear"
+      },
+      "description": "学脉收录（现已不在北师大）：现任北京语言大学教授，兼北京师范大学文艺学研究中心学术委员会委员、兼职教授。硕士导师童庆炳，据北师大学位论文服务系统题录（1988，《艺术范式导论》，导师童庆炳）；该论文即《艺术心理范式》（天津百花文艺出版社1991）的前身，属童庆炳主持的文艺心理学课题成果。1994 年博士学位论文的导师，官方简介与题录均未载，留空待补，不推断。李春青回忆文记 1990 年下半年在旧主楼 618 室会议上由黄卓越提议「转向文化」，属回忆转述。 赵勇《无间同撑一博点——童庆炳与王向峰二先生的那次强强联手》，《艺术广角》2024 年第 1 期（公众号全文 https://mp.weixin.qq.com/s?__biz=MzI3ODk0NDY3OA==&mid=2247490384&idx=1&sn=266d6c295bb314ce7b22159161f99cc7 ）。该文记载其 1991 年入学时点上没有导师，论文写完无法答辩，王向峰破例出任答辩委员会主席。故库内「1994 博士、导师未载」的缺口是当年的制度事实，非检索遗漏；题录导师栏空白不补写。",
+      "url": "https://get.blcu.edu.cn/info/1091/2443.htm",
+      "recordSource": "https://skxb.jsu.edu.cn/CN/10.3969/j.issn.1007-4074.2013.01.015",
+      "fetched": "2026-12-07",
+      "asStudent": 1
+    },
+    {
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-195",
+      "@type": [
+        "crm:E21_Person",
+        "schema:Person"
+      ],
+      "name": "陶东风",
+      "kind": "scholar",
+      "jobTitle": "教授",
+      "affiliation": "广州大学人文学院（曾求学北师大）",
+      "knowsAbout": [
+        "文艺学",
+        "当代中国文艺思潮",
+        "文化研究",
+        "大众文化"
+      ],
+      "birthDate": {
+        "@value": "1959",
+        "@type": "xsd:gYear"
+      },
+      "inLineageYear": {
+        "@value": "1990",
+        "@type": "xsd:gYear"
+      },
+      "description": "学脉收录（现已不在北师大）：现任广州大学人文学院教授，兼北京师范大学文艺学研究中心兼职博士生导师。校勘：北师大学位论文服务系统题录作者栏作「陶东海」（1990，导师黄药眠，中文系，《庄子与中国美学》），2026-12-07 经核对系统原始记录确认为「陶东风」之误；题录照录原文，本库人物与师承边用正名。题录 1990 为论文年，广州大学官网记 1991 年获学位，符合本库「题录年≠学位年」口径。《中国古代心理美学六论》1990 年 9 月获首届全国青年优秀美学学术成果奖（首都师范大学官网）。「日常生活审美化」「反本质主义与文艺学学科反思」两场讨论的主要发起者（据李春青回忆文，属回忆转述）。",
+      "url": "http://rw.gzhu.edu.cn/info/1093/7040.htm",
+      "recordSource": "http://iccs.gzhu.edu.cn/info/1050/1010.htm",
+      "fetched": "2026-12-07",
+      "asStudent": 1
+    },
+    {
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-196",
+      "@type": [
+        "crm:E21_Person",
+        "schema:Person"
+      ],
+      "name": "陶水平",
+      "kind": "scholar",
+      "jobTitle": "教授",
+      "affiliation": "江西师范大学文学院（曾求学北师大）",
+      "knowsAbout": [
+        "文艺学",
+        "美学与文艺学基础理论",
+        "西方马克思主义美学",
+        "中西比较文论",
+        "王夫之诗学",
+        "中国古典美学"
+      ],
+      "birthDate": {
+        "@value": "1958",
+        "@type": "xsd:gYear"
+      },
+      "inLineageYear": {
+        "@value": "1987",
+        "@type": "xsd:gYear"
+      },
+      "description": "学脉收录（现已不在北师大）：现任江西师范大学文学院教授，兼北京师范大学文艺学研究中心兼职研究员。本硕博均在北京师范大学中文系，师从童庆炳（专著作者简介原文：「1985年、1987年、1999年先后毕业于北京师范大学中文系本科、硕士和博士……师从童庆炳先生」）。博士据学位论文题录（1999，《船山诗学研究》，导师童庆炳）；硕士 1987 据出版物作者简介，题录中未检得该条。《审美态度心理学》为童庆炳主持文艺心理学课题成果之一。《中华美学的感兴精神》2026 年获第十届教育部科学研究优秀成果奖（人文社会科学）三等奖（江西师范大学官网）。",
+      "url": "https://www.jxnu.edu.cn/2026/0702/c137a295991/page.htm",
+      "recordSource": "https://thinker.cnki.net/bookStore/chapter/chapterdetail?bookcode=9787520137065000_30&type=chapter",
+      "fetched": "2026-12-07",
+      "asStudent": 1
+    },
+    {
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-197",
+      "@type": [
+        "crm:E21_Person",
+        "schema:Person"
+      ],
+      "name": "王志耕",
+      "kind": "scholar",
+      "jobTitle": "教授",
+      "affiliation": "南开大学文学院（曾求学北师大）",
+      "knowsAbout": [
+        "比较文学与世界文学",
+        "俄罗斯宗教文化与俄罗斯文学关系",
+        "俄苏文论",
+        "比较文学"
+      ],
+      "birthDate": {
+        "@value": "1959",
+        "@type": "xsd:gYear"
+      },
+      "inLineageYear": {
+        "@value": "2000",
+        "@type": "xsd:gYear"
+      },
+      "description": "学脉收录（现已不在北师大）：2001 年 7 月起任南开大学文学院教授，曾兼北师大文艺学研究中心兼职研究员（2001—2016）、专职研究员（2016—2022）。博士导师程正民，南开官网原文「1997-2000年就读于北京师范大学文艺学专业，师从程正民教授，获博士学位」，与学位论文题录（2000，导师程正民）互证。硕士阶段师从华东师范大学王智量，属外校求学经历，按本库口径不接入本图。《宗教文化语境下的陀思妥耶夫斯基诗学》收入《文化与诗学》丛书（李春青回忆文记 2001 年，南开官网记 2003 年 12 月出版，两说并存）。",
+      "url": "https://wxy.nankai.edu.cn/2019/1101/c18317a244214/page.htm",
+      "recordSource": "https://wxy.nankai.edu.cn/2019/0912/c15858a203547/page.htm",
+      "fetched": "2026-12-07",
+      "asStudent": 1
+    },
+    {
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-200",
+      "@type": [
+        "crm:E21_Person",
+        "schema:Person"
+      ],
+      "name": "赵炎秋",
+      "kind": "scholar",
+      "jobTitle": "教授",
+      "affiliation": "湖南师范大学文学院（曾求学北师大）",
+      "knowsAbout": [
+        "文艺学",
+        "比较文学与世界文学",
+        "形象理论",
+        "小说叙事理论"
+      ],
+      "birthDate": {
+        "@value": "1953",
+        "@type": "xsd:gYear"
+      },
+      "inLineageYear": {
+        "@value": "1996",
+        "@type": "xsd:gYear"
+      },
+      "description": "北师大学位论文服务系统题录：1996 博士《语言与形象——对形象理论的再探讨》，导师栏童庆炳。湖南师范大学文学院官网与社科处专家页记其为该校教授、文艺学学科负责人、博导，北师大博士。机构与职称据官网，师承据题录；属「已离开北师大」的求学者，按口径入正式名录。",
+      "url": "https://sdwxy.hunnu.edu.cn/info/1184/1488.htm",
+      "recordSource": "https://skc.hunnu.edu.cn/info/1009/1091.htm",
+      "fetched": "2026-12-07",
+      "asStudent": 1
+    },
+    {
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-201",
+      "@type": [
+        "crm:E21_Person",
+        "schema:Person"
+      ],
+      "name": "李建盛",
+      "kind": "scholar",
+      "affiliation": "北京外国语大学中文学院（曾求学北师大）",
+      "knowsAbout": [
+        "文艺学",
+        "文艺理论",
+        "比较文论",
+        "比较美学"
+      ],
+      "inLineageYear": {
+        "@value": "1996",
+        "@type": "xsd:gYear"
+      },
+      "description": "北师大学位论文服务系统题录：1996 博士《在诗与哲学的途中——庄子美学思想的现代阐释》，导师栏童庆炳。北外中文学院官网记其 1996 年北师大中文系博士毕业，现任该校教授（二级）、博导，研究方向文艺理论、比较文论、比较美学。生年官网未载，留空不猜。属「已离开北师大」的求学者，按口径入正式名录。",
+      "url": "https://iei.bfsu.edu.cn/info/1130/2831.htm",
+      "recordSource": "https://iei.bfsu.edu.cn/info/1130/2831.htm",
+      "fetched": "2026-12-07",
+      "asStudent": 1
+    },
+    {
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-202",
+      "@type": [
+        "crm:E21_Person",
+        "schema:Person"
+      ],
+      "name": "千华",
+      "kind": "scholar",
+      "knowsAbout": [
+        "文艺学",
+        "作家人格与艺术创造"
+      ],
+      "inLineageYear": {
+        "@value": "1997",
+        "@type": "xsd:gYear"
+      },
+      "description": "身份待补：公开检索仅获国家图书馆学位论文题录——1997 年北京师范大学文艺学博士，论文《艺术创造之光——作家人格特质研究》，导师童庆炳。网络所见「叶千华」为另一位诗人，不能视为同一人，故机构、职称、生年一律留空，不猜。",
+      "recordSource": "http://read.nlc.cn/allSearch/searchDetail?fid=012002618621&indexName=data_408&searchType=&showType=1",
+      "fetched": "2026-12-07",
+      "asStudent": 1
+    },
+    {
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-203",
+      "@type": [
+        "crm:E21_Person",
+        "schema:Person"
+      ],
+      "name": "郜积意",
+      "kind": "scholar",
+      "jobTitle": "教授",
+      "affiliation": "湖南大学岳麓书院（曾求学北师大）",
+      "knowsAbout": [
+        "文艺学",
+        "两汉经学文献",
+        "古历学",
+        "《公羊》学"
+      ],
+      "inLineageYear": {
+        "@value": "1997",
+        "@type": "xsd:gYear"
+      },
+      "description": "北师大学位论文服务系统题录：1997 博士《西汉文学思想研究》，导师栏童庆炳。北京大学高校古籍整理研究工作委员会「学科带头人」页记其为湖南大学岳麓书院教授、博导，曾任福建师范大学经学研究所所长；研究方向为两汉经学文献。机构据该页，师承据题录。属「已离开北师大」的求学者，按口径入正式名录。",
+      "recordSource": "https://gwh.pku.edu.cn/jgjs/hndxgjzlyjs/xkdtr.htm",
+      "fetched": "2026-12-07",
+      "asStudent": 1
+    },
+    {
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-204",
+      "@type": [
+        "crm:E21_Person",
+        "schema:Person"
+      ],
+      "name": "魏家川",
+      "kind": "scholar",
+      "jobTitle": "副教授",
+      "affiliation": "首都师范大学文学院（曾求学北师大）",
+      "knowsAbout": [
+        "文艺学",
+        "文学理论",
+        "艺术理论",
+        "美学",
+        "文化研究"
+      ],
+      "birthDate": {
+        "@value": "1964",
+        "@type": "xsd:gYear"
+      },
+      "inLineageYear": {
+        "@value": "1997",
+        "@type": "xsd:gYear"
+      },
+      "description": "北师大学位论文服务系统题录：1997 博士《中国古代审美诗学三论》，导师栏童庆炳。国家出版发行信息公共服务平台作者简介记其 1964 年 12 月生，1984 年考入北师大中文系，1989/1992/1997 分获学士、外国文学硕士、文艺学博士，1997 年起任教首都师范大学文学院；皮书数据库作者页记职称副教授。2025 年一所中学的讲座新闻称「教授」，与院系/数据库的「副教授」不一致，暂从后者，两说并存。属「已离开北师大」的求学者，按口径入正式名录。",
+      "url": "https://www.pishu.com.cn/skwx_ps/expertsDetail?SiteID=14&authorID=816320",
+      "recordSource": "https://book.cppinfo.cn/Encyclopedias/home/Index/3229817",
+      "fetched": "2026-12-07",
+      "asStudent": 1
+    },
+    {
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-205",
+      "@type": [
+        "crm:E21_Person",
+        "schema:Person"
+      ],
+      "name": "杨乃乔",
+      "kind": "scholar",
+      "jobTitle": "教授",
+      "affiliation": "复旦大学中文系（曾求学北师大）",
+      "knowsAbout": [
+        "比较文学与世界文学",
+        "比较文学",
+        "比较诗学",
+        "中西艺术理论比较",
+        "美术批评"
+      ],
+      "birthDate": {
+        "@value": "1955",
+        "@type": "xsd:gYear"
+      },
+      "description": "北师大学位论文题录：1995 文艺学博士（题录导师栏待核，本条师承据赵勇《无间同撑一博点》：王向峰自述「李春青和杨乃乔成了我首次在北师指导的博士生」，李春青核实「我和乃乔是92年进来」，赵勇按「王老师则是当之无愧的指导教师」）。机构、职称、生年据《学术月刊》杨乃乔教授访谈：「现为复旦大学中文系教授、博士生导师」。属「已离开北师大」的求学者，按口径入正式名录。",
+      "url": "https://xsyk021.com/article/id/16e3ded1-38a3-4ce0-9a95-fb888c889fa7",
+      "recordSource": "https://xsyk021.com/article/id/16e3ded1-38a3-4ce0-9a95-fb888c889fa7",
+      "fetched": "2026-12-07",
+      "asStudent": 1
+    },
+    {
       "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-001",
+      "@type": [
+        "crm:E21_Person",
+        "schema:Person"
+      ],
+      "name": "王向峰",
+      "kind": "external",
+      "jobTitle": "外源导师（待入藏）",
+      "knowsAbout": [
+        "文艺学 / 美学"
+      ],
+      "description": "辽宁大学中文系教授、文艺学博士生导师；1990 年由国务院学位委员会第三批直接评定为文艺学博导，1990—1993 年受聘为北师大文艺学博士点唯一导师、学术带头人，学生以其名义领名招生、在辽大培养、回北师大答辩；2022 年 7 月 9 日逝世（北国网 2022-07-12 报道，享年 91）。生年据百科类站点作 1932，按本库口径不据回忆推算，birth 字段留空。",
+      "bioConfidence": "中",
+      "asMentor": 2
+    },
+    {
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-002",
       "@type": [
         "crm:E21_Person",
         "schema:Person"
@@ -3836,7 +4232,7 @@
       "asMentor": 2
     },
     {
-      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-002",
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-003",
       "@type": [
         "crm:E21_Person",
         "schema:Person"
@@ -3856,7 +4252,7 @@
       "asMentor": 2
     },
     {
-      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-003",
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-004",
       "@type": [
         "crm:E21_Person",
         "schema:Person"
@@ -3876,7 +4272,7 @@
       "asMentor": 1
     },
     {
-      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-004",
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-005",
       "@type": [
         "crm:E21_Person",
         "schema:Person"
@@ -3891,7 +4287,7 @@
       "asMentor": 1
     },
     {
-      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-005",
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-006",
       "@type": [
         "crm:E21_Person",
         "schema:Person"
@@ -3911,7 +4307,7 @@
       "asMentor": 1
     },
     {
-      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-006",
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-007",
       "@type": [
         "crm:E21_Person",
         "schema:Person"
@@ -3931,7 +4327,7 @@
       "asMentor": 1
     },
     {
-      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-007",
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-008",
       "@type": [
         "crm:E21_Person",
         "schema:Person"
@@ -3951,7 +4347,7 @@
       "asMentor": 1
     },
     {
-      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-008",
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-009",
       "@type": [
         "crm:E21_Person",
         "schema:Person"
@@ -3971,7 +4367,7 @@
       "asMentor": 1
     },
     {
-      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-009",
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-010",
       "@type": [
         "crm:E21_Person",
         "schema:Person"
@@ -3987,7 +4383,7 @@
       "asMentor": 1
     },
     {
-      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-010",
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-011",
       "@type": [
         "crm:E21_Person",
         "schema:Person"
@@ -4007,7 +4403,7 @@
       "asMentor": 1
     },
     {
-      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-011",
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-012",
       "@type": [
         "crm:E21_Person",
         "schema:Person"
@@ -4027,7 +4423,7 @@
       "asMentor": 1
     },
     {
-      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-012",
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-013",
       "@type": [
         "crm:E21_Person",
         "schema:Person"
@@ -4047,7 +4443,7 @@
       "asMentor": 1
     },
     {
-      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-013",
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-014",
       "@type": [
         "crm:E21_Person",
         "schema:Person"
@@ -4067,7 +4463,7 @@
       "asMentor": 1
     },
     {
-      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-014",
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-015",
       "@type": [
         "crm:E21_Person",
         "schema:Person"
@@ -4087,7 +4483,7 @@
       "asMentor": 1
     },
     {
-      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-015",
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-016",
       "@type": [
         "crm:E21_Person",
         "schema:Person"
@@ -4107,7 +4503,7 @@
       "asMentor": 1
     },
     {
-      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-016",
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-017",
       "@type": [
         "crm:E21_Person",
         "schema:Person"
@@ -4127,7 +4523,7 @@
       "asMentor": 1
     },
     {
-      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-017",
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-018",
       "@type": [
         "crm:E21_Person",
         "schema:Person"
@@ -4147,7 +4543,7 @@
       "asMentor": 1
     },
     {
-      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-018",
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-019",
       "@type": [
         "crm:E21_Person",
         "schema:Person"
@@ -4167,7 +4563,7 @@
       "asMentor": 1
     },
     {
-      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-019",
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-020",
       "@type": [
         "crm:E21_Person",
         "schema:Person"
@@ -4187,7 +4583,7 @@
       "asMentor": 1
     },
     {
-      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-020",
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-021",
       "@type": [
         "crm:E21_Person",
         "schema:Person"
@@ -4203,7 +4599,7 @@
       "asMentor": 1
     },
     {
-      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-021",
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-022",
       "@type": [
         "crm:E21_Person",
         "schema:Person"
@@ -4219,7 +4615,7 @@
       "asMentor": 1
     },
     {
-      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-022",
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-023",
       "@type": [
         "crm:E21_Person",
         "schema:Person"
@@ -4239,7 +4635,7 @@
       "asMentor": 1
     },
     {
-      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-023",
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-024",
       "@type": [
         "crm:E21_Person",
         "schema:Person"
@@ -4259,7 +4655,7 @@
       "asMentor": 1
     },
     {
-      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-024",
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-025",
       "@type": [
         "crm:E21_Person",
         "schema:Person"
@@ -4279,7 +4675,7 @@
       "asMentor": 1
     },
     {
-      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-025",
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-026",
       "@type": [
         "crm:E21_Person",
         "schema:Person"
@@ -4299,7 +4695,7 @@
       "asMentor": 1
     },
     {
-      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-026",
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-027",
       "@type": [
         "crm:E21_Person",
         "schema:Person"
@@ -4319,7 +4715,7 @@
       "asMentor": 1
     },
     {
-      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-027",
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-028",
       "@type": [
         "crm:E21_Person",
         "schema:Person"
@@ -4339,7 +4735,7 @@
       "asMentor": 1
     },
     {
-      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-028",
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-029",
       "@type": [
         "crm:E21_Person",
         "schema:Person"
@@ -4359,7 +4755,7 @@
       "asMentor": 1
     },
     {
-      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-029",
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-030",
       "@type": [
         "crm:E21_Person",
         "schema:Person"
@@ -4375,7 +4771,7 @@
       "asMentor": 1
     },
     {
-      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-030",
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-031",
       "@type": [
         "crm:E21_Person",
         "schema:Person"
@@ -4395,7 +4791,7 @@
       "asMentor": 1
     },
     {
-      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-031",
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-032",
       "@type": [
         "crm:E21_Person",
         "schema:Person"
@@ -4415,7 +4811,7 @@
       "asMentor": 1
     },
     {
-      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-032",
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-033",
       "@type": [
         "crm:E21_Person",
         "schema:Person"
@@ -4435,7 +4831,7 @@
       "asMentor": 1
     },
     {
-      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-033",
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-034",
       "@type": [
         "crm:E21_Person",
         "schema:Person"
@@ -4455,7 +4851,7 @@
       "asMentor": 1
     },
     {
-      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-034",
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-035",
       "@type": [
         "crm:E21_Person",
         "schema:Person"
@@ -4475,7 +4871,7 @@
       "asMentor": 1
     },
     {
-      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-035",
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-036",
       "@type": [
         "crm:E21_Person",
         "schema:Person"
@@ -4495,7 +4891,7 @@
       "asMentor": 1
     },
     {
-      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-036",
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-037",
       "@type": [
         "crm:E21_Person",
         "schema:Person"
@@ -4515,7 +4911,7 @@
       "asMentor": 1
     },
     {
-      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-037",
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-038",
       "@type": [
         "crm:E21_Person",
         "schema:Person"
@@ -4535,7 +4931,7 @@
       "asMentor": 1
     },
     {
-      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-038",
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-039",
       "@type": [
         "crm:E21_Person",
         "schema:Person"
@@ -4555,7 +4951,7 @@
       "asMentor": 1
     },
     {
-      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-039",
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-040",
       "@type": [
         "crm:E21_Person",
         "schema:Person"
@@ -4575,7 +4971,7 @@
       "asMentor": 1
     },
     {
-      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-040",
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-041",
       "@type": [
         "crm:E21_Person",
         "schema:Person"
@@ -4595,7 +4991,7 @@
       "asMentor": 1
     },
     {
-      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-041",
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-042",
       "@type": [
         "crm:E21_Person",
         "schema:Person"
@@ -4615,7 +5011,7 @@
       "asMentor": 1
     },
     {
-      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-042",
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-043",
       "@type": [
         "crm:E21_Person",
         "schema:Person"
@@ -4635,7 +5031,7 @@
       "asMentor": 1
     },
     {
-      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-043",
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-044",
       "@type": [
         "crm:E21_Person",
         "schema:Person"
@@ -4655,7 +5051,7 @@
       "asMentor": 1
     },
     {
-      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-044",
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-045",
       "@type": [
         "crm:E21_Person",
         "schema:Person"
@@ -4675,7 +5071,7 @@
       "asMentor": 1
     },
     {
-      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-045",
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-046",
       "@type": [
         "crm:E21_Person",
         "schema:Person"
@@ -4695,7 +5091,7 @@
       "asMentor": 1
     },
     {
-      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-046",
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-047",
       "@type": [
         "crm:E21_Person",
         "schema:Person"
@@ -4715,7 +5111,7 @@
       "asMentor": 1
     },
     {
-      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-047",
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-048",
       "@type": [
         "crm:E21_Person",
         "schema:Person"
@@ -4735,7 +5131,7 @@
       "asMentor": 1
     },
     {
-      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-048",
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-049",
       "@type": [
         "crm:E21_Person",
         "schema:Person"
@@ -4751,7 +5147,7 @@
       "asMentor": 1
     },
     {
-      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-049",
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-050",
       "@type": [
         "crm:E21_Person",
         "schema:Person"
@@ -4771,7 +5167,7 @@
       "asMentor": 1
     },
     {
-      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-050",
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-051",
       "@type": [
         "crm:E21_Person",
         "schema:Person"
@@ -4787,7 +5183,7 @@
       "asMentor": 1
     },
     {
-      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-051",
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-052",
       "@type": [
         "crm:E21_Person",
         "schema:Person"
@@ -4803,7 +5199,7 @@
       "asMentor": 1
     },
     {
-      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-052",
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-053",
       "@type": [
         "crm:E21_Person",
         "schema:Person"
@@ -4823,7 +5219,7 @@
       "asMentor": 1
     },
     {
-      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-053",
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-054",
       "@type": [
         "crm:E21_Person",
         "schema:Person"
@@ -4839,7 +5235,7 @@
       "asMentor": 1
     },
     {
-      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-054",
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-055",
       "@type": [
         "crm:E21_Person",
         "schema:Person"
@@ -4859,7 +5255,7 @@
       "asMentor": 1
     },
     {
-      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-055",
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-056",
       "@type": [
         "crm:E21_Person",
         "schema:Person"
@@ -4879,7 +5275,7 @@
       "asMentor": 1
     },
     {
-      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-056",
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-057",
       "@type": [
         "crm:E21_Person",
         "schema:Person"
@@ -4899,7 +5295,7 @@
       "asMentor": 1
     },
     {
-      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-057",
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-058",
       "@type": [
         "crm:E21_Person",
         "schema:Person"
@@ -4919,7 +5315,7 @@
       "asMentor": 1
     },
     {
-      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-058",
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-059",
       "@type": [
         "crm:E21_Person",
         "schema:Person"
@@ -4935,7 +5331,22 @@
       "asMentor": 1
     },
     {
-      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-059",
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-060",
+      "@type": [
+        "crm:E21_Person",
+        "schema:Person"
+      ],
+      "name": "李衍柱",
+      "kind": "external",
+      "jobTitle": "外源导师（待入藏）",
+      "inLineageYear": {
+        "@value": "1987",
+        "@type": "xsd:gYear"
+      },
+      "asMentor": 1
+    },
+    {
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-061",
       "@type": [
         "crm:E21_Person",
         "schema:Person"
@@ -4955,7 +5366,7 @@
       "asMentor": 1
     },
     {
-      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-060",
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-062",
       "@type": [
         "crm:E21_Person",
         "schema:Person"
@@ -4975,7 +5386,7 @@
       "asMentor": 1
     },
     {
-      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-061",
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-063",
       "@type": [
         "crm:E21_Person",
         "schema:Person"
@@ -4995,7 +5406,7 @@
       "asMentor": 1
     },
     {
-      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-062",
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-064",
       "@type": [
         "crm:E21_Person",
         "schema:Person"
@@ -5015,7 +5426,7 @@
       "asMentor": 1
     },
     {
-      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-063",
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-065",
       "@type": [
         "crm:E21_Person",
         "schema:Person"
@@ -5035,7 +5446,7 @@
       "asMentor": 1
     },
     {
-      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-064",
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-066",
       "@type": [
         "crm:E21_Person",
         "schema:Person"
@@ -5050,7 +5461,7 @@
       "asMentor": 1
     },
     {
-      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-065",
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-067",
       "@type": [
         "crm:E21_Person",
         "schema:Person"
@@ -5070,7 +5481,7 @@
       "asMentor": 1
     },
     {
-      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-066",
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-068",
       "@type": [
         "crm:E21_Person",
         "schema:Person"
@@ -5090,7 +5501,7 @@
       "asMentor": 1
     },
     {
-      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-067",
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-069",
       "@type": [
         "crm:E21_Person",
         "schema:Person"
@@ -5110,7 +5521,7 @@
       "asMentor": 1
     },
     {
-      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-068",
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-070",
       "@type": [
         "crm:E21_Person",
         "schema:Person"
@@ -5130,27 +5541,7 @@
       "asMentor": 1
     },
     {
-      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-069",
-      "@type": [
-        "crm:E21_Person",
-        "schema:Person"
-      ],
-      "name": "王一川",
-      "kind": "external",
-      "jobTitle": "外源导师（待入藏）",
-      "knowsAbout": [
-        "文艺学/艺术理论"
-      ],
-      "inLineageYear": {
-        "@value": "1999",
-        "@type": "xsd:gYear"
-      },
-      "description": "北京大学艺术学院教授、博士生导师（1959.2— ），四川沐川人，曾任北大艺术学院院长、北师大艺术与传媒学院院长，教育部“长江学者”特聘教授，研究文艺美学、艺术理论与文化现代性",
-      "bioConfidence": "高",
-      "asMentor": 1
-    },
-    {
-      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-070",
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-071",
       "@type": [
         "crm:E21_Person",
         "schema:Person"
@@ -5170,7 +5561,7 @@
       "asMentor": 1
     },
     {
-      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-071",
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-072",
       "@type": [
         "crm:E21_Person",
         "schema:Person"
@@ -5190,7 +5581,7 @@
       "asMentor": 1
     },
     {
-      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-072",
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-073",
       "@type": [
         "crm:E21_Person",
         "schema:Person"
@@ -5210,7 +5601,7 @@
       "asMentor": 1
     },
     {
-      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-073",
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-074",
       "@type": [
         "crm:E21_Person",
         "schema:Person"
@@ -5230,7 +5621,7 @@
       "asMentor": 1
     },
     {
-      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-074",
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-075",
       "@type": [
         "crm:E21_Person",
         "schema:Person"
@@ -5250,7 +5641,7 @@
       "asMentor": 1
     },
     {
-      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-075",
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-076",
       "@type": [
         "crm:E21_Person",
         "schema:Person"
@@ -5270,7 +5661,7 @@
       "asMentor": 1
     },
     {
-      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-076",
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-077",
       "@type": [
         "crm:E21_Person",
         "schema:Person"
@@ -5290,7 +5681,7 @@
       "asMentor": 1
     },
     {
-      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-077",
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-078",
       "@type": [
         "crm:E21_Person",
         "schema:Person"
@@ -5306,7 +5697,7 @@
       "asMentor": 1
     },
     {
-      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-078",
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-079",
       "@type": [
         "crm:E21_Person",
         "schema:Person"
@@ -5322,7 +5713,7 @@
       "asMentor": 1
     },
     {
-      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-079",
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-080",
       "@type": [
         "crm:E21_Person",
         "schema:Person"
@@ -5342,7 +5733,7 @@
       "asMentor": 1
     },
     {
-      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-080",
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-081",
       "@type": [
         "crm:E21_Person",
         "schema:Person"
@@ -5362,7 +5753,7 @@
       "asMentor": 1
     },
     {
-      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-081",
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-082",
       "@type": [
         "crm:E21_Person",
         "schema:Person"
@@ -5382,7 +5773,7 @@
       "asMentor": 1
     },
     {
-      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-082",
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-083",
       "@type": [
         "crm:E21_Person",
         "schema:Person"
@@ -5402,7 +5793,7 @@
       "asMentor": 1
     },
     {
-      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-083",
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-084",
       "@type": [
         "crm:E21_Person",
         "schema:Person"
@@ -5422,7 +5813,7 @@
       "asMentor": 1
     },
     {
-      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-084",
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-085",
       "@type": [
         "crm:E21_Person",
         "schema:Person"
@@ -5442,7 +5833,7 @@
       "asMentor": 1
     },
     {
-      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-085",
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-086",
       "@type": [
         "crm:E21_Person",
         "schema:Person"
@@ -5462,7 +5853,7 @@
       "asMentor": 1
     },
     {
-      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-086",
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-087",
       "@type": [
         "crm:E21_Person",
         "schema:Person"
@@ -5482,7 +5873,7 @@
       "asMentor": 1
     },
     {
-      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-087",
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-088",
       "@type": [
         "crm:E21_Person",
         "schema:Person"
@@ -5502,7 +5893,7 @@
       "asMentor": 1
     },
     {
-      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-088",
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-089",
       "@type": [
         "crm:E21_Person",
         "schema:Person"
@@ -5522,7 +5913,7 @@
       "asMentor": 1
     },
     {
-      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-089",
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-090",
       "@type": [
         "crm:E21_Person",
         "schema:Person"
@@ -5542,7 +5933,7 @@
       "asMentor": 1
     },
     {
-      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-090",
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-091",
       "@type": [
         "crm:E21_Person",
         "schema:Person"
@@ -5562,7 +5953,7 @@
       "asMentor": 1
     },
     {
-      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-091",
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-092",
       "@type": [
         "crm:E21_Person",
         "schema:Person"
@@ -5582,7 +5973,7 @@
       "asMentor": 1
     },
     {
-      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-092",
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-093",
       "@type": [
         "crm:E21_Person",
         "schema:Person"
@@ -5602,7 +5993,7 @@
       "asMentor": 1
     },
     {
-      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-093",
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-094",
       "@type": [
         "crm:E21_Person",
         "schema:Person"
@@ -5622,7 +6013,7 @@
       "asMentor": 1
     },
     {
-      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-094",
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-095",
       "@type": [
         "crm:E21_Person",
         "schema:Person"
@@ -5642,7 +6033,7 @@
       "asMentor": 1
     },
     {
-      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-095",
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-096",
       "@type": [
         "crm:E21_Person",
         "schema:Person"
@@ -5662,7 +6053,7 @@
       "asMentor": 1
     },
     {
-      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-096",
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-097",
       "@type": [
         "crm:E21_Person",
         "schema:Person"
@@ -5682,7 +6073,7 @@
       "asMentor": 1
     },
     {
-      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-097",
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-098",
       "@type": [
         "crm:E21_Person",
         "schema:Person"
@@ -5702,7 +6093,7 @@
       "asMentor": 1
     },
     {
-      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-098",
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-099",
       "@type": [
         "crm:E21_Person",
         "schema:Person"
@@ -5722,7 +6113,7 @@
       "asMentor": 1
     },
     {
-      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-099",
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-100",
       "@type": [
         "crm:E21_Person",
         "schema:Person"
@@ -5742,7 +6133,7 @@
       "asMentor": 1
     },
     {
-      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-100",
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-101",
       "@type": [
         "crm:E21_Person",
         "schema:Person"
@@ -5762,7 +6153,7 @@
       "asMentor": 1
     },
     {
-      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-101",
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-102",
       "@type": [
         "crm:E21_Person",
         "schema:Person"
@@ -5782,7 +6173,7 @@
       "asMentor": 1
     },
     {
-      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-102",
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-103",
       "@type": [
         "crm:E21_Person",
         "schema:Person"
@@ -5802,7 +6193,7 @@
       "asMentor": 1
     },
     {
-      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-103",
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-104",
       "@type": [
         "crm:E21_Person",
         "schema:Person"
@@ -6028,6 +6419,32 @@
       "asMentor": 5
     },
     {
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=master-014",
+      "@type": [
+        "crm:E21_Person",
+        "schema:Person"
+      ],
+      "name": "黄药眠",
+      "kind": "master",
+      "jobTitle": "先贤",
+      "birthDate": {
+        "@value": "1903",
+        "@type": "xsd:gYear"
+      },
+      "deathDate": {
+        "@value": "1987",
+        "@type": "xsd:gYear"
+      },
+      "inLineageYear": {
+        "@value": "1955",
+        "@type": "xsd:gYear"
+      },
+      "description": "黄药眠（1903-1987），原名黄访、黄恍。广东梅县人。著名的教育家、文艺理论家、美学家和作家。他以学术上鲜明的倾向、独特的见解、丰硕的成果而享誉国内外。后长期在北京师范大学任教，1953年，在黄药眠的亲自指导下，北师大率先在全国成立了第一个文艺理论教研室。",
+      "recordSource": "https://wxy.bnu.edu.cn/xygk/xxms/089a2d4b34f54175b070921e4a5b9179.htm",
+      "fetched": "2026-10-22",
+      "asMentor": 6
+    },
+    {
       "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=master-016",
       "@type": [
         "crm:E21_Person",
@@ -6155,7 +6572,7 @@
       "description": "启功(1912-2005)，姓爱新觉罗，字元白，满族，北京师范大学中文系教授、博士生导师。曾任中国人民政治协商会议全国委员会常务委员、中央文史研究馆馆长、国家文物鉴定委员会主任委员、中国书法家协会名誉主席。他曾受文化部和国家文物局的委托，主持鉴定小组，与其他几位专家一起，对收藏在全国各大城市博物馆的国家级古书画珍品，进行了全面鉴定和甄别，为国家整理、保存了大量古文物精品。",
       "recordSource": "https://wxy.bnu.edu.cn/xygk/xxms/bfd45f621d7e41f0b4301d1a954fd1ef.htm",
       "fetched": "2026-10-22",
-      "asMentor": 7
+      "asMentor": 8
     },
     {
       "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=master-022",
@@ -6166,6 +6583,12 @@
       "name": "童庆炳",
       "kind": "master",
       "jobTitle": "先贤",
+      "knowsAbout": [
+        "文艺学",
+        "文艺心理学",
+        "文化诗学",
+        "中国古代文论"
+      ],
       "birthDate": {
         "@value": "1936",
         "@type": "xsd:gYear"
@@ -6175,12 +6598,14 @@
         "@type": "xsd:gYear"
       },
       "inLineageYear": {
-        "@value": "1981",
+        "@value": "1958",
         "@type": "xsd:gYear"
       },
-      "description": "https://etdlib.bnu.edu.cn/",
-      "recordSource": "2026-10-22",
-      "asMentor": 12
+      "description": "童庆炳（1936—2015），福建连城人，文艺理论家、文艺学家，北京师范大学资深教授。1958 年毕业于北师大中文系并留校，任黄药眠助教，在其指导下学做作品分析与研究。1983 年协助黄药眠申获全国高校第一个文艺学博士点，1984 年起招收博士生。1985 年与钟子翱、梁仲华联名招收 13 名硕士生，后全归其门下。主持文艺心理学、中西比较诗学、文体学、文化诗学等系列集体攻关，2000 年创建教育部",
+      "recordSource": "https://xcb.bnu.edu.cn/xywh/jsff/14059.html",
+      "fetched": "2026-10-22",
+      "asMentor": 19,
+      "asStudent": 1
     },
     {
       "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=master-023",
@@ -6389,13 +6814,14 @@
         "@type": "xsd:gYear"
       },
       "inLineageYear": {
-        "@value": "1998",
+        "@value": "1959",
         "@type": "xsd:gYear"
       },
       "description": "北京师范大学中文系/文学院教授、博士生导师（1937.1.17—2024.2.20），福建厦门人，曾任苏联文学研究所副所长、《苏联文学》杂志常务副主编、中文系主任，研究俄苏文论、文艺心理学与巴赫金诗学",
-      "recordSource": "https://baike.baidu.com/item/%E7%A8%8B%E6%AD%A3%E6%B0%91/1336950",
-      "fetched": "2026-10-24",
-      "asMentor": 1
+      "recordSource": "https://www.chinawriter.com.cn/n1/2022/0301/c405057-32362849.html",
+      "fetched": "2026-12-07",
+      "asMentor": 3,
+      "asStudent": 2
     },
     {
       "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=master-031",
@@ -6628,6 +7054,30 @@
       "asStudent": 1
     },
     {
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=master-039",
+      "@type": [
+        "crm:E21_Person",
+        "schema:Person"
+      ],
+      "name": "钟子翱",
+      "kind": "master",
+      "jobTitle": "先贤",
+      "knowsAbout": [
+        "文艺理论",
+        "美学",
+        "古代文论"
+      ],
+      "inLineageYear": {
+        "@value": "1956",
+        "@type": "xsd:gYear"
+      },
+      "description": "钟子翱，北京师范大学中文系文艺理论教研室教师，黄药眠的大弟子。1947 年考入北京师范大学，毕业留校，历任助教、讲师、副教授、教授。程正民访谈：「我1959年毕业……师从黄药眠先生和他的大弟子钟子翱先生」，并至今珍藏二人批改的作品分析「作业」。1985 年与梁仲华、童庆炳三人联名招收 13 名硕士生，其中与梁仲华合招 9 名；不久患病无法指导，该届学生全部转由童庆炳指导，翌年前后病逝。著有《刘勰论",
+      "recordSource": "https://www.chinawriter.com.cn/n1/2022/0301/c405057-32362849.html",
+      "fetched": "2026-12-07",
+      "asMentor": 2,
+      "asStudent": 1
+    },
+    {
       "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-001#edge-master-016",
       "@type": [
         "crm:E7_Activity",
@@ -6757,7 +7207,7 @@
       ]
     },
     {
-      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-003#edge-ext-083",
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-003#edge-ext-084",
       "@type": [
         "crm:E7_Activity",
         "schema:Event"
@@ -6768,7 +7218,7 @@
         "name": "刘利"
       },
       "mentor": {
-        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-083",
+        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-084",
         "name": "赵振铎"
       },
       "relType": "博士",
@@ -7013,7 +7463,7 @@
       ]
     },
     {
-      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-009#edge-ext-040",
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-009#edge-ext-041",
       "@type": [
         "crm:E7_Activity",
         "schema:Event"
@@ -7024,7 +7474,7 @@
         "name": "胡佳佳"
       },
       "mentor": {
-        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-040",
+        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-041",
         "name": "宋继华"
       },
       "relType": "硕士",
@@ -7078,7 +7528,7 @@
       ]
     },
     {
-      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-010#edge-ext-031",
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-010#edge-ext-032",
       "@type": [
         "crm:E7_Activity",
         "schema:Event"
@@ -7089,7 +7539,7 @@
         "name": "董婧宸"
       },
       "mentor": {
-        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-031",
+        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-032",
         "name": "刘家和"
       },
       "relType": "博士",
@@ -7341,7 +7791,7 @@
       ]
     },
     {
-      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-016#edge-ext-076",
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-016#edge-ext-077",
       "@type": [
         "crm:E7_Activity",
         "schema:Event"
@@ -7352,7 +7802,7 @@
         "name": "孙银新"
       },
       "mentor": {
-        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-076",
+        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-077",
         "name": "葛本仪"
       },
       "relType": "博士",
@@ -7373,7 +7823,7 @@
       ]
     },
     {
-      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-017#edge-ext-043",
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-017#edge-ext-044",
       "@type": [
         "crm:E7_Activity",
         "schema:Event"
@@ -7384,7 +7834,7 @@
         "name": "李晋霞"
       },
       "mentor": {
-        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-043",
+        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-044",
         "name": "张国宪"
       },
       "relType": "博士",
@@ -7405,7 +7855,7 @@
       ]
     },
     {
-      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-017#edge-ext-056",
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-017#edge-ext-057",
       "@type": [
         "crm:E7_Activity",
         "schema:Event"
@@ -7416,7 +7866,7 @@
         "name": "李晋霞"
       },
       "mentor": {
-        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-056",
+        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-057",
         "name": "李宇明"
       },
       "relType": "硕士",
@@ -7433,7 +7883,7 @@
       ]
     },
     {
-      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-017#edge-ext-086",
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-017#edge-ext-087",
       "@type": [
         "crm:E7_Activity",
         "schema:Event"
@@ -7444,7 +7894,7 @@
         "name": "李晋霞"
       },
       "mentor": {
-        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-086",
+        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-087",
         "name": "邢福义"
       },
       "relType": "博士后",
@@ -7493,7 +7943,7 @@
       ]
     },
     {
-      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-019#edge-ext-001",
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-019#edge-ext-002",
       "@type": [
         "crm:E7_Activity",
         "schema:Event"
@@ -7504,7 +7954,7 @@
         "name": "聂大昕"
       },
       "mentor": {
-        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-001",
+        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-002",
         "name": "王洪君"
       },
       "relType": "硕士",
@@ -7521,7 +7971,7 @@
       ]
     },
     {
-      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-019#edge-ext-045",
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-019#edge-ext-046",
       "@type": [
         "crm:E7_Activity",
         "schema:Event"
@@ -7532,7 +7982,7 @@
         "name": "聂大昕"
       },
       "mentor": {
-        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-045",
+        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-046",
         "name": "张英"
       },
       "relType": "博士",
@@ -7549,7 +7999,7 @@
       ]
     },
     {
-      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-019#edge-ext-099",
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-019#edge-ext-100",
       "@type": [
         "crm:E7_Activity",
         "schema:Event"
@@ -7560,7 +8010,7 @@
         "name": "聂大昕"
       },
       "mentor": {
-        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-099",
+        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-100",
         "name": "马颂仁（Pierre Marsone）"
       },
       "relType": "就学期间受教",
@@ -7606,7 +8056,7 @@
       ]
     },
     {
-      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-020#edge-ext-079",
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-020#edge-ext-080",
       "@type": [
         "crm:E7_Activity",
         "schema:Event"
@@ -7617,7 +8067,7 @@
         "name": "曾静涵"
       },
       "mentor": {
-        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-079",
+        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-080",
         "name": "袁毓林"
       },
       "relType": "博士",
@@ -7676,7 +8126,7 @@
       ]
     },
     {
-      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-022#edge-ext-028",
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-022#edge-ext-029",
       "@type": [
         "crm:E7_Activity",
         "schema:Event"
@@ -7687,7 +8137,7 @@
         "name": "张维佳"
       },
       "mentor": {
-        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-028",
+        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-029",
         "name": "冉友侨"
       },
       "relType": "硕士",
@@ -7704,7 +8154,7 @@
       ]
     },
     {
-      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-022#edge-ext-030",
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-022#edge-ext-031",
       "@type": [
         "crm:E7_Activity",
         "schema:Event"
@@ -7715,7 +8165,7 @@
         "name": "张维佳"
       },
       "mentor": {
-        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-030",
+        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-031",
         "name": "刘君惠"
       },
       "relType": "硕士",
@@ -7732,7 +8182,7 @@
       ]
     },
     {
-      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-022#edge-ext-044",
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-022#edge-ext-045",
       "@type": [
         "crm:E7_Activity",
         "schema:Event"
@@ -7743,7 +8193,7 @@
         "name": "张维佳"
       },
       "mentor": {
-        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-044",
+        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-045",
         "name": "张振德"
       },
       "relType": "硕士",
@@ -7760,7 +8210,7 @@
       ]
     },
     {
-      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-022#edge-ext-060",
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-022#edge-ext-062",
       "@type": [
         "crm:E7_Activity",
         "schema:Event"
@@ -7771,7 +8221,7 @@
         "name": "张维佳"
       },
       "mentor": {
-        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-060",
+        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-062",
         "name": "杜道生"
       },
       "relType": "硕士",
@@ -7788,7 +8238,7 @@
       ]
     },
     {
-      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-022#edge-ext-068",
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-022#edge-ext-070",
       "@type": [
         "crm:E7_Activity",
         "schema:Event"
@@ -7799,7 +8249,7 @@
         "name": "张维佳"
       },
       "mentor": {
-        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-068",
+        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-070",
         "name": "潘悟云"
       },
       "relType": "博士",
@@ -7820,7 +8270,7 @@
       ]
     },
     {
-      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-022#edge-ext-089",
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-022#edge-ext-090",
       "@type": [
         "crm:E7_Activity",
         "schema:Event"
@@ -7831,7 +8281,7 @@
         "name": "张维佳"
       },
       "mentor": {
-        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-089",
+        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-090",
         "name": "郭诚永"
       },
       "relType": "硕士",
@@ -7848,7 +8298,7 @@
       ]
     },
     {
-      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-023#edge-ext-001",
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-023#edge-ext-002",
       "@type": [
         "crm:E7_Activity",
         "schema:Event"
@@ -7859,7 +8309,7 @@
         "name": "张和友"
       },
       "mentor": {
-        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-001",
+        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-002",
         "name": "王洪君"
       },
       "relType": "博士",
@@ -7880,7 +8330,7 @@
       ]
     },
     {
-      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-023#edge-ext-042",
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-023#edge-ext-043",
       "@type": [
         "crm:E7_Activity",
         "schema:Event"
@@ -7891,7 +8341,7 @@
         "name": "张和友"
       },
       "mentor": {
-        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-042",
+        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-043",
         "name": "张一舟"
       },
       "relType": "硕士",
@@ -7950,7 +8400,7 @@
       ]
     },
     {
-      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-025#edge-ext-026",
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-025#edge-ext-027",
       "@type": [
         "crm:E7_Activity",
         "schema:Event"
@@ -7961,7 +8411,7 @@
         "name": "周士宏"
       },
       "mentor": {
-        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-026",
+        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-027",
         "name": "傅爱兰"
       },
       "relType": "博士",
@@ -7982,7 +8432,7 @@
       ]
     },
     {
-      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-026#edge-ext-036",
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-026#edge-ext-037",
       "@type": [
         "crm:E7_Activity",
         "schema:Event"
@@ -7993,7 +8443,7 @@
         "name": "王庆"
       },
       "mentor": {
-        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-036",
+        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-037",
         "name": "周流溪"
       },
       "relType": "博士",
@@ -8014,7 +8464,7 @@
       ]
     },
     {
-      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-027#edge-ext-027",
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-027#edge-ext-028",
       "@type": [
         "crm:E7_Activity",
         "schema:Event"
@@ -8025,7 +8475,7 @@
         "name": "汪高武"
       },
       "mentor": {
-        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-027",
+        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-028",
         "name": "党建武"
       },
       "relType": "博士",
@@ -8046,7 +8496,7 @@
       ]
     },
     {
-      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-027#edge-ext-038",
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-027#edge-ext-039",
       "@type": [
         "crm:E7_Activity",
         "schema:Event"
@@ -8057,7 +8507,7 @@
         "name": "汪高武"
       },
       "mentor": {
-        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-038",
+        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-039",
         "name": "孔江平"
       },
       "relType": "博士",
@@ -8078,7 +8528,7 @@
       ]
     },
     {
-      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-028#edge-ext-088",
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-028#edge-ext-089",
       "@type": [
         "crm:E7_Activity",
         "schema:Event"
@@ -8089,7 +8539,7 @@
         "name": "钟蔚苹"
       },
       "mentor": {
-        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-088",
+        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-089",
         "name": "郭必之（Bit Chee KWOK）"
       },
       "relType": "博士",
@@ -8111,7 +8561,7 @@
       ]
     },
     {
-      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-029#edge-ext-092",
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-029#edge-ext-093",
       "@type": [
         "crm:E7_Activity",
         "schema:Event"
@@ -8122,7 +8572,7 @@
         "name": "余德江"
       },
       "mentor": {
-        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-092",
+        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-093",
         "name": "陈保亚"
       },
       "relType": "博士",
@@ -8143,7 +8593,7 @@
       ]
     },
     {
-      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-030#edge-ext-051",
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-030#edge-ext-052",
       "@type": [
         "crm:E7_Activity",
         "schema:Event"
@@ -8154,7 +8604,7 @@
         "name": "王莉宁"
       },
       "mentor": {
-        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-051",
+        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-052",
         "name": "曹志耘"
       },
       "relType": "博士",
@@ -8171,7 +8621,7 @@
       ]
     },
     {
-      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-031#edge-ext-009",
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-031#edge-ext-010",
       "@type": [
         "crm:E7_Activity",
         "schema:Event"
@@ -8182,7 +8632,7 @@
         "name": "胡韧奋"
       },
       "mentor": {
-        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-009",
+        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-010",
         "name": "Jack Mostow"
       },
       "relType": "就学期间受教",
@@ -8200,7 +8650,7 @@
       ]
     },
     {
-      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-031#edge-ext-050",
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-031#edge-ext-051",
       "@type": [
         "crm:E7_Activity",
         "schema:Event"
@@ -8211,7 +8661,7 @@
         "name": "胡韧奋"
       },
       "mentor": {
-        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-050",
+        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-051",
         "name": "晋耀红"
       },
       "relType": "就学期间受教",
@@ -8254,6 +8704,39 @@
           "@type": "bnu:Evidence",
           "description": "2011年于北京师范大学文学院获得学士学位，后进入中文信息处理研究所攻读硕士和博士学位，师从晋耀红教授、许嘉璐教授。",
           "url": "https://icip.bnu.edu.cn/szdw/zrjs/be2f880b25c54e68b81254a50cf69150.htm"
+        }
+      ]
+    },
+    {
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-033#edge-ext-060",
+      "@type": [
+        "crm:E7_Activity",
+        "schema:Event"
+      ],
+      "name": "李衍柱 → 赵勇（硕士 · 1990）",
+      "student": {
+        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-033",
+        "name": "赵勇"
+      },
+      "mentor": {
+        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-060",
+        "name": "李衍柱"
+      },
+      "relType": "硕士",
+      "strength": "直接",
+      "startDate": {
+        "@value": "1990",
+        "@type": "xsd:gYear"
+      },
+      "channel": "研究生（1987—1990，山东师范大学文艺学专业）",
+      "source": [
+        "学校官网（北京师范大学文理学院·赵勇个人页）"
+      ],
+      "evidence": [
+        {
+          "@type": "bnu:Evidence",
+          "description": "1987-1990在山东师范大学中文系文艺学专业攻读硕士学位，师从李衍柱教授",
+          "url": "https://fas.bnu.edu.cn/jyjg/xsgk/zwx1/xsszzw/fx1/b9d24318c8344481bed8159eca7150a3.htm"
         }
       ]
     },
@@ -8322,7 +8805,7 @@
       ]
     },
     {
-      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-035#edge-ext-069",
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-035#edge-bnu-192",
       "@type": [
         "crm:E7_Activity",
         "schema:Event"
@@ -8333,7 +8816,7 @@
         "name": "陈太胜"
       },
       "mentor": {
-        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-069",
+        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-192",
         "name": "王一川"
       },
       "relType": "博士",
@@ -8350,6 +8833,39 @@
           "@type": "bnu:Evidence",
           "description": "梁宗岱与中国现代象征主义诗学 出版时间:2002 导师:王一川教授指导 学位授予单位:北京师范大学 论文作者:陈太胜著",
           "url": "http://read.nlc.cn/allSearch/searchDetail?searchType=&showType=1&indexName=data_408&fid=002219485"
+        }
+      ]
+    },
+    {
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-035#edge-master-030",
+      "@type": [
+        "crm:E7_Activity",
+        "schema:Event"
+      ],
+      "name": "程正民 → 陈太胜（硕士 · 1997）",
+      "student": {
+        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-035",
+        "name": "陈太胜"
+      },
+      "mentor": {
+        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=master-030",
+        "name": "程正民"
+      },
+      "relType": "硕士",
+      "strength": "直接",
+      "startDate": {
+        "@value": "1997",
+        "@type": "xsd:gYear"
+      },
+      "channel": "学位论文指导（硕士 1997；博士 2002 改从王一川）",
+      "source": [
+        "学者库既有边（学位论文题录（北师大图书馆学位论文服务系统））"
+      ],
+      "evidence": [
+        {
+          "@type": "bnu:Evidence",
+          "description": "（1997）｜北师大学位论文服务系统题录，导师栏：程正民。陈太胜硕士从程正民、博士从王一川（2002，《梁宗岱与中国现代象征主义诗学》），为本库跨导师双边的实例；其《梁宗岱与中国象征主义诗学》收入《文化与诗学》丛书。",
+          "url": "https://etdlib.bnu.edu.cn/"
         }
       ]
     },
@@ -8386,7 +8902,7 @@
       ]
     },
     {
-      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-037#edge-ext-005",
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-037#edge-ext-006",
       "@type": [
         "crm:E7_Activity",
         "schema:Event"
@@ -8397,7 +8913,7 @@
         "name": "钱翰"
       },
       "mentor": {
-        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-005",
+        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-006",
         "name": "Antoine Compagnon"
       },
       "relType": "博士",
@@ -8418,7 +8934,7 @@
       ]
     },
     {
-      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-037#edge-ext-073",
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-037#edge-ext-074",
       "@type": [
         "crm:E7_Activity",
         "schema:Event"
@@ -8429,7 +8945,7 @@
         "name": "钱翰"
       },
       "mentor": {
-        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-073",
+        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-074",
         "name": "罗芃"
       },
       "relType": "博士",
@@ -8488,7 +9004,7 @@
       ]
     },
     {
-      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-039#edge-ext-015",
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-039#edge-ext-016",
       "@type": [
         "crm:E7_Activity",
         "schema:Event"
@@ -8499,7 +9015,7 @@
         "name": "吕黎"
       },
       "mentor": {
-        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-015",
+        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-016",
         "name": "William Moebius"
       },
       "relType": "博士",
@@ -8612,7 +9128,7 @@
       ]
     },
     {
-      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-044#edge-ext-091",
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-044#edge-ext-092",
       "@type": [
         "crm:E7_Activity",
         "schema:Event"
@@ -8623,7 +9139,7 @@
         "name": "刘洪涛"
       },
       "mentor": {
-        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-091",
+        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-092",
         "name": "钱谷融"
       },
       "relType": "博士",
@@ -8644,7 +9160,7 @@
       ]
     },
     {
-      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-045#edge-ext-061",
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-045#edge-ext-063",
       "@type": [
         "crm:E7_Activity",
         "schema:Event"
@@ -8655,7 +9171,7 @@
         "name": "曹顺庆"
       },
       "mentor": {
-        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-061",
+        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-063",
         "name": "杨明照"
       },
       "relType": "硕士",
@@ -8676,7 +9192,7 @@
       ]
     },
     {
-      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-046#edge-ext-072",
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-046#edge-ext-073",
       "@type": [
         "crm:E7_Activity",
         "schema:Event"
@@ -8687,7 +9203,7 @@
         "name": "姚建彬"
       },
       "mentor": {
-        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-072",
+        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-073",
         "name": "章安祺"
       },
       "relType": "博士",
@@ -8708,7 +9224,7 @@
       ]
     },
     {
-      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-047#edge-ext-020",
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-047#edge-ext-021",
       "@type": [
         "crm:E7_Activity",
         "schema:Event"
@@ -8719,7 +9235,7 @@
         "name": "张源"
       },
       "mentor": {
-        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-020",
+        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-021",
         "name": "乐黛云"
       },
       "relType": "受业",
@@ -8736,7 +9252,7 @@
       ]
     },
     {
-      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-048#edge-ext-002",
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-048#edge-ext-003",
       "@type": [
         "crm:E7_Activity",
         "schema:Event"
@@ -8747,7 +9263,7 @@
         "name": "杨俊杰"
       },
       "mentor": {
-        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-002",
+        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-003",
         "name": "黄克剑"
       },
       "relType": "博士",
@@ -8768,7 +9284,7 @@
       ]
     },
     {
-      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-049#edge-ext-084",
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-049#edge-ext-085",
       "@type": [
         "crm:E7_Activity",
         "schema:Event"
@@ -8779,7 +9295,7 @@
         "name": "张欣"
       },
       "mentor": {
-        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-084",
+        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-085",
         "name": "车槿山"
       },
       "relType": "博士",
@@ -8914,7 +9430,7 @@
       ]
     },
     {
-      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-053#edge-ext-004",
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-053#edge-ext-005",
       "@type": [
         "crm:E7_Activity",
         "schema:Event"
@@ -8925,7 +9441,7 @@
         "name": "付亚亮"
       },
       "mentor": {
-        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-004",
+        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-005",
         "name": "Andrea Torre"
       },
       "relType": "博士",
@@ -8947,7 +9463,7 @@
       ]
     },
     {
-      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-054#edge-ext-097",
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-054#edge-ext-098",
       "@type": [
         "crm:E7_Activity",
         "schema:Event"
@@ -8958,7 +9474,7 @@
         "name": "康震"
       },
       "mentor": {
-        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-097",
+        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-098",
         "name": "霍松林"
       },
       "relType": "博士",
@@ -9011,7 +9527,7 @@
       ]
     },
     {
-      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-056#edge-ext-035",
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-056#edge-ext-036",
       "@type": [
         "crm:E7_Activity",
         "schema:Event"
@@ -9022,7 +9538,7 @@
         "name": "马东瑶"
       },
       "mentor": {
-        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-035",
+        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-036",
         "name": "周强"
       },
       "relType": "博士",
@@ -9043,7 +9559,7 @@
       ]
     },
     {
-      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-056#edge-ext-047",
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-056#edge-ext-048",
       "@type": [
         "crm:E7_Activity",
         "schema:Event"
@@ -9054,7 +9570,7 @@
         "name": "马东瑶"
       },
       "mentor": {
-        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-047",
+        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-048",
         "name": "张鸣"
       },
       "relType": "硕士",
@@ -9071,7 +9587,7 @@
       ]
     },
     {
-      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-056#edge-ext-085",
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-056#edge-ext-086",
       "@type": [
         "crm:E7_Activity",
         "schema:Event"
@@ -9082,7 +9598,7 @@
         "name": "马东瑶"
       },
       "mentor": {
-        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-085",
+        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-086",
         "name": "邓小南"
       },
       "relType": "受业",
@@ -9103,7 +9619,7 @@
       ]
     },
     {
-      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-056#edge-ext-096",
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-056#edge-ext-097",
       "@type": [
         "crm:E7_Activity",
         "schema:Event"
@@ -9114,7 +9630,7 @@
         "name": "马东瑶"
       },
       "mentor": {
-        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-096",
+        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-097",
         "name": "陶文鹏"
       },
       "relType": "问学",
@@ -9325,7 +9841,7 @@
       ]
     },
     {
-      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-063#edge-ext-032",
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-063#edge-ext-033",
       "@type": [
         "crm:E7_Activity",
         "schema:Event"
@@ -9336,7 +9852,7 @@
         "name": "颜子楠"
       },
       "mentor": {
-        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-032",
+        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-033",
         "name": "卢庆滨（Andrew Lo）"
       },
       "relType": "博士",
@@ -9357,7 +9873,7 @@
       ]
     },
     {
-      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-064#edge-ext-064",
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-064#edge-ext-066",
       "@type": [
         "crm:E7_Activity",
         "schema:Event"
@@ -9368,7 +9884,7 @@
         "name": "吴沂澐"
       },
       "mentor": {
-        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-064",
+        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-066",
         "name": "江建俊"
       },
       "relType": "硕士",
@@ -9786,7 +10302,7 @@
       ]
     },
     {
-      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-076#edge-ext-081",
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-076#edge-ext-082",
       "@type": [
         "crm:E7_Activity",
         "schema:Event"
@@ -9797,7 +10313,7 @@
         "name": "熊修雨"
       },
       "mentor": {
-        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-081",
+        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-082",
         "name": "许志英"
       },
       "relType": "博士",
@@ -9818,7 +10334,7 @@
       ]
     },
     {
-      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-077#edge-ext-052",
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-077#edge-ext-053",
       "@type": [
         "crm:E7_Activity",
         "schema:Event"
@@ -9829,7 +10345,7 @@
         "name": "谭五昌"
       },
       "mentor": {
-        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-052",
+        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-053",
         "name": "曹文轩"
       },
       "relType": "博士",
@@ -9850,7 +10366,7 @@
       ]
     },
     {
-      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-078#edge-ext-093",
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-078#edge-ext-094",
       "@type": [
         "crm:E7_Activity",
         "schema:Event"
@@ -9861,7 +10377,7 @@
         "name": "林分份"
       },
       "mentor": {
-        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-093",
+        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-094",
         "name": "陈平原"
       },
       "relType": "博士",
@@ -9946,7 +10462,7 @@
       ]
     },
     {
-      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-080#edge-ext-090",
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-080#edge-ext-091",
       "@type": [
         "crm:E7_Activity",
         "schema:Event"
@@ -9957,7 +10473,7 @@
         "name": "白惠元"
       },
       "mentor": {
-        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-090",
+        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-091",
         "name": "金惠敏"
       },
       "relType": "博士后",
@@ -9978,7 +10494,7 @@
       ]
     },
     {
-      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-080#edge-ext-095",
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-080#edge-ext-096",
       "@type": [
         "crm:E7_Activity",
         "schema:Event"
@@ -9989,7 +10505,7 @@
         "name": "白惠元"
       },
       "mentor": {
-        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-095",
+        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-096",
         "name": "陈晓明"
       },
       "relType": "博士",
@@ -10042,7 +10558,7 @@
       ]
     },
     {
-      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-082#edge-ext-034",
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-082#edge-ext-035",
       "@type": [
         "crm:E7_Activity",
         "schema:Event"
@@ -10053,7 +10569,7 @@
         "name": "肖汉"
       },
       "mentor": {
-        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-034",
+        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-035",
         "name": "吴岩"
       },
       "relType": "博士",
@@ -10138,7 +10654,7 @@
       ]
     },
     {
-      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-085#edge-ext-006",
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-085#edge-ext-007",
       "@type": [
         "crm:E7_Activity",
         "schema:Event"
@@ -10149,7 +10665,7 @@
         "name": "刘一昕"
       },
       "mentor": {
-        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-006",
+        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-007",
         "name": "Christopher Rosenmeier"
       },
       "relType": "博士",
@@ -10170,7 +10686,7 @@
       ]
     },
     {
-      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-085#edge-ext-010",
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-085#edge-ext-011",
       "@type": [
         "crm:E7_Activity",
         "schema:Event"
@@ -10181,7 +10697,7 @@
         "name": "刘一昕"
       },
       "mentor": {
-        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-010",
+        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-011",
         "name": "Julian Ward"
       },
       "relType": "博士",
@@ -10298,7 +10814,7 @@
       ]
     },
     {
-      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-089#edge-ext-080",
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-089#edge-ext-081",
       "@type": [
         "crm:E7_Activity",
         "schema:Event"
@@ -10309,7 +10825,7 @@
         "name": "王媛"
       },
       "mentor": {
-        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-080",
+        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-081",
         "name": "袁行霈"
       },
       "relType": "博士",
@@ -10394,7 +10910,7 @@
       ]
     },
     {
-      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-091#edge-ext-057",
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-091#edge-ext-058",
       "@type": [
         "crm:E7_Activity",
         "schema:Event"
@@ -10405,7 +10921,7 @@
         "name": "田胜利"
       },
       "mentor": {
-        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-057",
+        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-058",
         "name": "李炳海"
       },
       "relType": "博士",
@@ -10426,7 +10942,7 @@
       ]
     },
     {
-      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-091#edge-ext-087",
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-091#edge-ext-088",
       "@type": [
         "crm:E7_Activity",
         "schema:Event"
@@ -10437,7 +10953,7 @@
         "name": "田胜利"
       },
       "mentor": {
-        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-087",
+        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-088",
         "name": "郭丹"
       },
       "relType": "硕士",
@@ -10454,7 +10970,7 @@
       ]
     },
     {
-      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-092#edge-ext-059",
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-092#edge-ext-061",
       "@type": [
         "crm:E7_Activity",
         "schema:Event"
@@ -10465,7 +10981,7 @@
         "name": "杨胜祥"
       },
       "mentor": {
-        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-059",
+        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-061",
         "name": "杜泽逊"
       },
       "relType": "博士",
@@ -10582,7 +11098,7 @@
       ]
     },
     {
-      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-096#edge-ext-022",
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-096#edge-ext-023",
       "@type": [
         "crm:E7_Activity",
         "schema:Event"
@@ -10593,7 +11109,7 @@
         "name": "西川"
       },
       "mentor": {
-        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-022",
+        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-023",
         "name": "伯特·斯特恩（Herbert/Bert Stern）"
       },
       "relType": "就学期间受教",
@@ -10710,7 +11226,7 @@
       ]
     },
     {
-      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-100#edge-ext-019",
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-100#edge-ext-020",
       "@type": [
         "crm:E7_Activity",
         "schema:Event"
@@ -10721,7 +11237,7 @@
         "name": "杨利慧"
       },
       "mentor": {
-        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-019",
+        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-020",
         "name": "乌丙安"
       },
       "relType": "硕士",
@@ -10838,7 +11354,7 @@
       ]
     },
     {
-      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-102#edge-ext-007",
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-102#edge-ext-008",
       "@type": [
         "crm:E7_Activity",
         "schema:Event"
@@ -10849,7 +11365,7 @@
         "name": "彭牧"
       },
       "mentor": {
-        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-007",
+        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-008",
         "name": "Dan Ben-Amos"
       },
       "relType": "博士",
@@ -10870,7 +11386,7 @@
       ]
     },
     {
-      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-102#edge-ext-008",
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-102#edge-ext-009",
       "@type": [
         "crm:E7_Activity",
         "schema:Event"
@@ -10881,7 +11397,7 @@
         "name": "彭牧"
       },
       "mentor": {
-        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-008",
+        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-009",
         "name": "David Hufford"
       },
       "relType": "博士",
@@ -10902,7 +11418,7 @@
       ]
     },
     {
-      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-102#edge-ext-012",
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-102#edge-ext-013",
       "@type": [
         "crm:E7_Activity",
         "schema:Event"
@@ -10913,7 +11429,7 @@
         "name": "彭牧"
       },
       "mentor": {
-        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-012",
+        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-013",
         "name": "Nathan Sivin"
       },
       "relType": "博士",
@@ -10934,7 +11450,7 @@
       ]
     },
     {
-      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-102#edge-ext-062",
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-102#edge-ext-064",
       "@type": [
         "crm:E7_Activity",
         "schema:Event"
@@ -10945,7 +11461,7 @@
         "name": "彭牧"
       },
       "mentor": {
-        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-062",
+        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-064",
         "name": "段宝林"
       },
       "relType": "硕士",
@@ -10966,7 +11482,7 @@
       ]
     },
     {
-      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-102#edge-ext-066",
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-102#edge-ext-068",
       "@type": [
         "crm:E7_Activity",
         "schema:Event"
@@ -10977,7 +11493,7 @@
         "name": "彭牧"
       },
       "mentor": {
-        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-066",
+        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-068",
         "name": "汪景寿"
       },
       "relType": "硕士",
@@ -10998,7 +11514,7 @@
       ]
     },
     {
-      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-103#edge-ext-011",
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-103#edge-ext-012",
       "@type": [
         "crm:E7_Activity",
         "schema:Event"
@@ -11009,7 +11525,7 @@
         "name": "ThomasDuBois（杜博思）"
       },
       "mentor": {
-        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-011",
+        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-012",
         "name": "Kathryn Bernhardt"
       },
       "relType": "博士",
@@ -11030,7 +11546,7 @@
       ]
     },
     {
-      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-103#edge-ext-013",
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-103#edge-ext-014",
       "@type": [
         "crm:E7_Activity",
         "schema:Event"
@@ -11041,7 +11557,7 @@
         "name": "ThomasDuBois（杜博思）"
       },
       "mentor": {
-        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-013",
+        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-014",
         "name": "Philip C. C. Huang（黄宗智）"
       },
       "relType": "博士",
@@ -11062,7 +11578,7 @@
       ]
     },
     {
-      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-104#edge-ext-033",
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-104#edge-ext-034",
       "@type": [
         "crm:E7_Activity",
         "schema:Event"
@@ -11073,7 +11589,7 @@
         "name": "唐璐璐"
       },
       "mentor": {
-        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-033",
+        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-034",
         "name": "叶朗"
       },
       "relType": "博士",
@@ -11127,7 +11643,7 @@
       ]
     },
     {
-      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-107#edge-ext-002",
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-107#edge-ext-003",
       "@type": [
         "crm:E7_Activity",
         "schema:Event"
@@ -11138,7 +11654,7 @@
         "name": "任翔"
       },
       "mentor": {
-        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-002",
+        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-003",
         "name": "黄克剑"
       },
       "relType": "博士",
@@ -11223,7 +11739,7 @@
       ]
     },
     {
-      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-110#edge-ext-016",
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-110#edge-ext-017",
       "@type": [
         "crm:E7_Activity",
         "schema:Event"
@@ -11234,7 +11750,7 @@
         "name": "赵宁宁"
       },
       "mentor": {
-        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-016",
+        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-017",
         "name": "丛立新"
       },
       "relType": "博士",
@@ -11255,7 +11771,7 @@
       ]
     },
     {
-      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-110#edge-ext-102",
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-110#edge-ext-103",
       "@type": [
         "crm:E7_Activity",
         "schema:Event"
@@ -11266,7 +11782,7 @@
         "name": "赵宁宁"
       },
       "mentor": {
-        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-102",
+        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-103",
         "name": "黄甫全"
       },
       "relType": "硕士",
@@ -11351,7 +11867,7 @@
       ]
     },
     {
-      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-113#edge-ext-017",
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-113#edge-ext-018",
       "@type": [
         "crm:E7_Activity",
         "schema:Event"
@@ -11362,7 +11878,7 @@
         "name": "黄开发"
       },
       "mentor": {
-        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-017",
+        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-018",
         "name": "严恩图"
       },
       "relType": "就学期间受教",
@@ -11443,7 +11959,7 @@
       ]
     },
     {
-      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-114#edge-ext-054",
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-114#edge-ext-055",
       "@type": [
         "crm:E7_Activity",
         "schema:Event"
@@ -11454,7 +11970,7 @@
         "name": "毛峰"
       },
       "mentor": {
-        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-054",
+        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-055",
         "name": "李丽中"
       },
       "relType": "硕士",
@@ -11539,7 +12055,7 @@
       ]
     },
     {
-      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-116#edge-ext-082",
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-116#edge-ext-083",
       "@type": [
         "crm:E7_Activity",
         "schema:Event"
@@ -11550,7 +12066,7 @@
         "name": "刁晏斌"
       },
       "mentor": {
-        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-082",
+        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-083",
         "name": "许绍早"
       },
       "relType": "硕士",
@@ -11571,7 +12087,7 @@
       ]
     },
     {
-      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-116#edge-ext-098",
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-116#edge-ext-099",
       "@type": [
         "crm:E7_Activity",
         "schema:Event"
@@ -11582,7 +12098,7 @@
         "name": "刁晏斌"
       },
       "mentor": {
-        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-098",
+        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-099",
         "name": "马庆株"
       },
       "relType": "博士",
@@ -11599,6 +12115,35 @@
           "@type": "bnu:Evidence",
           "description": "1978年考入辽宁师范学院中文系，1983年于吉林大学师从著名汉语史专家许绍早先生攻读汉语史专业硕士学位，1986年起任教于辽宁师范大学并于1997年38岁破格晋升教授，2001年于南开大学师从著名语言学家马庆株教授攻读汉语言文字学专业博士学位，2006年调入北京师范大学文学院。",
           "url": "https://m.163.com/dy/article/KS691A8R0514R9OJ.html"
+        }
+      ]
+    },
+    {
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-117#edge-ext-001",
+      "@type": [
+        "crm:E7_Activity",
+        "schema:Event"
+      ],
+      "name": "王向峰 → 李春青（博士）",
+      "student": {
+        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-117",
+        "name": "李春青"
+      },
+      "mentor": {
+        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-001",
+        "name": "王向峰"
+      },
+      "relType": "博士",
+      "strength": "回忆转述",
+      "channel": "博士阶段：1992 级，王向峰为指导教师（两说并存，见童庆炳边）",
+      "source": [
+        "回忆转述 · 本人自述（王向峰《我是北师大文艺学博士点的过渡人》，赵勇文转引）"
+      ],
+      "evidence": [
+        {
+          "@type": "bnu:Evidence",
+          "description": "王向峰自述：「1990年我被国务院学位委员会第三批直接评定为文艺学专业博士生导师。此时，北师大文艺学博士点唯一的导师黄药眠先生去世已两年，因而未能继续招生……这时庆炳对我热诚相邀，我成了北师文艺学专业当时唯一的导师，李春青和杨乃乔成了我首次在北师指导的博士生。」李春青经赵勇当面核实的原话：「童老师说1991年当了博导，这个时间绝对记忆有误。他是1993年评上的……所以黄卓越是91年入学，我和乃乔是92年进来。」赵勇按：「这也就是说，李春青和杨乃乔是1992级博士生，而王老师则是当之无愧的指导教师。」两说并存：库内另有「李春青←童庆炳（博士）」边，其 1985 入童门读硕、1988 毕业留校为既有依据。在职读博的导师署名与实际指导在王向峰—童庆炳交接期存在制度性错位，题录/署名不足以单独定案，待学位论文原件或答辩材料核定。不据「92 级」推算学位年。",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzI3ODk0NDY3OA==&mid=2247490384&idx=1&sn=266d6c295bb314ce7b22159161f99cc7&chksm=eae2519d4b1e76c1506e72f3e08b97821a534c75903ad7a2ef7a7a9a253e82aa722e1a8521f2"
         }
       ]
     },
@@ -11620,18 +12165,30 @@
       "relType": "博士",
       "strength": "直接",
       "source": [
-        "学者库既有边（人工核实）"
+        "学者库既有边（人工核实）",
+        "回忆转述 · 第三方回忆（李春青《一个学科的辉煌史》，《文艺争鸣》2026 年第 11 期）",
+        "回忆转述 · 第三方回忆（赵勇《无间同撑一博点》，《艺术广角》2024 年第 1 期）"
       ],
       "evidence": [
         {
           "@type": "bnu:Evidence",
           "description": "（经学习者人工核实）李春青为童庆炳博士｜人工录入",
           "url": "https://etd.calis.edu.cn/searchList/index"
+        },
+        {
+          "@type": "bnu:Evidence",
+          "description": "北师大「学风建设」专题网站《教学相长育英才——记童庆炳先生》列其开门弟子名单：「那一年的13名学生成为他的开门弟子，这串名单如今在学界已经具有相当的份量：陶东风、蒋原伦、李春青、黄卓越……」（该稿记为 1984 年，童庆炳本人口述史记为 1985 年，两说并存，以本人自述为准）。李春青回忆文另记其 1985 年入童门读硕、1988 年毕业留校，硕士论文《艺术情感论》后收入天津百花文艺出版社《文艺心理学丛书》。按：北师大学位论文服务系统按作者「李春青」、按题名「艺术情感论」两种检索均返回 0 条，该硕士论文题录未检得，故本条只作回忆证据附于既有博士边，不另立硕士边、不据以填写年份。博士年份仍待补。",
+          "url": "https://xuefeng.bnu.edu.cn/ssfc/yxkxj/78708.html"
+        },
+        {
+          "@type": "bnu:Evidence",
+          "description": "两说并存：王向峰自述李春青为其「首次在北师指导的博士生」（见王向峰→李春青回忆转述边）；本边依据为既有开门弟子名单与李春青 1985 年入童门读硕、1988 年毕业留校的回忆。在职读博的导师署名与实际指导在王向峰—童庆炳交接期存在制度性错位，题录/署名不足以单独定案，待学位论文原件或答辩材料核定。",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzI3ODk0NDY3OA==&mid=2247490384&idx=1&sn=266d6c295bb314ce7b22159161f99cc7&chksm=eae2519d4b1e76c1506e72f3e08b97821a534c75903ad7a2ef7a7a9a253e82aa722e1a8521f2"
         }
       ]
     },
     {
-      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-118#edge-ext-055",
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-118#edge-ext-056",
       "@type": [
         "crm:E7_Activity",
         "schema:Event"
@@ -11642,7 +12199,7 @@
         "name": "李正荣"
       },
       "mentor": {
-        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-055",
+        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-056",
         "name": "李兆林"
       },
       "relType": "硕士",
@@ -11728,7 +12285,7 @@
       ]
     },
     {
-      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-119#edge-ext-037",
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-119#edge-ext-038",
       "@type": [
         "crm:E7_Activity",
         "schema:Event"
@@ -11739,7 +12296,7 @@
         "name": "李国英"
       },
       "mentor": {
-        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-037",
+        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-038",
         "name": "周祖谟"
       },
       "relType": "博士",
@@ -11826,7 +12383,7 @@
       ]
     },
     {
-      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-121#edge-ext-018",
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-121#edge-ext-019",
       "@type": [
         "crm:E7_Activity",
         "schema:Event"
@@ -11837,7 +12394,7 @@
         "name": "张哲俊"
       },
       "mentor": {
-        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-018",
+        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-019",
         "name": "严绍璗"
       },
       "relType": "博士",
@@ -11988,7 +12545,7 @@
       ]
     },
     {
-      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-125#edge-ext-024",
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-125#edge-ext-025",
       "@type": [
         "crm:E7_Activity",
         "schema:Event"
@@ -11999,7 +12556,7 @@
         "name": "张柠"
       },
       "mentor": {
-        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-024",
+        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-025",
         "name": "倪蕊琴"
       },
       "relType": "硕士",
@@ -12084,7 +12641,7 @@
       ]
     },
     {
-      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-128#edge-ext-101",
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-128#edge-ext-102",
       "@type": [
         "crm:E7_Activity",
         "schema:Event"
@@ -12095,7 +12652,7 @@
         "name": "邹红"
       },
       "mentor": {
-        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-101",
+        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-102",
         "name": "黄会林"
       },
       "relType": "硕士",
@@ -12176,7 +12733,7 @@
       ]
     },
     {
-      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-130#edge-ext-071",
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-130#edge-ext-072",
       "@type": [
         "crm:E7_Activity",
         "schema:Event"
@@ -12187,7 +12744,7 @@
         "name": "方维规"
       },
       "mentor": {
-        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-071",
+        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-072",
         "name": "瓦格纳（东德柏林洪堡大学）"
       },
       "relType": "硕士",
@@ -12204,7 +12761,7 @@
       ]
     },
     {
-      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-130#edge-ext-075",
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-130#edge-ext-076",
       "@type": [
         "crm:E7_Activity",
         "schema:Event"
@@ -12215,7 +12772,7 @@
         "name": "方维规"
       },
       "mentor": {
-        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-075",
+        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-076",
         "name": "胡戈·狄泽林克（Hugo Dyserinck）"
       },
       "relType": "博士",
@@ -12236,7 +12793,7 @@
       ]
     },
     {
-      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-131#edge-ext-049",
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-131#edge-ext-050",
       "@type": [
         "crm:E7_Activity",
         "schema:Event"
@@ -12247,7 +12804,7 @@
         "name": "荣晶"
       },
       "mentor": {
-        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-049",
+        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-050",
         "name": "徐通锵"
       },
       "relType": "博士",
@@ -12658,7 +13215,7 @@
       ]
     },
     {
-      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-142#edge-ext-078",
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-142#edge-ext-079",
       "@type": [
         "crm:E7_Activity",
         "schema:Event"
@@ -12669,7 +13226,7 @@
         "name": "王泉根"
       },
       "mentor": {
-        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-078",
+        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-079",
         "name": "蒋风"
       },
       "relType": "硕士",
@@ -12691,7 +13248,7 @@
         "crm:E7_Activity",
         "schema:Event"
       ],
-      "name": "童庆炳 → 蒋原伦（硕士）",
+      "name": "童庆炳 → 蒋原伦（硕士、博士 · 1988）",
       "student": {
         "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-146",
         "name": "蒋原伦"
@@ -12700,16 +13257,27 @@
         "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=master-022",
         "name": "童庆炳"
       },
-      "relType": "硕士",
+      "relType": "硕士、博士",
       "strength": "直接",
+      "startDate": {
+        "@value": "1988",
+        "@type": "xsd:gYear"
+      },
+      "channel": "学位论文指导（在职博士，2000）",
       "source": [
-        "学校官网"
+        "学校官网",
+        "北师大官网（文学院·先贤名师 / 民俗典籍文字研究中心·学者春秋）原文直录"
       ],
       "evidence": [
         {
           "@type": "bnu:Evidence",
           "description": "1985年，考入北京师范大学中文系攻读硕士学位，师从童庆炳教授；1988年，北京师范大学中文系获硕士学位；",
           "url": "https://wxy.bnu.edu.cn/yjdw/ltxls/4f54f3986a464945aebe0431ac064d32.htm"
+        },
+        {
+          "@type": "bnu:Evidence",
+          "description": "中西诗学形态差异及其神话背景（2000）｜北师大学位论文服务系统题录，导师栏：童庆炳。李春青回忆文记其 1985 级硕士提前毕业赴文艺报，90 年代后期回北师大中文系任教并在职读博，与此条相合。",
+          "url": "https://etdlib.bnu.edu.cn/"
         }
       ]
     },
@@ -12746,7 +13314,7 @@
       ]
     },
     {
-      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-148#edge-ext-039",
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-148#edge-ext-040",
       "@type": [
         "crm:E7_Activity",
         "schema:Event"
@@ -12757,7 +13325,7 @@
         "name": "钱振纲"
       },
       "mentor": {
-        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-039",
+        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-040",
         "name": "孙昌熙"
       },
       "relType": "硕士",
@@ -12902,7 +13470,7 @@
       ]
     },
     {
-      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-155#edge-ext-077",
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-155#edge-ext-078",
       "@type": [
         "crm:E7_Activity",
         "schema:Event"
@@ -12913,7 +13481,7 @@
         "name": "韩兆琦"
       },
       "mentor": {
-        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-077",
+        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-078",
         "name": "蒋天枢"
       },
       "relType": "受业",
@@ -13046,7 +13614,7 @@
       ]
     },
     {
-      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-160#edge-ext-063",
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-160#edge-ext-065",
       "@type": [
         "crm:E7_Activity",
         "schema:Event"
@@ -13057,7 +13625,7 @@
         "name": "崔枢华"
       },
       "mentor": {
-        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-063",
+        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-065",
         "name": "殷孟伦"
       },
       "relType": "受业",
@@ -13074,7 +13642,7 @@
       ]
     },
     {
-      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-160#edge-ext-100",
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-160#edge-ext-101",
       "@type": [
         "crm:E7_Activity",
         "schema:Event"
@@ -13085,7 +13653,7 @@
         "name": "崔枢华"
       },
       "mentor": {
-        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-100",
+        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-101",
         "name": "鲁国尧"
       },
       "relType": "博士",
@@ -13200,7 +13768,7 @@
       ]
     },
     {
-      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-163#edge-ext-021",
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-163#edge-ext-022",
       "@type": [
         "crm:E7_Activity",
         "schema:Event"
@@ -13211,7 +13779,7 @@
         "name": "刘象愚"
       },
       "mentor": {
-        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-021",
+        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-022",
         "name": "伊哈布·哈桑（Ihab Hassan）"
       },
       "relType": "问学",
@@ -13322,7 +13890,7 @@
       ]
     },
     {
-      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-168#edge-ext-003",
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-168#edge-ext-004",
       "@type": [
         "crm:E7_Activity",
         "schema:Event"
@@ -13333,7 +13901,7 @@
         "name": "潘家荣"
       },
       "mentor": {
-        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-003",
+        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-004",
         "name": "Alexandra Aikhenvald"
       },
       "relType": "博士",
@@ -13354,7 +13922,7 @@
       ]
     },
     {
-      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-168#edge-ext-014",
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-168#edge-ext-015",
       "@type": [
         "crm:E7_Activity",
         "schema:Event"
@@ -13365,7 +13933,7 @@
         "name": "潘家荣"
       },
       "mentor": {
-        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-014",
+        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-015",
         "name": "R.M.W. Dixon"
       },
       "relType": "博士",
@@ -13386,7 +13954,7 @@
       ]
     },
     {
-      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-169#edge-ext-029",
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-169#edge-ext-030",
       "@type": [
         "crm:E7_Activity",
         "schema:Event"
@@ -13397,7 +13965,7 @@
         "name": "周荐"
       },
       "mentor": {
-        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-029",
+        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-030",
         "name": "刘叔新"
       },
       "relType": "硕士",
@@ -13442,7 +14010,7 @@
       ]
     },
     {
-      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-171#edge-ext-065",
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-171#edge-ext-067",
       "@type": [
         "crm:E7_Activity",
         "schema:Event"
@@ -13453,7 +14021,7 @@
         "name": "郭承禹"
       },
       "mentor": {
-        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-065",
+        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-067",
         "name": "江荻"
       },
       "relType": "博士",
@@ -13544,7 +14112,7 @@
       ]
     },
     {
-      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-174#edge-ext-025",
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-174#edge-ext-026",
       "@type": [
         "crm:E7_Activity",
         "schema:Event"
@@ -13555,7 +14123,7 @@
         "name": "李琨"
       },
       "mentor": {
-        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-025",
+        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-026",
         "name": "傅亚庶"
       },
       "relType": "博士",
@@ -13576,7 +14144,7 @@
       ]
     },
     {
-      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-175#edge-ext-023",
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-175#edge-ext-024",
       "@type": [
         "crm:E7_Activity",
         "schema:Event"
@@ -13587,7 +14155,7 @@
         "name": "李晓进"
       },
       "mentor": {
-        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-023",
+        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-024",
         "name": "倪梁康"
       },
       "relType": "博士",
@@ -13640,7 +14208,7 @@
       ]
     },
     {
-      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-177#edge-ext-067",
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-177#edge-ext-069",
       "@type": [
         "crm:E7_Activity",
         "schema:Event"
@@ -13651,7 +14219,7 @@
         "name": "林佳"
       },
       "mentor": {
-        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-067",
+        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-069",
         "name": "涂险峰"
       },
       "relType": "博士",
@@ -13672,7 +14240,7 @@
       ]
     },
     {
-      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-178#edge-ext-058",
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-178#edge-ext-059",
       "@type": [
         "crm:E7_Activity",
         "schema:Event"
@@ -13683,7 +14251,7 @@
         "name": "王小岩"
       },
       "mentor": {
-        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-058",
+        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-059",
         "name": "李玫"
       },
       "relType": "硕士",
@@ -13700,7 +14268,7 @@
       ]
     },
     {
-      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-179#edge-ext-074",
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-179#edge-ext-075",
       "@type": [
         "crm:E7_Activity",
         "schema:Event"
@@ -13711,7 +14279,7 @@
         "name": "翁明鹏"
       },
       "mentor": {
-        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-074",
+        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-075",
         "name": "胡大雷"
       },
       "relType": "博士后",
@@ -13728,7 +14296,7 @@
       ]
     },
     {
-      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-179#edge-ext-094",
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-179#edge-ext-095",
       "@type": [
         "crm:E7_Activity",
         "schema:Event"
@@ -13739,7 +14307,7 @@
         "name": "翁明鹏"
       },
       "mentor": {
-        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-094",
+        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-095",
         "name": "陈斯鹏"
       },
       "relType": "博士",
@@ -13793,7 +14361,7 @@
       ]
     },
     {
-      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-181#edge-ext-103",
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-181#edge-ext-104",
       "@type": [
         "crm:E7_Activity",
         "schema:Event"
@@ -13804,7 +14372,7 @@
         "name": "张宁"
       },
       "mentor": {
-        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-103",
+        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-104",
         "name": "龙乐思（Miguel Baptista Nunes）"
       },
       "relType": "博士",
@@ -13826,7 +14394,7 @@
       ]
     },
     {
-      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-182#edge-ext-070",
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-182#edge-ext-071",
       "@type": [
         "crm:E7_Activity",
         "schema:Event"
@@ -13837,7 +14405,7 @@
         "name": "高亮"
       },
       "mentor": {
-        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-070",
+        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-071",
         "name": "王承略"
       },
       "relType": "博士",
@@ -13858,7 +14426,7 @@
       ]
     },
     {
-      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-183#edge-ext-048",
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-183#edge-ext-049",
       "@type": [
         "crm:E7_Activity",
         "schema:Event"
@@ -13869,7 +14437,7 @@
         "name": "刘锐"
       },
       "mentor": {
-        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-048",
+        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-049",
         "name": "徐杰"
       },
       "relType": "博士",
@@ -13886,7 +14454,7 @@
       ]
     },
     {
-      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-184#edge-ext-041",
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-184#edge-ext-042",
       "@type": [
         "crm:E7_Activity",
         "schema:Event"
@@ -13897,7 +14465,7 @@
         "name": "林颖政"
       },
       "mentor": {
-        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-041",
+        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-042",
         "name": "岑溢成"
       },
       "relType": "博士",
@@ -13918,7 +14486,7 @@
       ]
     },
     {
-      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-185#edge-ext-053",
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-185#edge-ext-054",
       "@type": [
         "crm:E7_Activity",
         "schema:Event"
@@ -13929,7 +14497,7 @@
         "name": "王路"
       },
       "mentor": {
-        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-053",
+        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-054",
         "name": "朱崇科"
       },
       "relType": "博士",
@@ -14010,7 +14578,7 @@
       ]
     },
     {
-      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-187#edge-ext-046",
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-187#edge-ext-047",
       "@type": [
         "crm:E7_Activity",
         "schema:Event"
@@ -14021,7 +14589,7 @@
         "name": "赵芳媛"
       },
       "mentor": {
-        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-046",
+        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-047",
         "name": "张荣强"
       },
       "relType": "博士后",
@@ -14103,6 +14671,476 @@
           "@type": "bnu:Evidence",
           "description": "《拟诗与中古诗学传统的建构和演进》（2017）博士论文｜北师大学位论文服务系统检索「过常宝」人工导出（2026-10-28，第 39 条）；本人现为北师大国际中文教育学院副教授，官网记「文学博士、博士后」，研究汉魏六朝文学，与论文题目吻合",
           "url": "https://etdlib.bnu.edu.cn/"
+        }
+      ]
+    },
+    {
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-191#edge-master-014",
+      "@type": [
+        "crm:E7_Activity",
+        "schema:Event"
+      ],
+      "name": "黄药眠 → 罗钢（博士 · 1987）",
+      "student": {
+        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-191",
+        "name": "罗钢"
+      },
+      "mentor": {
+        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=master-014",
+        "name": "黄药眠"
+      },
+      "relType": "博士",
+      "strength": "直接",
+      "startDate": {
+        "@value": "1987",
+        "@type": "xsd:gYear"
+      },
+      "channel": "学位论文指导（1984 年入学，文艺学博士点首届）",
+      "source": [
+        "学者库既有边（学位论文题录（北师大图书馆学位论文服务系统））"
+      ],
+      "evidence": [
+        {
+          "@type": "bnu:Evidence",
+          "description": "历史汇流中的抉择——中国现代文艺思想家与西方文艺理论（1987）｜北师大学位论文服务系统题录，导师栏：黄药眠。题录年份为论文年；官方记 1988 年获文艺学博士学位（皮书数据库作者简介 https://www.pishu.com.cn/skwx_ps/expertsDetail?authorID=711555&SiteID=14 ；澎湃新闻「开山大师兄」访谈 https://m.thepaper.cn/yidian_promDetail.jsp?contid=2551434&from=yidian ），两说并存。童庆炳口述史载 1984 年首届博士生三人：王一川、罗钢、张本楠，「黄药眠先生作为导师指引我做副导师」（ https://xcb.bnu.edu.cn/xywh/jsff/14059.html ）。",
+          "url": "https://etdlib.bnu.edu.cn/"
+        }
+      ]
+    },
+    {
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-192#edge-master-014",
+      "@type": [
+        "crm:E7_Activity",
+        "schema:Event"
+      ],
+      "name": "黄药眠 → 王一川（博士 · 1987）",
+      "student": {
+        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-192",
+        "name": "王一川"
+      },
+      "mentor": {
+        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=master-014",
+        "name": "黄药眠"
+      },
+      "relType": "博士",
+      "strength": "直接",
+      "startDate": {
+        "@value": "1987",
+        "@type": "xsd:gYear"
+      },
+      "channel": "学位论文指导（1984 年入学，文艺学博士点首届；在职攻读）",
+      "source": [
+        "学者库既有边（学位论文题录（北师大图书馆学位论文服务系统））"
+      ],
+      "evidence": [
+        {
+          "@type": "bnu:Evidence",
+          "description": "意义的瞬间生成——西方体验美学的超越性结构（下）（1987）｜北师大学位论文服务系统题录，中文系，导师栏：黄药眠。题录年份为论文年；北京大学艺术学院官网记 1988 年获北师大博士学位（ https://www.art.pku.edu.cn/bflm/wyc/index.htm ），两说并存。与罗钢同届同门，童庆炳口述史载二人同为 1984 年首届博士生（ https://xcb.bnu.edu.cn/xywh/jsff/14059.html ）。",
+          "url": "https://etdlib.bnu.edu.cn/"
+        }
+      ]
+    },
+    {
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-193#edge-master-021",
+      "@type": [
+        "crm:E7_Activity",
+        "schema:Event"
+      ],
+      "name": "启功 → 张海明（博士 · 1994）",
+      "student": {
+        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-193",
+        "name": "张海明"
+      },
+      "mentor": {
+        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=master-021",
+        "name": "启功"
+      },
+      "relType": "博士",
+      "strength": "直接",
+      "startDate": {
+        "@value": "1994",
+        "@type": "xsd:gYear"
+      },
+      "channel": "学位论文指导（1991—1994 在职攻读，中国古典文献学）",
+      "source": [
+        "学者库既有边（学位论文题录＋清华大学官网互证）"
+      ],
+      "evidence": [
+        {
+          "@type": "bnu:Evidence",
+          "description": "玄学与魏晋六朝文学（1994）｜北师大学位论文服务系统题录，导师栏：启功。清华新闻网原文互证：「1991年在职师从启功先生攻读中国古典文献学专业博士，1994年7月获博士学位」（ https://www.tsinghua.edu.cn/info/1907/75435.htm ）；清华中文系个人页载 1991.09—1994.07 北师大中国古典文献学在职博士（ https://www.zhongwen.tsinghua.edu.cn/info/1192/1867.htm ）。此为博士阶段；其 1985 年文艺学硕士阶段的导师官方未载，另见回忆转述边。",
+          "url": "https://etdlib.bnu.edu.cn/"
+        }
+      ]
+    },
+    {
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-193#edge-master-039",
+      "@type": [
+        "crm:E7_Activity",
+        "schema:Event"
+      ],
+      "name": "钟子翱 → 张海明（硕士 · 1985）",
+      "student": {
+        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-193",
+        "name": "张海明"
+      },
+      "mentor": {
+        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=master-039",
+        "name": "钟子翱"
+      },
+      "relType": "硕士",
+      "strength": "回忆转述",
+      "startDate": {
+        "@value": "1985",
+        "@type": "xsd:gYear"
+      },
+      "channel": "硕士阶段受业（1982—1985 文艺学硕士；导师姓名系回忆文所载）",
+      "source": [
+        "回忆转述 · 第三方回忆（李春青《一个学科的辉煌史》，《文艺争鸣》2026 年第 11 期）"
+      ],
+      "evidence": [
+        {
+          "@type": "bnu:Evidence",
+          "description": "清华大学中文系个人页载其 1982.09—1985.07 在北京师范大学攻读文艺学专业硕士，但官方页面未载硕士导师姓名；导师为钟子翱一说据李春青回忆文（该文称张海明为钟子翱学生、「四大金刚」中治古代文论者）。其博士阶段另从启功，1994 年获中国古典文献学博士，两条边分属硕博两阶段，非两说冲突。",
+          "url": "https://www.zhongwen.tsinghua.edu.cn/info/1192/1867.htm"
+        }
+      ]
+    },
+    {
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-194#edge-master-022",
+      "@type": [
+        "crm:E7_Activity",
+        "schema:Event"
+      ],
+      "name": "童庆炳 → 黄卓越（硕士 · 1988）",
+      "student": {
+        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-194",
+        "name": "黄卓越"
+      },
+      "mentor": {
+        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=master-022",
+        "name": "童庆炳"
+      },
+      "relType": "硕士",
+      "strength": "直接",
+      "startDate": {
+        "@value": "1988",
+        "@type": "xsd:gYear"
+      },
+      "channel": "学位论文指导；硕士论文→专著→集体成果三步骤（文艺心理学课题，三万元资助）",
+      "source": [
+        "学者库既有边（学位论文题录（北师大图书馆学位论文服务系统））"
+      ],
+      "evidence": [
+        {
+          "@type": "bnu:Evidence",
+          "description": "艺术范式导论（1988）｜北师大学位论文服务系统题录，导师栏：童庆炳。为 1985 年三位导师联名招收的 13 名硕士生之一，入学后全归童门。童庆炳口述史载该课题三步骤：「首先每个人写出一篇三万字到五万字的硕士论文，硕士论文等于是这本书的一个提纲；然后你再写成一本书；第三步，你参与最终成果的写作」（ https://xcb.bnu.edu.cn/xywh/jsff/14059.html ）。该论文后出版为《艺术心理范式》（天津百花文艺出版社1991）。另据北语官网与吉首大学学报访谈，其 1994 年另获北师大博士学位，导师未载，待补。",
+          "url": "https://etdlib.bnu.edu.cn/"
+        }
+      ]
+    },
+    {
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-195#edge-master-014",
+      "@type": [
+        "crm:E7_Activity",
+        "schema:Event"
+      ],
+      "name": "黄药眠 → 陶东风（博士 · 1990）",
+      "student": {
+        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-195",
+        "name": "陶东风"
+      },
+      "mentor": {
+        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=master-014",
+        "name": "黄药眠"
+      },
+      "relType": "博士",
+      "strength": "直接",
+      "startDate": {
+        "@value": "1990",
+        "@type": "xsd:gYear"
+      },
+      "channel": "学位论文指导",
+      "source": [
+        "学者库既有边（学位论文题录（北师大图书馆学位论文服务系统，作者栏经校勘））"
+      ],
+      "evidence": [
+        {
+          "@type": "bnu:Evidence",
+          "description": "庄子与中国美学（1990）｜北师大学位论文服务系统题录，中文系，导师栏：黄药眠；题录作者栏作「陶东海」，2026-12-07 经核对系统原始记录确认系「陶东风」之误，题录照录原文、本库用正名。题录年份为论文年；广州大学官网记 1991 年毕业于北师大中文系获文学博士学位（ http://rw.gzhu.edu.cn/info/1093/7040.htm ），两说并存。该论文 1995 年由首都师范大学出版社出版为《从超迈到随俗——庄子与中国美学》。",
+          "url": "https://etdlib.bnu.edu.cn/"
+        }
+      ]
+    },
+    {
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-196#edge-master-022",
+      "@type": [
+        "crm:E7_Activity",
+        "schema:Event"
+      ],
+      "name": "童庆炳 → 陶水平（硕士、博士 · 1987）",
+      "student": {
+        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-196",
+        "name": "陶水平"
+      },
+      "mentor": {
+        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=master-022",
+        "name": "童庆炳"
+      },
+      "relType": "硕士、博士",
+      "strength": "直接",
+      "startDate": {
+        "@value": "1987",
+        "@type": "xsd:gYear"
+      },
+      "channel": "学位论文指导（硕士 1987、博士 1999，同一导师）",
+      "source": [
+        "学者库既有边（学位论文题录（博士）＋出版物作者简介（硕士））"
+      ],
+      "evidence": [
+        {
+          "@type": "bnu:Evidence",
+          "description": "船山诗学研究（1999，博士）｜北师大学位论文服务系统题录，导师栏：童庆炳。硕士阶段（1987）据专著作者简介：「1985年、1987年、1999年先后毕业于北京师范大学中文系本科、硕士和博士，获文学学士、硕士、博士学位，师从童庆炳先生」（ https://thinker.cnki.net/bookStore/chapter/chapterdetail?bookcode=9787520137065000_30&type=chapter ）；硕士论文题录中未检得。本硕博均在北师大，为童庆炳门下唯一本硕博连贯者之一。《审美态度心理学》为童庆炳主持文艺心理学课题成果。",
+          "url": "https://etdlib.bnu.edu.cn/"
+        }
+      ]
+    },
+    {
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-197#edge-master-030",
+      "@type": [
+        "crm:E7_Activity",
+        "schema:Event"
+      ],
+      "name": "程正民 → 王志耕（博士 · 2000）",
+      "student": {
+        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-197",
+        "name": "王志耕"
+      },
+      "mentor": {
+        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=master-030",
+        "name": "程正民"
+      },
+      "relType": "博士",
+      "strength": "直接",
+      "startDate": {
+        "@value": "2000",
+        "@type": "xsd:gYear"
+      },
+      "channel": "学位论文指导（1997—2000 在职攻读）",
+      "source": [
+        "学者库既有边（学位论文题录＋现任单位官网个人页互证）"
+      ],
+      "evidence": [
+        {
+          "@type": "bnu:Evidence",
+          "description": "（2000）｜北师大学位论文服务系统题录，导师栏：程正民。南开大学文学院官网原文互证：「1997-2000年就读于北京师范大学文艺学专业，师从程正民教授，获博士学位」（ https://wxy.nankai.edu.cn/2019/1101/c18317a244214/page.htm ）。其《宗教文化语境下的陀思妥耶夫斯基诗学》收入童庆炳主编《文化与诗学》丛书，属集体著述而非师承。",
+          "url": "https://etdlib.bnu.edu.cn/"
+        }
+      ]
+    },
+    {
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-200#edge-master-022",
+      "@type": [
+        "crm:E7_Activity",
+        "schema:Event"
+      ],
+      "name": "童庆炳 → 赵炎秋（博士 · 1996）",
+      "student": {
+        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-200",
+        "name": "赵炎秋"
+      },
+      "mentor": {
+        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=master-022",
+        "name": "童庆炳"
+      },
+      "relType": "博士",
+      "strength": "直接",
+      "startDate": {
+        "@value": "1996",
+        "@type": "xsd:gYear"
+      },
+      "channel": "学位论文指导（文艺学博士 1996）",
+      "source": [
+        "学者库既有边（学位论文题录（北师大图书馆学位论文服务系统））",
+        "回忆转述 · 第三方回忆（赵勇《无间同撑一博点》，《艺术广角》2024 年第 1 期）"
+      ],
+      "evidence": [
+        {
+          "@type": "bnu:Evidence",
+          "description": "（1996）｜北师大学位论文服务系统题录，《语言与形象——对形象理论的再探讨》，导师栏：童庆炳。",
+          "url": "https://etdlib.bnu.edu.cn/"
+        },
+        {
+          "@type": "bnu:Evidence",
+          "description": "赵勇据对赵炎秋的访谈记：「1993级的赵炎秋、李建盛和毛峰虽然也是以王老师的名义招进来的，但他们进来时，童老师的博导资格已经到手，于是第一次见面他就跟三位博士生说：『我现在已经是博导了……以后就由我来指导你们的博士论文，就不要再写王老师的名字了。』」按：此为领名招生与实际指导的错位，师承仍归童庆炳（与学位论文题录一致），不另建王向峰边。",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzI3ODk0NDY3OA==&mid=2247490384&idx=1&sn=266d6c295bb314ce7b22159161f99cc7&chksm=eae2519d4b1e76c1506e72f3e08b97821a534c75903ad7a2ef7a7a9a253e82aa722e1a8521f2"
+        }
+      ]
+    },
+    {
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-201#edge-master-022",
+      "@type": [
+        "crm:E7_Activity",
+        "schema:Event"
+      ],
+      "name": "童庆炳 → 李建盛（博士 · 1996）",
+      "student": {
+        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-201",
+        "name": "李建盛"
+      },
+      "mentor": {
+        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=master-022",
+        "name": "童庆炳"
+      },
+      "relType": "博士",
+      "strength": "直接",
+      "startDate": {
+        "@value": "1996",
+        "@type": "xsd:gYear"
+      },
+      "channel": "学位论文指导（文艺学博士 1996）",
+      "source": [
+        "学者库既有边（学位论文题录＋现任单位官网互证）",
+        "回忆转述 · 第三方回忆（赵勇《无间同撑一博点》，《艺术广角》2024 年第 1 期）"
+      ],
+      "evidence": [
+        {
+          "@type": "bnu:Evidence",
+          "description": "（1996）｜北师大学位论文服务系统题录，《在诗与哲学的途中——庄子美学思想的现代阐释》，导师栏：童庆炳。北外中文学院官网互证 1996 年北师大中文系博士毕业（ https://iei.bfsu.edu.cn/info/1130/2831.htm ）。",
+          "url": "https://etdlib.bnu.edu.cn/"
+        },
+        {
+          "@type": "bnu:Evidence",
+          "description": "赵勇据访谈记：「1993级的赵炎秋、李建盛和毛峰虽然也是以王老师的名义招进来的，但他们进来时，童老师的博导资格已经到手，于是第一次见面他就跟三位博士生说：『我现在已经是博导了……以后就由我来指导你们的博士论文，就不要再写王老师的名字了。』」按：此为领名招生与实际指导的错位，师承仍归童庆炳（与学位论文题录一致），不另建王向峰边。",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzI3ODk0NDY3OA==&mid=2247490384&idx=1&sn=266d6c295bb314ce7b22159161f99cc7&chksm=eae2519d4b1e76c1506e72f3e08b97821a534c75903ad7a2ef7a7a9a253e82aa722e1a8521f2"
+        }
+      ]
+    },
+    {
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-202#edge-master-022",
+      "@type": [
+        "crm:E7_Activity",
+        "schema:Event"
+      ],
+      "name": "童庆炳 → 千华（博士 · 1997）",
+      "student": {
+        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-202",
+        "name": "千华"
+      },
+      "mentor": {
+        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=master-022",
+        "name": "童庆炳"
+      },
+      "relType": "博士",
+      "strength": "直接",
+      "startDate": {
+        "@value": "1997",
+        "@type": "xsd:gYear"
+      },
+      "channel": "学位论文指导（文艺学博士 1997）",
+      "source": [
+        "学者库既有边（学位论文题录（北师大图书馆学位论文服务系统））"
+      ],
+      "evidence": [
+        {
+          "@type": "bnu:Evidence",
+          "description": "（1997）｜北师大学位论文服务系统题录，《艺术创造之光——作家人格特质研究》，导师栏：童庆炳；国家图书馆该论文著录页同（ http://read.nlc.cn/allSearch/searchDetail?fid=012002618621&indexName=data_408&searchType=&showType=1 ）。身份待补，未把「叶千华」视为同一人。",
+          "url": "https://etdlib.bnu.edu.cn/"
+        }
+      ]
+    },
+    {
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-203#edge-master-022",
+      "@type": [
+        "crm:E7_Activity",
+        "schema:Event"
+      ],
+      "name": "童庆炳 → 郜积意（博士 · 1997）",
+      "student": {
+        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-203",
+        "name": "郜积意"
+      },
+      "mentor": {
+        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=master-022",
+        "name": "童庆炳"
+      },
+      "relType": "博士",
+      "strength": "直接",
+      "startDate": {
+        "@value": "1997",
+        "@type": "xsd:gYear"
+      },
+      "channel": "学位论文指导（文艺学博士 1997）",
+      "source": [
+        "学者库既有边（学位论文题录＋高校古籍整理委员会页面互证）"
+      ],
+      "evidence": [
+        {
+          "@type": "bnu:Evidence",
+          "description": "（1997）｜北师大学位论文服务系统题录，《西汉文学思想研究》，导师栏：童庆炳。北大高校古籍整理委员会学科带头人页记其现职湖南大学岳麓书院（ https://gwh.pku.edu.cn/jgjs/hndxgjzlyjs/xkdtr.htm ）。",
+          "url": "https://etdlib.bnu.edu.cn/"
+        }
+      ]
+    },
+    {
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-204#edge-master-022",
+      "@type": [
+        "crm:E7_Activity",
+        "schema:Event"
+      ],
+      "name": "童庆炳 → 魏家川（博士 · 1997）",
+      "student": {
+        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-204",
+        "name": "魏家川"
+      },
+      "mentor": {
+        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=master-022",
+        "name": "童庆炳"
+      },
+      "relType": "博士",
+      "strength": "直接",
+      "startDate": {
+        "@value": "1997",
+        "@type": "xsd:gYear"
+      },
+      "channel": "学位论文指导（文艺学博士 1997）",
+      "source": [
+        "学者库既有边（学位论文题录（北师大图书馆学位论文服务系统））"
+      ],
+      "evidence": [
+        {
+          "@type": "bnu:Evidence",
+          "description": "（1997）｜北师大学位论文服务系统题录，《中国古代审美诗学三论》，导师栏：童庆炳；国家图书馆该论文著录页同（ http://read.nlc.cn/allSearch/searchDetail?fid=012002618578&indexName=data_408&searchType=&showType=1 ）。",
+          "url": "https://etdlib.bnu.edu.cn/"
+        }
+      ]
+    },
+    {
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-205#edge-ext-001",
+      "@type": [
+        "crm:E7_Activity",
+        "schema:Event"
+      ],
+      "name": "王向峰 → 杨乃乔（博士）",
+      "student": {
+        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-205",
+        "name": "杨乃乔"
+      },
+      "mentor": {
+        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-001",
+        "name": "王向峰"
+      },
+      "relType": "博士",
+      "strength": "回忆转述",
+      "channel": "博士阶段：1992 级，王向峰为指导教师",
+      "source": [
+        "回忆转述 · 本人自述（王向峰《我是北师大文艺学博士点的过渡人》，赵勇文转引）"
+      ],
+      "evidence": [
+        {
+          "@type": "bnu:Evidence",
+          "description": "王向峰自述：「李春青和杨乃乔成了我首次在北师指导的博士生。」李春青经赵勇核实：「我和乃乔是92年进来。」赵勇按：「这也就是说，李春青和杨乃乔是1992级博士生，而王老师则是当之无愧的指导教师。」按：年份为入学级，不填 year；1995 年北师大文艺学博士毕业见《学术月刊》杨乃乔教授访谈。",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzI3ODk0NDY3OA==&mid=2247490384&idx=1&sn=266d6c295bb314ce7b22159161f99cc7&chksm=eae2519d4b1e76c1506e72f3e08b97821a534c75903ad7a2ef7a7a9a253e82aa722e1a8521f2"
         }
       ]
     },
@@ -14229,6 +15267,39 @@
       ]
     },
     {
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=master-022#edge-master-014",
+      "@type": [
+        "crm:E7_Activity",
+        "schema:Event"
+      ],
+      "name": "黄药眠 → 童庆炳（受业 · 1958）",
+      "student": {
+        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=master-022",
+        "name": "童庆炳"
+      },
+      "mentor": {
+        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=master-014",
+        "name": "黄药眠"
+      },
+      "relType": "受业",
+      "strength": "回忆转述",
+      "startDate": {
+        "@value": "1958",
+        "@type": "xsd:gYear"
+      },
+      "channel": "留校任助教，随黄药眠学作品分析；黄逐字批改作业（《卖油郎独占花魁》等）",
+      "source": [
+        "回忆转述 · 本人自述（官方渠道发布）"
+      ],
+      "evidence": [
+        {
+          "@type": "bnu:Evidence",
+          "description": "童庆炳口述史：「黄药眠先生是我毕业留校之后的指导教师，我是他的助教」；「黄药眠先生带三四个助教，给我们开课。他给我们开的是作品分析课……都由他手把手教我们」；「他给我们批改作业是一字一句地批改，非常认真。所以，分析作品成为北师大文学理论学科的重点和特色……这是黄药眠先生开创的传统」。按：童庆炳并非黄药眠的研究生，此系留校后的教研室身教。",
+          "url": "https://xcb.bnu.edu.cn/xywh/jsff/14059.html"
+        }
+      ]
+    },
+    {
       "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=master-023#edge-master-021",
       "@type": [
         "crm:E7_Activity",
@@ -14254,6 +15325,72 @@
           "@type": "bnu:Evidence",
           "description": "秦永龙，字长云，别号准半斗。1943年生于广西荔浦……长期从事古代汉语、汉语文字学和书法学的教学与研究。书法师承启功先生（北师大艺术与传媒学院官网·书法系）",
           "url": "http://www.art.bnu.edu.cn/zysz/sfx/b25f6c6d3ff64a0293da564660c2070d.htm"
+        }
+      ]
+    },
+    {
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=master-030#edge-master-014",
+      "@type": [
+        "crm:E7_Activity",
+        "schema:Event"
+      ],
+      "name": "黄药眠 → 程正民（受业 · 1959）",
+      "student": {
+        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=master-030",
+        "name": "程正民"
+      },
+      "mentor": {
+        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=master-014",
+        "name": "黄药眠"
+      },
+      "relType": "受业",
+      "strength": "回忆转述",
+      "startDate": {
+        "@value": "1959",
+        "@type": "xsd:gYear"
+      },
+      "channel": "教研室指导：听课、批改作品分析「作业」（本人至今珍藏）",
+      "source": [
+        "回忆转述 · 本人自述（官方渠道发布）"
+      ],
+      "evidence": [
+        {
+          "@type": "bnu:Evidence",
+          "description": "程正民访谈：「我1959年毕业，在文艺理论教研室从事文艺理论教学和科研工作，师从黄药眠先生和他的大弟子钟子翱先生」；「他听过我的课，也批改过我的『作业』」；「我至今还珍藏着他们为我批改的分析文学作品的『作业』」。按：非研究生关系，系教研室内的听课与作业批改。",
+          "url": "https://www.chinawriter.com.cn/n1/2022/0301/c405057-32362849.html"
+        }
+      ]
+    },
+    {
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=master-030#edge-master-039",
+      "@type": [
+        "crm:E7_Activity",
+        "schema:Event"
+      ],
+      "name": "钟子翱 → 程正民（受业 · 1959）",
+      "student": {
+        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=master-030",
+        "name": "程正民"
+      },
+      "mentor": {
+        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=master-039",
+        "name": "钟子翱"
+      },
+      "relType": "受业",
+      "strength": "回忆转述",
+      "startDate": {
+        "@value": "1959",
+        "@type": "xsd:gYear"
+      },
+      "channel": "教研室指导：批改作品分析「作业」（与黄药眠同）",
+      "source": [
+        "回忆转述 · 本人自述（官方渠道发布）"
+      ],
+      "evidence": [
+        {
+          "@type": "bnu:Evidence",
+          "description": "程正民访谈：「师从黄药眠先生和他的大弟子钟子翱先生」；「刚进北师大中文系文艺理论教研室时，黄药眠先生和钟子翱先生在教学和科研方面就给我许多具体的指导，我至今还珍藏着他们为我批改的分析文学作品的『作业』」。",
+          "url": "https://www.chinawriter.com.cn/n1/2022/0301/c405057-32362849.html"
         }
       ]
     },
@@ -14287,6 +15424,34 @@
           "@type": "bnu:Evidence",
           "description": "中心官网《黄季刚先生学术年表》1907年条：「以运甓、不佞、信川等笔名写作《释侠》《专一之驱满主义》《哀贫民》等文，刊于章太炎主编之《民报》。师事太炎先生」；1908年条：「再走日本，往依章师。日夕研讨国学」（北师大民俗典籍文字研究中心·学者春秋·黄侃）",
           "url": "https://mdw.bnu.edu.cn/xzcq/ba35d50e96c94a4ead12d2352e706f8f.htm"
+        }
+      ]
+    },
+    {
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=master-039#edge-master-014",
+      "@type": [
+        "crm:E7_Activity",
+        "schema:Event"
+      ],
+      "name": "黄药眠 → 钟子翱（受业）",
+      "student": {
+        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=master-039",
+        "name": "钟子翱"
+      },
+      "mentor": {
+        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=master-014",
+        "name": "黄药眠"
+      },
+      "relType": "受业",
+      "strength": "回忆转述",
+      "source": [
+        "回忆转述 · 本人自述（官方渠道发布）"
+      ],
+      "evidence": [
+        {
+          "@type": "bnu:Evidence",
+          "description": "程正民访谈称钟子翱为「黄药眠先生……的大弟子」，并记二人共同批改其作品分析作业。按：原文只作「大弟子」，未载授受方式与年份，故传承载体与年份留空，不替史料概括。",
+          "url": "https://www.chinawriter.com.cn/n1/2022/0301/c405057-32362849.html"
         }
       ]
     }

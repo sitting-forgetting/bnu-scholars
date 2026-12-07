@@ -138,7 +138,7 @@
       <tr><td><code>mentor</code></td><td>ID</td><td class="req req-yes">必填</td><td>导师端节点 ID；可为学者、先贤或外源节点（<code>ext-</code>）</td><td>同上</td></tr>
       <tr><td><code>year</code></td><td>整数</td><td class="req req-no">可选</td><td>论文/结缘年份；题录未载者留空（53 条），时间线与世表按「年份待补」处理，不推测</td><td>图像元素集·时空范围</td></tr>
       <tr><td><code>type</code></td><td>字符串</td><td class="req req-yes">必填</td><td>关系类型，取值原文优先——专节见下</td><td>CBDB·关系代码（师事、从游等）；CIDOC-CRM·事件类型</td></tr>
-      <tr><td><code>strength</code></td><td>字符串</td><td class="req req-yes">必填</td><td>整理者标注的证据强度：直接 / 间接 / 弱（不建议入图谱）；页面按「数据来源」页规则折算为强·中·弱徽标</td><td>证据分级体系（见「数据来源」页）</td></tr>
+      <tr><td><code>strength</code></td><td>字符串</td><td class="req req-yes">必填</td><td>整理者标注的证据强度：直接 / 间接 / 弱 / 回忆转述（第四档，2026-12-07 随文艺学脉络新增，指来源可靠但体裁为回忆者，折算徽标为「中」）；页面按「数据来源」页规则折算为强·中·弱徽标</td><td>证据分级体系（见「数据来源」页）</td></tr>
       <tr><td><code>evidence</code></td><td>对象数组 <code>[{text,url?}]</code></td><td class="req req-yes">必填</td><td>证据原文 + 链接；CALIS 题录边链接只能给到库首页而非单条记录，文本保留题名与年份，站内已加注提示入馆复核</td><td>图像元素集·出处；Dublin Core·来源</td></tr>
       <tr><td><code>sources</code></td><td>字符串数组</td><td class="req req-yes">必填</td><td>来源类型清单（如「北师大官网……原文直录」「CALIS 题录」），分级规则按它判定，不另作推断</td><td>同上</td></tr>
       <tr><td><code>channel</code></td><td>字符串</td><td class="req req-no">可选</td><td>结缘渠道说明，如「第一届研究生（1961—1964）＋1979 年进修＋学术助手」——给边一个可读的人物故事</td><td>本站叙事字段</td></tr>
@@ -240,8 +240,8 @@
 </main>
 <div id="site-footer"></div>
 
-<script src="data/scholars.js?v=202611261854"></script>
-<script src="data/lineage.js?v=202611261854"></script>
+<script src="data/scholars.js?v=202612071547"></script>
+<script src="data/lineage.js?v=202612071547"></script>
 <script src="js/common.js"></script>
 <script>
 (function () {
@@ -268,7 +268,8 @@
   document.getElementById("live-note").textContent =
     `现算自当前数据版本（${window.LINEAGE_DATA.generatedAt}）：在录 ${pop.length} 位学者中，出生年份有值 ${pop.filter(s => s.birth).length} 位、` +
     `主要求学地有值 ${pop.filter(s => s.studyProv).length} 位；242 条边证据强度整理者标注为直接 ${E.filter(e => e.strength === "直接").length} · ` +
-    `间接 ${E.filter(e => e.strength === "间接").length} · 弱 ${E.filter(e => /^弱/.test(e.strength)).length}（折算徽标：强 ${st["强"]} · 中 ${st["中"]} · 弱 ${st["弱"]}）。`;
+    `间接 ${E.filter(e => e.strength === "间接").length} · 弱 ${E.filter(e => /^弱/.test(e.strength)).length} · ` +
+    `回忆转述 ${E.filter(e => e.strength === "回忆转述").length}（折算徽标：强 ${st["强"]} · 中 ${st["中"]} · 弱 ${st["弱"]}）。`;
 
   BNU.tables();
 })();

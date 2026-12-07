@@ -74,6 +74,45 @@
         <td>收录但标「证据·弱」：世表默认隐藏，取消勾选后灰显复核；不作为谱系结论的依据</td>
       </tr>
     </table>
+    <p class="chart-desc" style="margin-top:14px">
+      <strong>「强度」四档与「徽标」三级是两条轴。</strong>上表的强/中/弱是页面按来源折算出的徽标；
+      每条边另有一个由整理者写下的 <code>strength</code> 字段，取值四种。二者对应如下——
+      第四档「回忆转述」于 2026-12-07 随「北师大文艺学」脉络新增。
+    </p>
+    <table class="gt">
+      <tr><th style="width:130px">strength</th><th>含义</th><th style="width:210px">折算徽标</th></tr>
+      <tr>
+        <td><code>直接</code></td>
+        <td>学位论文题录、官网履历等直接记载了这一师承关系</td>
+        <td><span class="grade g-strong">强</span><span style="display:block;font-size:11.5px;color:var(--muted);margin-top:4px">来源为转载或数据库时降为中</span></td>
+      </tr>
+      <tr>
+        <td><code>间接</code></td>
+        <td>由第三方报道或二次文献推得，未见直接记载</td>
+        <td><span class="grade g-mid">中</span></td>
+      </tr>
+      <tr>
+        <td><code>弱</code></td>
+        <td>仅见于百科、商业网站等不可靠站点</td>
+        <td><span class="grade g-weak">弱</span><span style="display:block;font-size:11.5px;color:var(--muted);margin-top:4px">世表默认隐藏</span></td>
+      </tr>
+      <tr>
+        <td><code>回忆转述</code></td>
+        <td>
+          关系本身没有题录或履历的直接记载，由当事人的回忆叙述确立。
+          <em>它不等于「弱」</em>：弱指来源站点不可靠，回忆转述指来源可靠但体裁是回忆，
+          可能记错年份、称谓或授受方式。本档内部再分两级，写在边的「来源」里：
+          <b>本人自述＋官方渠道发布</b>（如北师大党委宣传部官网《童庆炳先生口述史》、期刊访谈）；
+          <b>第三方回忆</b>（他人撰写的回忆文章，须与一手材料互证后方可升级）。
+        </td>
+        <td><span class="grade g-mid">中</span><span style="display:block;font-size:11.5px;color:var(--muted);margin-top:4px">不因出自官方口述史而升为强</span></td>
+      </tr>
+    </table>
+    <p class="chart-desc" style="margin-top:10px">
+      为什么单设这一档：文艺学一脉的根——黄药眠→童庆炳、黄药眠→钟子翱、黄药眠与钟子翱→程正民——
+      都不是学位论文关系，而是教研室内的身教，只见于当事人口述与访谈。
+      标成「直接」会谎称有题录为据，标成「弱」又会埋没整条链的起点，故另立一档。
+    </p>
     <p class="chart-desc" id="grade-tally" style="margin-top:10px"></p>
   </div>
 
@@ -139,7 +178,7 @@
 
   <div class="chart-box">
     <h2>覆盖情况一览</h2>
-    <p class="chart-desc">口径为 190 位在录学者（学者表另含 6 条外源备录条目；世表中的 109 位外源导师节点与 26 位入谱先贤节点不计入本图）。末三项（履历、个人主页、代表作）是本库最空的字段——官网并未系统著录，我们没有替学者补写，覆盖率低就是低。</p>
+    <p class="chart-desc">口径为 199 位在录学者（学者表另含 6 条外源备录条目；世表中的 109 位外源导师节点与 28 位入谱先贤节点不计入本图）。末三项（履历、个人主页、代表作）是本库最空的字段——官网并未系统著录，我们没有替学者补写，覆盖率低就是低。</p>
     <div id="fill-chart" class="chart" style="height:460px"></div>
   </div>
 
@@ -186,9 +225,9 @@
 <div id="site-footer"></div>
 
 <script src="vendor/echarts.min.js"></script>
-<script src="data/scholars.js?v=202611261854"></script>
-<script src="data/lineage.js?v=202611261854"></script>
-<script src="data/media.js?v=202611261854"></script>
+<script src="data/scholars.js?v=202612071547"></script>
+<script src="data/lineage.js?v=202612071547"></script>
+<script src="data/media.js?v=202612071547"></script>
 <script src="js/common.js"></script>
 <script>
 (function () {
@@ -227,7 +266,7 @@
     `按上表规则逐边核算：强 ${gt["强"]} · 中 ${gt["中"]} · 弱 ${gt["弱"]}，共 ${window.LINEAGE_DATA.edges.length} 条。` +
     "弱边默认隐藏，取消勾选世表「隐藏弱证据」后灰显复核；首页统计板同口径。";
 
-  // 口径：190 位在录学者（不含 6 条外源条目与 38 位先贤），与「数据说明」第七节一致
+  // 口径：199 位在录学者（不含 6 条外源条目与 39 位先贤），与「数据说明」第七节一致
   const pop = data.scholars.filter(s => !s.external);
   const total = pop.length;
   const pct = n => total ? Math.round(n / total * 100) : 0;

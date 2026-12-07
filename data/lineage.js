@@ -1,6 +1,6 @@
 /* 由 scripts/build_lineage_data.py 自动生成，请勿手改 */
 window.LINEAGE_DATA = {
- "generatedAt": "2026-11-26",
+ "generatedAt": "2026-12-07",
  "nodes": [
   {
    "id": "bnu-001",
@@ -485,7 +485,7 @@ window.LINEAGE_DATA = {
   {
    "id": "bnu-033",
    "asMentor": 1,
-   "asStudent": 1,
+   "asStudent": 2,
    "name": "赵勇",
    "kind": "scholar",
    "title": "教授",
@@ -493,7 +493,7 @@ window.LINEAGE_DATA = {
    "discipline": "文艺学",
    "birth": null,
    "death": null,
-   "year": 2002,
+   "year": 1990,
    "py": "zhaoyong",
    "ab": "zy"
   },
@@ -515,7 +515,7 @@ window.LINEAGE_DATA = {
   {
    "id": "bnu-035",
    "asMentor": 0,
-   "asStudent": 1,
+   "asStudent": 2,
    "name": "陈太胜",
    "kind": "scholar",
    "title": "教授",
@@ -523,7 +523,7 @@ window.LINEAGE_DATA = {
    "discipline": "文艺学",
    "birth": null,
    "death": null,
-   "year": 2002,
+   "year": 1997,
    "py": "chentaisheng",
    "ab": "cts"
   },
@@ -1745,7 +1745,7 @@ window.LINEAGE_DATA = {
   {
    "id": "bnu-117",
    "asMentor": 2,
-   "asStudent": 1,
+   "asStudent": 2,
    "name": "李春青",
    "kind": "scholar",
    "title": "教授",
@@ -2128,7 +2128,7 @@ window.LINEAGE_DATA = {
    "discipline": "",
    "birth": null,
    "death": null,
-   "year": null,
+   "year": 1988,
    "py": "jiangyuanlun",
    "ab": "jyl"
   },
@@ -2673,7 +2673,220 @@ window.LINEAGE_DATA = {
    "ab": "gcg"
   },
   {
+   "id": "bnu-191",
+   "asMentor": 0,
+   "asStudent": 1,
+   "name": "罗钢",
+   "kind": "scholar",
+   "title": "教授",
+   "org": "清华大学中文系（曾执教北师大）",
+   "discipline": "文艺学",
+   "birth": 1954,
+   "death": null,
+   "year": 1987,
+   "py": "luogang",
+   "ab": "lg"
+  },
+  {
+   "id": "bnu-192",
+   "asMentor": 1,
+   "asStudent": 1,
+   "name": "王一川",
+   "kind": "scholar",
+   "title": "教授",
+   "org": "北京大学艺术学院（曾执教北师大）",
+   "discipline": "文艺学",
+   "birth": 1959,
+   "death": null,
+   "year": 1987,
+   "py": "wangyichuan",
+   "ab": "wyc"
+  },
+  {
+   "id": "bnu-193",
+   "asMentor": 0,
+   "asStudent": 2,
+   "name": "张海明",
+   "kind": "scholar",
+   "title": "教授",
+   "org": "清华大学中文系（曾执教北师大）",
+   "discipline": "中国古代文学",
+   "birth": 1957,
+   "death": null,
+   "year": 1985,
+   "py": "zhanghaiming",
+   "ab": "zhm"
+  },
+  {
+   "id": "bnu-194",
+   "asMentor": 0,
+   "asStudent": 1,
+   "name": "黄卓越",
+   "kind": "scholar",
+   "title": "教授",
+   "org": "北京语言大学（曾求学北师大）",
+   "discipline": "文艺学",
+   "birth": 1957,
+   "death": null,
+   "year": 1988,
+   "flag": "制度性空缺：其 1991 年入学时点上无导师，论文写完无法答辩，王向峰破例出任答辩委员会主席；博士导师栏空白是当年的制度事实，非检索遗漏。",
+   "py": "huangzhuoyue",
+   "ab": "hzy"
+  },
+  {
+   "id": "bnu-195",
+   "asMentor": 0,
+   "asStudent": 1,
+   "name": "陶东风",
+   "kind": "scholar",
+   "title": "教授",
+   "org": "广州大学人文学院（曾求学北师大）",
+   "discipline": "文艺学",
+   "birth": 1959,
+   "death": null,
+   "year": 1990,
+   "py": "taodongfeng",
+   "ab": "tdf"
+  },
+  {
+   "id": "bnu-196",
+   "asMentor": 0,
+   "asStudent": 1,
+   "name": "陶水平",
+   "kind": "scholar",
+   "title": "教授",
+   "org": "江西师范大学文学院（曾求学北师大）",
+   "discipline": "文艺学",
+   "birth": 1958,
+   "death": null,
+   "year": 1987,
+   "py": "taoshuiping",
+   "ab": "tsp"
+  },
+  {
+   "id": "bnu-197",
+   "asMentor": 0,
+   "asStudent": 1,
+   "name": "王志耕",
+   "kind": "scholar",
+   "title": "教授",
+   "org": "南开大学文学院（曾求学北师大）",
+   "discipline": "比较文学与世界文学",
+   "birth": 1959,
+   "death": null,
+   "year": 2000,
+   "py": "wangzhigeng",
+   "ab": "wzg"
+  },
+  {
+   "id": "bnu-200",
+   "asMentor": 0,
+   "asStudent": 1,
+   "name": "赵炎秋",
+   "kind": "scholar",
+   "title": "教授",
+   "org": "湖南师范大学文学院（曾求学北师大）",
+   "discipline": "文艺学",
+   "birth": 1953,
+   "death": null,
+   "year": 1996,
+   "py": "zhaoyanqiu",
+   "ab": "zyq"
+  },
+  {
+   "id": "bnu-201",
+   "asMentor": 0,
+   "asStudent": 1,
+   "name": "李建盛",
+   "kind": "scholar",
+   "title": "",
+   "org": "北京外国语大学中文学院（曾求学北师大）",
+   "discipline": "文艺学",
+   "birth": null,
+   "death": null,
+   "year": 1996,
+   "py": "lijiansheng",
+   "ab": "ljs"
+  },
+  {
+   "id": "bnu-202",
+   "asMentor": 0,
+   "asStudent": 1,
+   "name": "千华",
+   "kind": "scholar",
+   "title": "",
+   "org": "",
+   "discipline": "文艺学",
+   "birth": null,
+   "death": null,
+   "year": 1997,
+   "py": "qianhua",
+   "ab": "qh"
+  },
+  {
+   "id": "bnu-203",
+   "asMentor": 0,
+   "asStudent": 1,
+   "name": "郜积意",
+   "kind": "scholar",
+   "title": "教授",
+   "org": "湖南大学岳麓书院（曾求学北师大）",
+   "discipline": "文艺学",
+   "birth": null,
+   "death": null,
+   "year": 1997,
+   "py": "gaojiyi",
+   "ab": "gjy"
+  },
+  {
+   "id": "bnu-204",
+   "asMentor": 0,
+   "asStudent": 1,
+   "name": "魏家川",
+   "kind": "scholar",
+   "title": "副教授",
+   "org": "首都师范大学文学院（曾求学北师大）",
+   "discipline": "文艺学",
+   "birth": 1964,
+   "death": null,
+   "year": 1997,
+   "py": "weijiachuan",
+   "ab": "wjc"
+  },
+  {
+   "id": "bnu-205",
+   "asMentor": 0,
+   "asStudent": 1,
+   "name": "杨乃乔",
+   "kind": "scholar",
+   "title": "教授",
+   "org": "复旦大学中文系（曾求学北师大）",
+   "discipline": "比较文学与世界文学",
+   "birth": 1955,
+   "death": null,
+   "year": null,
+   "py": "yangnaiqiao",
+   "ab": "ynq"
+  },
+  {
    "id": "ext-001",
+   "asMentor": 2,
+   "asStudent": 0,
+   "name": "王向峰",
+   "kind": "external",
+   "title": "外源导师（待入藏）",
+   "org": "",
+   "discipline": "",
+   "year": null,
+   "identity": "辽宁大学中文系教授、文艺学博士生导师；1990 年由国务院学位委员会第三批直接评定为文艺学博导，1990—1993 年受聘为北师大文艺学博士点唯一导师、学术带头人，学生以其名义领名招生、在辽大培养、回北师大答辩；2022 年 7 月 9 日逝世（北国网 2022-07-12 报道，享年 91）。生年据百科类站点作 1932，按本库口径不据回忆推算，birth 字段留空。",
+   "field": "文艺学 / 美学",
+   "bioConfidence": "中",
+   "bioSource": "https://epaper.lnd.com.cn/lswbepaper/pc/con/202207/12/content_157566.html",
+   "py": "wangxiangfeng",
+   "ab": "wxf"
+  },
+  {
+   "id": "ext-002",
    "asMentor": 2,
    "asStudent": 0,
    "name": "王洪君",
@@ -2690,7 +2903,7 @@ window.LINEAGE_DATA = {
    "ab": "whj"
   },
   {
-   "id": "ext-002",
+   "id": "ext-003",
    "asMentor": 2,
    "asStudent": 0,
    "name": "黄克剑",
@@ -2707,7 +2920,7 @@ window.LINEAGE_DATA = {
    "ab": "hkj"
   },
   {
-   "id": "ext-003",
+   "id": "ext-004",
    "asMentor": 1,
    "asStudent": 0,
    "name": "Alexandra Aikhenvald",
@@ -2722,7 +2935,7 @@ window.LINEAGE_DATA = {
    "bioSource": "https://www.wikiwand.com/en/articles/Alexandra_Y._Aikhenvald"
   },
   {
-   "id": "ext-004",
+   "id": "ext-005",
    "asMentor": 1,
    "asStudent": 0,
    "name": "Andrea Torre",
@@ -2737,7 +2950,7 @@ window.LINEAGE_DATA = {
    "bioSource": ""
   },
   {
-   "id": "ext-005",
+   "id": "ext-006",
    "asMentor": 1,
    "asStudent": 0,
    "name": "Antoine Compagnon",
@@ -2752,7 +2965,7 @@ window.LINEAGE_DATA = {
    "bioSource": "http://college-de-france.fr/en/news/modern-and-contemporary-literature-history-criticism-theory-opening-lecture-by-pr-antoine-compagnon"
   },
   {
-   "id": "ext-006",
+   "id": "ext-007",
    "asMentor": 1,
    "asStudent": 0,
    "name": "Christopher Rosenmeier",
@@ -2767,7 +2980,7 @@ window.LINEAGE_DATA = {
    "bioSource": "https://www.ed.ac.uk/profile/christopher-rosenmeier"
   },
   {
-   "id": "ext-007",
+   "id": "ext-008",
    "asMentor": 1,
    "asStudent": 0,
    "name": "Dan Ben-Amos",
@@ -2782,7 +2995,7 @@ window.LINEAGE_DATA = {
    "bioSource": "https://almanac.upenn.edu/articles/dan-ben-amos-near-eastern-languages-civilizations"
   },
   {
-   "id": "ext-008",
+   "id": "ext-009",
    "asMentor": 1,
    "asStudent": 0,
    "name": "David Hufford",
@@ -2797,7 +3010,7 @@ window.LINEAGE_DATA = {
    "bioSource": "https://www.wikiwand.com/en/articles/David_Hufford"
   },
   {
-   "id": "ext-009",
+   "id": "ext-010",
    "asMentor": 1,
    "asStudent": 0,
    "name": "Jack Mostow",
@@ -2812,7 +3025,7 @@ window.LINEAGE_DATA = {
    "bioSource": "https://www.cs.cmu.edu/~mostow"
   },
   {
-   "id": "ext-010",
+   "id": "ext-011",
    "asMentor": 1,
    "asStudent": 0,
    "name": "Julian Ward",
@@ -2827,7 +3040,7 @@ window.LINEAGE_DATA = {
    "bioSource": "http://edwebprofiles.ed.ac.uk/profile/julian-ward"
   },
   {
-   "id": "ext-011",
+   "id": "ext-012",
    "asMentor": 1,
    "asStudent": 0,
    "name": "Kathryn Bernhardt",
@@ -2842,7 +3055,7 @@ window.LINEAGE_DATA = {
    "bioSource": "https://history.ucla.edu/faculty/kathryn-bernhardt"
   },
   {
-   "id": "ext-012",
+   "id": "ext-013",
    "asMentor": 1,
    "asStudent": 0,
    "name": "Nathan Sivin",
@@ -2857,7 +3070,7 @@ window.LINEAGE_DATA = {
    "bioSource": "http://almanac.upenn.edu/articles/nathan-sivin-history-and-sociology-of-science"
   },
   {
-   "id": "ext-013",
+   "id": "ext-014",
    "asMentor": 1,
    "asStudent": 0,
    "name": "Philip C. C. Huang（黄宗智）",
@@ -2874,7 +3087,7 @@ window.LINEAGE_DATA = {
    "ab": "hzz"
   },
   {
-   "id": "ext-014",
+   "id": "ext-015",
    "asMentor": 1,
    "asStudent": 0,
    "name": "R.M.W. Dixon",
@@ -2889,7 +3102,7 @@ window.LINEAGE_DATA = {
    "bioSource": "https://www.wikiwand.com/en/R._M._W._Dixon"
   },
   {
-   "id": "ext-015",
+   "id": "ext-016",
    "asMentor": 1,
    "asStudent": 0,
    "name": "William Moebius",
@@ -2904,7 +3117,7 @@ window.LINEAGE_DATA = {
    "bioSource": "https://keywords.nyupress.org/author/wmoebius"
   },
   {
-   "id": "ext-016",
+   "id": "ext-017",
    "asMentor": 1,
    "asStudent": 0,
    "name": "丛立新",
@@ -2921,7 +3134,7 @@ window.LINEAGE_DATA = {
    "ab": "clx"
   },
   {
-   "id": "ext-017",
+   "id": "ext-018",
    "asMentor": 1,
    "asStudent": 0,
    "name": "严恩图",
@@ -2938,7 +3151,7 @@ window.LINEAGE_DATA = {
    "ab": "yet"
   },
   {
-   "id": "ext-018",
+   "id": "ext-019",
    "asMentor": 1,
    "asStudent": 0,
    "name": "严绍璗",
@@ -2955,7 +3168,7 @@ window.LINEAGE_DATA = {
    "ab": "ysd"
   },
   {
-   "id": "ext-019",
+   "id": "ext-020",
    "asMentor": 1,
    "asStudent": 0,
    "name": "乌丙安",
@@ -2972,7 +3185,7 @@ window.LINEAGE_DATA = {
    "ab": "wba"
   },
   {
-   "id": "ext-020",
+   "id": "ext-021",
    "asMentor": 1,
    "asStudent": 0,
    "name": "乐黛云",
@@ -2989,7 +3202,7 @@ window.LINEAGE_DATA = {
    "ab": "ydy"
   },
   {
-   "id": "ext-021",
+   "id": "ext-022",
    "asMentor": 1,
    "asStudent": 0,
    "name": "伊哈布·哈桑（Ihab Hassan）",
@@ -3006,7 +3219,7 @@ window.LINEAGE_DATA = {
    "ab": "yhbhs"
   },
   {
-   "id": "ext-022",
+   "id": "ext-023",
    "asMentor": 1,
    "asStudent": 0,
    "name": "伯特·斯特恩（Herbert/Bert Stern）",
@@ -3023,7 +3236,7 @@ window.LINEAGE_DATA = {
    "ab": "btste"
   },
   {
-   "id": "ext-023",
+   "id": "ext-024",
    "asMentor": 1,
    "asStudent": 0,
    "name": "倪梁康",
@@ -3040,7 +3253,7 @@ window.LINEAGE_DATA = {
    "ab": "nlk"
   },
   {
-   "id": "ext-024",
+   "id": "ext-025",
    "asMentor": 1,
    "asStudent": 0,
    "name": "倪蕊琴",
@@ -3057,7 +3270,7 @@ window.LINEAGE_DATA = {
    "ab": "nrq"
   },
   {
-   "id": "ext-025",
+   "id": "ext-026",
    "asMentor": 1,
    "asStudent": 0,
    "name": "傅亚庶",
@@ -3074,7 +3287,7 @@ window.LINEAGE_DATA = {
    "ab": "fys"
   },
   {
-   "id": "ext-026",
+   "id": "ext-027",
    "asMentor": 1,
    "asStudent": 0,
    "name": "傅爱兰",
@@ -3091,7 +3304,7 @@ window.LINEAGE_DATA = {
    "ab": "fal"
   },
   {
-   "id": "ext-027",
+   "id": "ext-028",
    "asMentor": 1,
    "asStudent": 0,
    "name": "党建武",
@@ -3108,7 +3321,7 @@ window.LINEAGE_DATA = {
    "ab": "djw"
   },
   {
-   "id": "ext-028",
+   "id": "ext-029",
    "asMentor": 1,
    "asStudent": 0,
    "name": "冉友侨",
@@ -3125,7 +3338,7 @@ window.LINEAGE_DATA = {
    "ab": "ryq"
   },
   {
-   "id": "ext-029",
+   "id": "ext-030",
    "asMentor": 1,
    "asStudent": 0,
    "name": "刘叔新",
@@ -3142,7 +3355,7 @@ window.LINEAGE_DATA = {
    "ab": "lsx"
   },
   {
-   "id": "ext-030",
+   "id": "ext-031",
    "asMentor": 1,
    "asStudent": 0,
    "name": "刘君惠",
@@ -3159,7 +3372,7 @@ window.LINEAGE_DATA = {
    "ab": "ljh"
   },
   {
-   "id": "ext-031",
+   "id": "ext-032",
    "asMentor": 1,
    "asStudent": 0,
    "name": "刘家和",
@@ -3176,7 +3389,7 @@ window.LINEAGE_DATA = {
    "ab": "ljh"
   },
   {
-   "id": "ext-032",
+   "id": "ext-033",
    "asMentor": 1,
    "asStudent": 0,
    "name": "卢庆滨（Andrew Lo）",
@@ -3193,7 +3406,7 @@ window.LINEAGE_DATA = {
    "ab": "lqb"
   },
   {
-   "id": "ext-033",
+   "id": "ext-034",
    "asMentor": 1,
    "asStudent": 0,
    "name": "叶朗",
@@ -3210,7 +3423,7 @@ window.LINEAGE_DATA = {
    "ab": "yl"
   },
   {
-   "id": "ext-034",
+   "id": "ext-035",
    "asMentor": 1,
    "asStudent": 0,
    "name": "吴岩",
@@ -3227,7 +3440,7 @@ window.LINEAGE_DATA = {
    "ab": "wy"
   },
   {
-   "id": "ext-035",
+   "id": "ext-036",
    "asMentor": 1,
    "asStudent": 0,
    "name": "周强",
@@ -3244,7 +3457,7 @@ window.LINEAGE_DATA = {
    "ab": "zq"
   },
   {
-   "id": "ext-036",
+   "id": "ext-037",
    "asMentor": 1,
    "asStudent": 0,
    "name": "周流溪",
@@ -3261,7 +3474,7 @@ window.LINEAGE_DATA = {
    "ab": "zlx"
   },
   {
-   "id": "ext-037",
+   "id": "ext-038",
    "asMentor": 1,
    "asStudent": 0,
    "name": "周祖谟",
@@ -3278,7 +3491,7 @@ window.LINEAGE_DATA = {
    "ab": "zzm"
   },
   {
-   "id": "ext-038",
+   "id": "ext-039",
    "asMentor": 1,
    "asStudent": 0,
    "name": "孔江平",
@@ -3295,7 +3508,7 @@ window.LINEAGE_DATA = {
    "ab": "kjp"
   },
   {
-   "id": "ext-039",
+   "id": "ext-040",
    "asMentor": 1,
    "asStudent": 0,
    "name": "孙昌熙",
@@ -3312,7 +3525,7 @@ window.LINEAGE_DATA = {
    "ab": "scx"
   },
   {
-   "id": "ext-040",
+   "id": "ext-041",
    "asMentor": 1,
    "asStudent": 0,
    "name": "宋继华",
@@ -3329,7 +3542,7 @@ window.LINEAGE_DATA = {
    "ab": "sjh"
   },
   {
-   "id": "ext-041",
+   "id": "ext-042",
    "asMentor": 1,
    "asStudent": 0,
    "name": "岑溢成",
@@ -3346,7 +3559,7 @@ window.LINEAGE_DATA = {
    "ab": "cyc"
   },
   {
-   "id": "ext-042",
+   "id": "ext-043",
    "asMentor": 1,
    "asStudent": 0,
    "name": "张一舟",
@@ -3363,7 +3576,7 @@ window.LINEAGE_DATA = {
    "ab": "zyz"
   },
   {
-   "id": "ext-043",
+   "id": "ext-044",
    "asMentor": 1,
    "asStudent": 0,
    "name": "张国宪",
@@ -3380,7 +3593,7 @@ window.LINEAGE_DATA = {
    "ab": "zgx"
   },
   {
-   "id": "ext-044",
+   "id": "ext-045",
    "asMentor": 1,
    "asStudent": 0,
    "name": "张振德",
@@ -3397,7 +3610,7 @@ window.LINEAGE_DATA = {
    "ab": "zzd"
   },
   {
-   "id": "ext-045",
+   "id": "ext-046",
    "asMentor": 1,
    "asStudent": 0,
    "name": "张英",
@@ -3414,7 +3627,7 @@ window.LINEAGE_DATA = {
    "ab": "zy"
   },
   {
-   "id": "ext-046",
+   "id": "ext-047",
    "asMentor": 1,
    "asStudent": 0,
    "name": "张荣强",
@@ -3431,7 +3644,7 @@ window.LINEAGE_DATA = {
    "ab": "zrq"
   },
   {
-   "id": "ext-047",
+   "id": "ext-048",
    "asMentor": 1,
    "asStudent": 0,
    "name": "张鸣",
@@ -3448,7 +3661,7 @@ window.LINEAGE_DATA = {
    "ab": "zm"
   },
   {
-   "id": "ext-048",
+   "id": "ext-049",
    "asMentor": 1,
    "asStudent": 0,
    "name": "徐杰",
@@ -3465,7 +3678,7 @@ window.LINEAGE_DATA = {
    "ab": "xj"
   },
   {
-   "id": "ext-049",
+   "id": "ext-050",
    "asMentor": 1,
    "asStudent": 0,
    "name": "徐通锵",
@@ -3482,7 +3695,7 @@ window.LINEAGE_DATA = {
    "ab": "xtq"
   },
   {
-   "id": "ext-050",
+   "id": "ext-051",
    "asMentor": 1,
    "asStudent": 0,
    "name": "晋耀红",
@@ -3499,7 +3712,7 @@ window.LINEAGE_DATA = {
    "ab": "jyh"
   },
   {
-   "id": "ext-051",
+   "id": "ext-052",
    "asMentor": 1,
    "asStudent": 0,
    "name": "曹志耘",
@@ -3516,7 +3729,7 @@ window.LINEAGE_DATA = {
    "ab": "czy"
   },
   {
-   "id": "ext-052",
+   "id": "ext-053",
    "asMentor": 1,
    "asStudent": 0,
    "name": "曹文轩",
@@ -3533,7 +3746,7 @@ window.LINEAGE_DATA = {
    "ab": "cwx"
   },
   {
-   "id": "ext-053",
+   "id": "ext-054",
    "asMentor": 1,
    "asStudent": 0,
    "name": "朱崇科",
@@ -3550,7 +3763,7 @@ window.LINEAGE_DATA = {
    "ab": "zck"
   },
   {
-   "id": "ext-054",
+   "id": "ext-055",
    "asMentor": 1,
    "asStudent": 0,
    "name": "李丽中",
@@ -3567,7 +3780,7 @@ window.LINEAGE_DATA = {
    "ab": "llz"
   },
   {
-   "id": "ext-055",
+   "id": "ext-056",
    "asMentor": 1,
    "asStudent": 0,
    "name": "李兆林",
@@ -3584,7 +3797,7 @@ window.LINEAGE_DATA = {
    "ab": "lzl"
   },
   {
-   "id": "ext-056",
+   "id": "ext-057",
    "asMentor": 1,
    "asStudent": 0,
    "name": "李宇明",
@@ -3601,7 +3814,7 @@ window.LINEAGE_DATA = {
    "ab": "lym"
   },
   {
-   "id": "ext-057",
+   "id": "ext-058",
    "asMentor": 1,
    "asStudent": 0,
    "name": "李炳海",
@@ -3618,7 +3831,7 @@ window.LINEAGE_DATA = {
    "ab": "lbh"
   },
   {
-   "id": "ext-058",
+   "id": "ext-059",
    "asMentor": 1,
    "asStudent": 0,
    "name": "李玫",
@@ -3635,7 +3848,24 @@ window.LINEAGE_DATA = {
    "ab": "lm"
   },
   {
-   "id": "ext-059",
+   "id": "ext-060",
+   "asMentor": 1,
+   "asStudent": 0,
+   "name": "李衍柱",
+   "kind": "external",
+   "title": "外源导师（待入藏）",
+   "org": "",
+   "discipline": "",
+   "year": 1987,
+   "identity": "",
+   "field": "",
+   "bioConfidence": "无",
+   "bioSource": "",
+   "py": "liyanzhu",
+   "ab": "lyz"
+  },
+  {
+   "id": "ext-061",
    "asMentor": 1,
    "asStudent": 0,
    "name": "杜泽逊",
@@ -3652,7 +3882,7 @@ window.LINEAGE_DATA = {
    "ab": "dzx"
   },
   {
-   "id": "ext-060",
+   "id": "ext-062",
    "asMentor": 1,
    "asStudent": 0,
    "name": "杜道生",
@@ -3669,7 +3899,7 @@ window.LINEAGE_DATA = {
    "ab": "dds"
   },
   {
-   "id": "ext-061",
+   "id": "ext-063",
    "asMentor": 1,
    "asStudent": 0,
    "name": "杨明照",
@@ -3686,7 +3916,7 @@ window.LINEAGE_DATA = {
    "ab": "ymz"
   },
   {
-   "id": "ext-062",
+   "id": "ext-064",
    "asMentor": 1,
    "asStudent": 0,
    "name": "段宝林",
@@ -3703,7 +3933,7 @@ window.LINEAGE_DATA = {
    "ab": "dbl"
   },
   {
-   "id": "ext-063",
+   "id": "ext-065",
    "asMentor": 1,
    "asStudent": 0,
    "name": "殷孟伦",
@@ -3720,7 +3950,7 @@ window.LINEAGE_DATA = {
    "ab": "yml"
   },
   {
-   "id": "ext-064",
+   "id": "ext-066",
    "asMentor": 1,
    "asStudent": 0,
    "name": "江建俊",
@@ -3737,7 +3967,7 @@ window.LINEAGE_DATA = {
    "ab": "jjj"
   },
   {
-   "id": "ext-065",
+   "id": "ext-067",
    "asMentor": 1,
    "asStudent": 0,
    "name": "江荻",
@@ -3754,7 +3984,7 @@ window.LINEAGE_DATA = {
    "ab": "jd"
   },
   {
-   "id": "ext-066",
+   "id": "ext-068",
    "asMentor": 1,
    "asStudent": 0,
    "name": "汪景寿",
@@ -3771,7 +4001,7 @@ window.LINEAGE_DATA = {
    "ab": "wjs"
   },
   {
-   "id": "ext-067",
+   "id": "ext-069",
    "asMentor": 1,
    "asStudent": 0,
    "name": "涂险峰",
@@ -3788,7 +4018,7 @@ window.LINEAGE_DATA = {
    "ab": "txf"
   },
   {
-   "id": "ext-068",
+   "id": "ext-070",
    "asMentor": 1,
    "asStudent": 0,
    "name": "潘悟云",
@@ -3805,24 +4035,7 @@ window.LINEAGE_DATA = {
    "ab": "pwy"
   },
   {
-   "id": "ext-069",
-   "asMentor": 1,
-   "asStudent": 0,
-   "name": "王一川",
-   "kind": "external",
-   "title": "外源导师（待入藏）",
-   "org": "",
-   "discipline": "",
-   "year": 1999,
-   "identity": "北京大学艺术学院教授、博士生导师（1959.2— ），四川沐川人，曾任北大艺术学院院长、北师大艺术与传媒学院院长，教育部“长江学者”特聘教授，研究文艺美学、艺术理论与文化现代性",
-   "field": "文艺学/艺术理论",
-   "bioConfidence": "高",
-   "bioSource": "https://www.art.pku.edu.cn/old/szdw/zzjs/jsjs/yzxllx/wyc_20171218203429371211/index.htm",
-   "py": "wangyichuan",
-   "ab": "wyc"
-  },
-  {
-   "id": "ext-070",
+   "id": "ext-071",
    "asMentor": 1,
    "asStudent": 0,
    "name": "王承略",
@@ -3839,7 +4052,7 @@ window.LINEAGE_DATA = {
    "ab": "wcl"
   },
   {
-   "id": "ext-071",
+   "id": "ext-072",
    "asMentor": 1,
    "asStudent": 0,
    "name": "瓦格纳（东德柏林洪堡大学）",
@@ -3856,7 +4069,7 @@ window.LINEAGE_DATA = {
    "ab": "wgnddblhbdx"
   },
   {
-   "id": "ext-072",
+   "id": "ext-073",
    "asMentor": 1,
    "asStudent": 0,
    "name": "章安祺",
@@ -3873,7 +4086,7 @@ window.LINEAGE_DATA = {
    "ab": "zaq"
   },
   {
-   "id": "ext-073",
+   "id": "ext-074",
    "asMentor": 1,
    "asStudent": 0,
    "name": "罗芃",
@@ -3890,7 +4103,7 @@ window.LINEAGE_DATA = {
    "ab": "lp"
   },
   {
-   "id": "ext-074",
+   "id": "ext-075",
    "asMentor": 1,
    "asStudent": 0,
    "name": "胡大雷",
@@ -3907,7 +4120,7 @@ window.LINEAGE_DATA = {
    "ab": "hdl"
   },
   {
-   "id": "ext-075",
+   "id": "ext-076",
    "asMentor": 1,
    "asStudent": 0,
    "name": "胡戈·狄泽林克（Hugo Dyserinck）",
@@ -3924,7 +4137,7 @@ window.LINEAGE_DATA = {
    "ab": "hgdzlk"
   },
   {
-   "id": "ext-076",
+   "id": "ext-077",
    "asMentor": 1,
    "asStudent": 0,
    "name": "葛本仪",
@@ -3941,7 +4154,7 @@ window.LINEAGE_DATA = {
    "ab": "gby"
   },
   {
-   "id": "ext-077",
+   "id": "ext-078",
    "asMentor": 1,
    "asStudent": 0,
    "name": "蒋天枢",
@@ -3958,7 +4171,7 @@ window.LINEAGE_DATA = {
    "ab": "jts"
   },
   {
-   "id": "ext-078",
+   "id": "ext-079",
    "asMentor": 1,
    "asStudent": 0,
    "name": "蒋风",
@@ -3975,7 +4188,7 @@ window.LINEAGE_DATA = {
    "ab": "jf"
   },
   {
-   "id": "ext-079",
+   "id": "ext-080",
    "asMentor": 1,
    "asStudent": 0,
    "name": "袁毓林",
@@ -3992,7 +4205,7 @@ window.LINEAGE_DATA = {
    "ab": "yyl"
   },
   {
-   "id": "ext-080",
+   "id": "ext-081",
    "asMentor": 1,
    "asStudent": 0,
    "name": "袁行霈",
@@ -4009,7 +4222,7 @@ window.LINEAGE_DATA = {
    "ab": "yxp"
   },
   {
-   "id": "ext-081",
+   "id": "ext-082",
    "asMentor": 1,
    "asStudent": 0,
    "name": "许志英",
@@ -4026,7 +4239,7 @@ window.LINEAGE_DATA = {
    "ab": "xzy"
   },
   {
-   "id": "ext-082",
+   "id": "ext-083",
    "asMentor": 1,
    "asStudent": 0,
    "name": "许绍早",
@@ -4043,7 +4256,7 @@ window.LINEAGE_DATA = {
    "ab": "xsz"
   },
   {
-   "id": "ext-083",
+   "id": "ext-084",
    "asMentor": 1,
    "asStudent": 0,
    "name": "赵振铎",
@@ -4060,7 +4273,7 @@ window.LINEAGE_DATA = {
    "ab": "zzd"
   },
   {
-   "id": "ext-084",
+   "id": "ext-085",
    "asMentor": 1,
    "asStudent": 0,
    "name": "车槿山",
@@ -4077,7 +4290,7 @@ window.LINEAGE_DATA = {
    "ab": "cjs"
   },
   {
-   "id": "ext-085",
+   "id": "ext-086",
    "asMentor": 1,
    "asStudent": 0,
    "name": "邓小南",
@@ -4094,7 +4307,7 @@ window.LINEAGE_DATA = {
    "ab": "dxn"
   },
   {
-   "id": "ext-086",
+   "id": "ext-087",
    "asMentor": 1,
    "asStudent": 0,
    "name": "邢福义",
@@ -4111,7 +4324,7 @@ window.LINEAGE_DATA = {
    "ab": "xfy"
   },
   {
-   "id": "ext-087",
+   "id": "ext-088",
    "asMentor": 1,
    "asStudent": 0,
    "name": "郭丹",
@@ -4128,7 +4341,7 @@ window.LINEAGE_DATA = {
    "ab": "gd"
   },
   {
-   "id": "ext-088",
+   "id": "ext-089",
    "asMentor": 1,
    "asStudent": 0,
    "name": "郭必之（Bit Chee KWOK）",
@@ -4145,7 +4358,7 @@ window.LINEAGE_DATA = {
    "ab": "gbz"
   },
   {
-   "id": "ext-089",
+   "id": "ext-090",
    "asMentor": 1,
    "asStudent": 0,
    "name": "郭诚永",
@@ -4162,7 +4375,7 @@ window.LINEAGE_DATA = {
    "ab": "gcy"
   },
   {
-   "id": "ext-090",
+   "id": "ext-091",
    "asMentor": 1,
    "asStudent": 0,
    "name": "金惠敏",
@@ -4179,7 +4392,7 @@ window.LINEAGE_DATA = {
    "ab": "jhm"
   },
   {
-   "id": "ext-091",
+   "id": "ext-092",
    "asMentor": 1,
    "asStudent": 0,
    "name": "钱谷融",
@@ -4196,7 +4409,7 @@ window.LINEAGE_DATA = {
    "ab": "qgr"
   },
   {
-   "id": "ext-092",
+   "id": "ext-093",
    "asMentor": 1,
    "asStudent": 0,
    "name": "陈保亚",
@@ -4213,7 +4426,7 @@ window.LINEAGE_DATA = {
    "ab": "cby"
   },
   {
-   "id": "ext-093",
+   "id": "ext-094",
    "asMentor": 1,
    "asStudent": 0,
    "name": "陈平原",
@@ -4230,7 +4443,7 @@ window.LINEAGE_DATA = {
    "ab": "cpy"
   },
   {
-   "id": "ext-094",
+   "id": "ext-095",
    "asMentor": 1,
    "asStudent": 0,
    "name": "陈斯鹏",
@@ -4247,7 +4460,7 @@ window.LINEAGE_DATA = {
    "ab": "csp"
   },
   {
-   "id": "ext-095",
+   "id": "ext-096",
    "asMentor": 1,
    "asStudent": 0,
    "name": "陈晓明",
@@ -4264,7 +4477,7 @@ window.LINEAGE_DATA = {
    "ab": "cxm"
   },
   {
-   "id": "ext-096",
+   "id": "ext-097",
    "asMentor": 1,
    "asStudent": 0,
    "name": "陶文鹏",
@@ -4281,7 +4494,7 @@ window.LINEAGE_DATA = {
    "ab": "twp"
   },
   {
-   "id": "ext-097",
+   "id": "ext-098",
    "asMentor": 1,
    "asStudent": 0,
    "name": "霍松林",
@@ -4298,7 +4511,7 @@ window.LINEAGE_DATA = {
    "ab": "hsl"
   },
   {
-   "id": "ext-098",
+   "id": "ext-099",
    "asMentor": 1,
    "asStudent": 0,
    "name": "马庆株",
@@ -4315,7 +4528,7 @@ window.LINEAGE_DATA = {
    "ab": "mqz"
   },
   {
-   "id": "ext-099",
+   "id": "ext-100",
    "asMentor": 1,
    "asStudent": 0,
    "name": "马颂仁（Pierre Marsone）",
@@ -4332,7 +4545,7 @@ window.LINEAGE_DATA = {
    "ab": "msr"
   },
   {
-   "id": "ext-100",
+   "id": "ext-101",
    "asMentor": 1,
    "asStudent": 0,
    "name": "鲁国尧",
@@ -4349,7 +4562,7 @@ window.LINEAGE_DATA = {
    "ab": "lgy"
   },
   {
-   "id": "ext-101",
+   "id": "ext-102",
    "asMentor": 1,
    "asStudent": 0,
    "name": "黄会林",
@@ -4366,7 +4579,7 @@ window.LINEAGE_DATA = {
    "ab": "hhl"
   },
   {
-   "id": "ext-102",
+   "id": "ext-103",
    "asMentor": 1,
    "asStudent": 0,
    "name": "黄甫全",
@@ -4383,7 +4596,7 @@ window.LINEAGE_DATA = {
    "ab": "hfq"
   },
   {
-   "id": "ext-103",
+   "id": "ext-104",
    "asMentor": 1,
    "asStudent": 0,
    "name": "龙乐思（Miguel Baptista Nunes）",
@@ -4574,6 +4787,21 @@ window.LINEAGE_DATA = {
    "ab": "zjw"
   },
   {
+   "id": "master-014",
+   "asMentor": 6,
+   "asStudent": 0,
+   "name": "黄药眠",
+   "kind": "master",
+   "title": "先贤",
+   "org": "",
+   "discipline": "",
+   "birth": 1903,
+   "death": "1987",
+   "year": 1955,
+   "py": "huangyaomian",
+   "ab": "hym"
+  },
+  {
    "id": "master-016",
    "asMentor": 3,
    "asStudent": 1,
@@ -4635,7 +4863,7 @@ window.LINEAGE_DATA = {
   },
   {
    "id": "master-021",
-   "asMentor": 7,
+   "asMentor": 8,
    "asStudent": 0,
    "name": "启功",
    "kind": "master",
@@ -4650,8 +4878,8 @@ window.LINEAGE_DATA = {
   },
   {
    "id": "master-022",
-   "asMentor": 12,
-   "asStudent": 0,
+   "asMentor": 19,
+   "asStudent": 1,
    "name": "童庆炳",
    "kind": "master",
    "title": "先贤",
@@ -4659,7 +4887,7 @@ window.LINEAGE_DATA = {
    "discipline": "",
    "birth": 1936,
    "death": "2015",
-   "year": 1981,
+   "year": 1958,
    "py": "tongqingbing",
    "ab": "tqb"
   },
@@ -4770,8 +4998,8 @@ window.LINEAGE_DATA = {
   },
   {
    "id": "master-030",
-   "asMentor": 1,
-   "asStudent": 0,
+   "asMentor": 3,
+   "asStudent": 2,
    "name": "程正民",
    "kind": "master",
    "title": "先贤",
@@ -4779,7 +5007,7 @@ window.LINEAGE_DATA = {
    "discipline": "",
    "birth": 1937,
    "death": "2024",
-   "year": 1998,
+   "year": 1959,
    "py": "chengzhengmin",
    "ab": "czm"
   },
@@ -4902,6 +5130,22 @@ window.LINEAGE_DATA = {
    "year": 1907,
    "py": "huangkan",
    "ab": "hk"
+  },
+  {
+   "id": "master-039",
+   "asMentor": 2,
+   "asStudent": 1,
+   "name": "钟子翱",
+   "kind": "master",
+   "title": "先贤",
+   "org": "",
+   "discipline": "",
+   "birth": null,
+   "death": "",
+   "year": 1956,
+   "flag": "卒年 1986 据赵勇《无间同撑一博点》的二手回忆，生卒字段仍留空，不据以填一手生卒。",
+   "py": "zhongziao",
+   "ab": "zza"
   }
  ],
  "edges": [
@@ -4980,7 +5224,7 @@ window.LINEAGE_DATA = {
   },
   {
    "student": "bnu-003",
-   "mentor": "ext-083",
+   "mentor": "ext-084",
    "year": 1995,
    "type": "博士",
    "strength": "直接",
@@ -5116,7 +5360,7 @@ window.LINEAGE_DATA = {
   },
   {
    "student": "bnu-009",
-   "mentor": "ext-040",
+   "mentor": "ext-041",
    "year": 2006,
    "type": "硕士",
    "strength": "直接",
@@ -5150,7 +5394,7 @@ window.LINEAGE_DATA = {
   },
   {
    "student": "bnu-010",
-   "mentor": "ext-031",
+   "mentor": "ext-032",
    "year": 2018,
    "type": "博士",
    "strength": "直接",
@@ -5291,7 +5535,7 @@ window.LINEAGE_DATA = {
   },
   {
    "student": "bnu-016",
-   "mentor": "ext-076",
+   "mentor": "ext-077",
    "year": 1998,
    "type": "博士",
    "strength": "直接",
@@ -5308,7 +5552,7 @@ window.LINEAGE_DATA = {
   },
   {
    "student": "bnu-017",
-   "mentor": "ext-043",
+   "mentor": "ext-044",
    "year": 2002,
    "type": "博士",
    "strength": "直接",
@@ -5325,7 +5569,7 @@ window.LINEAGE_DATA = {
   },
   {
    "student": "bnu-017",
-   "mentor": "ext-056",
+   "mentor": "ext-057",
    "year": null,
    "type": "硕士",
    "strength": "直接",
@@ -5342,7 +5586,7 @@ window.LINEAGE_DATA = {
   },
   {
    "student": "bnu-017",
-   "mentor": "ext-086",
+   "mentor": "ext-087",
    "year": null,
    "type": "博士后",
    "strength": "直接",
@@ -5376,7 +5620,7 @@ window.LINEAGE_DATA = {
   },
   {
    "student": "bnu-019",
-   "mentor": "ext-001",
+   "mentor": "ext-002",
    "year": null,
    "type": "硕士",
    "strength": "直接",
@@ -5393,7 +5637,7 @@ window.LINEAGE_DATA = {
   },
   {
    "student": "bnu-019",
-   "mentor": "ext-045",
+   "mentor": "ext-046",
    "year": null,
    "type": "博士",
    "strength": "直接",
@@ -5410,7 +5654,7 @@ window.LINEAGE_DATA = {
   },
   {
    "student": "bnu-019",
-   "mentor": "ext-099",
+   "mentor": "ext-100",
    "year": null,
    "type": "就学期间受教",
    "strength": "直接",
@@ -5444,7 +5688,7 @@ window.LINEAGE_DATA = {
   },
   {
    "student": "bnu-020",
-   "mentor": "ext-079",
+   "mentor": "ext-080",
    "year": 2017,
    "type": "博士",
    "strength": "直接",
@@ -5483,7 +5727,7 @@ window.LINEAGE_DATA = {
   },
   {
    "student": "bnu-022",
-   "mentor": "ext-028",
+   "mentor": "ext-029",
    "year": null,
    "type": "硕士",
    "strength": "直接",
@@ -5500,7 +5744,7 @@ window.LINEAGE_DATA = {
   },
   {
    "student": "bnu-022",
-   "mentor": "ext-030",
+   "mentor": "ext-031",
    "year": null,
    "type": "硕士",
    "strength": "直接",
@@ -5517,7 +5761,7 @@ window.LINEAGE_DATA = {
   },
   {
    "student": "bnu-022",
-   "mentor": "ext-044",
+   "mentor": "ext-045",
    "year": null,
    "type": "硕士",
    "strength": "直接",
@@ -5534,7 +5778,7 @@ window.LINEAGE_DATA = {
   },
   {
    "student": "bnu-022",
-   "mentor": "ext-060",
+   "mentor": "ext-062",
    "year": null,
    "type": "硕士",
    "strength": "直接",
@@ -5551,7 +5795,7 @@ window.LINEAGE_DATA = {
   },
   {
    "student": "bnu-022",
-   "mentor": "ext-068",
+   "mentor": "ext-070",
    "year": 1996,
    "type": "博士",
    "strength": "直接",
@@ -5568,7 +5812,7 @@ window.LINEAGE_DATA = {
   },
   {
    "student": "bnu-022",
-   "mentor": "ext-089",
+   "mentor": "ext-090",
    "year": null,
    "type": "硕士",
    "strength": "直接",
@@ -5585,7 +5829,7 @@ window.LINEAGE_DATA = {
   },
   {
    "student": "bnu-023",
-   "mentor": "ext-001",
+   "mentor": "ext-002",
    "year": 2004,
    "type": "博士",
    "strength": "直接",
@@ -5602,7 +5846,7 @@ window.LINEAGE_DATA = {
   },
   {
    "student": "bnu-023",
-   "mentor": "ext-042",
+   "mentor": "ext-043",
    "year": 2001,
    "type": "硕士",
    "strength": "直接",
@@ -5641,7 +5885,7 @@ window.LINEAGE_DATA = {
   },
   {
    "student": "bnu-025",
-   "mentor": "ext-026",
+   "mentor": "ext-027",
    "year": 2005,
    "type": "博士",
    "strength": "直接",
@@ -5658,7 +5902,7 @@ window.LINEAGE_DATA = {
   },
   {
    "student": "bnu-026",
-   "mentor": "ext-036",
+   "mentor": "ext-037",
    "year": 2004,
    "type": "博士",
    "strength": "直接",
@@ -5675,7 +5919,7 @@ window.LINEAGE_DATA = {
   },
   {
    "student": "bnu-027",
-   "mentor": "ext-027",
+   "mentor": "ext-028",
    "year": 2010,
    "type": "博士",
    "strength": "弱（不建议入图谱）",
@@ -5692,7 +5936,7 @@ window.LINEAGE_DATA = {
   },
   {
    "student": "bnu-027",
-   "mentor": "ext-038",
+   "mentor": "ext-039",
    "year": 2010,
    "type": "博士",
    "strength": "弱（不建议入图谱）",
@@ -5709,7 +5953,7 @@ window.LINEAGE_DATA = {
   },
   {
    "student": "bnu-028",
-   "mentor": "ext-088",
+   "mentor": "ext-089",
    "year": 2016,
    "type": "博士",
    "strength": "直接",
@@ -5726,7 +5970,7 @@ window.LINEAGE_DATA = {
   },
   {
    "student": "bnu-029",
-   "mentor": "ext-092",
+   "mentor": "ext-093",
    "year": 2020,
    "type": "博士",
    "strength": "直接",
@@ -5743,7 +5987,7 @@ window.LINEAGE_DATA = {
   },
   {
    "student": "bnu-030",
-   "mentor": "ext-051",
+   "mentor": "ext-052",
    "year": null,
    "type": "博士",
    "strength": "间接",
@@ -5760,7 +6004,7 @@ window.LINEAGE_DATA = {
   },
   {
    "student": "bnu-031",
-   "mentor": "ext-009",
+   "mentor": "ext-010",
    "year": null,
    "type": "就学期间受教",
    "strength": "直接",
@@ -5777,7 +6021,7 @@ window.LINEAGE_DATA = {
   },
   {
    "student": "bnu-031",
-   "mentor": "ext-050",
+   "mentor": "ext-051",
    "year": null,
    "type": "就学期间受教",
    "strength": "直接",
@@ -5808,6 +6052,23 @@ window.LINEAGE_DATA = {
     "学校官网（北师大中文信息处理研究所师资页）"
    ],
    "channel": "师承方式：硕/博阶段导师，原文未细分"
+  },
+  {
+   "student": "bnu-033",
+   "mentor": "ext-060",
+   "year": 1990,
+   "type": "硕士",
+   "strength": "直接",
+   "evidence": [
+    {
+     "text": "1987-1990在山东师范大学中文系文艺学专业攻读硕士学位，师从李衍柱教授",
+     "url": "https://fas.bnu.edu.cn/jyjg/xsgk/zwx1/xsszzw/fx1/b9d24318c8344481bed8159eca7150a3.htm"
+    }
+   ],
+   "sources": [
+    "学校官网（北京师范大学文理学院·赵勇个人页）"
+   ],
+   "channel": "研究生（1987—1990，山东师范大学文艺学专业）"
   },
   {
    "student": "bnu-033",
@@ -5845,7 +6106,7 @@ window.LINEAGE_DATA = {
   },
   {
    "student": "bnu-035",
-   "mentor": "ext-069",
+   "mentor": "bnu-192",
    "year": 2002,
    "type": "博士",
    "strength": "直接",
@@ -5859,6 +6120,23 @@ window.LINEAGE_DATA = {
     "国图论文目录"
    ],
    "channel": ""
+  },
+  {
+   "student": "bnu-035",
+   "mentor": "master-030",
+   "year": 1997,
+   "type": "硕士",
+   "strength": "直接",
+   "evidence": [
+    {
+     "text": "（1997）｜北师大学位论文服务系统题录，导师栏：程正民。陈太胜硕士从程正民、博士从王一川（2002，《梁宗岱与中国现代象征主义诗学》），为本库跨导师双边的实例；其《梁宗岱与中国象征主义诗学》收入《文化与诗学》丛书。",
+     "url": "https://etdlib.bnu.edu.cn/"
+    }
+   ],
+   "sources": [
+    "学者库既有边（学位论文题录（北师大图书馆学位论文服务系统））"
+   ],
+   "channel": "学位论文指导（硕士 1997；博士 2002 改从王一川）"
   },
   {
    "student": "bnu-036",
@@ -5879,7 +6157,7 @@ window.LINEAGE_DATA = {
   },
   {
    "student": "bnu-037",
-   "mentor": "ext-005",
+   "mentor": "ext-006",
    "year": 2006,
    "type": "博士",
    "strength": "弱（不建议入图谱）",
@@ -5896,7 +6174,7 @@ window.LINEAGE_DATA = {
   },
   {
    "student": "bnu-037",
-   "mentor": "ext-073",
+   "mentor": "ext-074",
    "year": 2006,
    "type": "博士",
    "strength": "直接",
@@ -5935,7 +6213,7 @@ window.LINEAGE_DATA = {
   },
   {
    "student": "bnu-039",
-   "mentor": "ext-015",
+   "mentor": "ext-016",
    "year": 2007,
    "type": "博士",
    "strength": "直接",
@@ -6003,7 +6281,7 @@ window.LINEAGE_DATA = {
   },
   {
    "student": "bnu-044",
-   "mentor": "ext-091",
+   "mentor": "ext-092",
    "year": 1992,
    "type": "博士",
    "strength": "间接",
@@ -6020,7 +6298,7 @@ window.LINEAGE_DATA = {
   },
   {
    "student": "bnu-045",
-   "mentor": "ext-061",
+   "mentor": "ext-063",
    "year": 1980,
    "type": "硕士",
    "strength": "直接",
@@ -6037,7 +6315,7 @@ window.LINEAGE_DATA = {
   },
   {
    "student": "bnu-046",
-   "mentor": "ext-072",
+   "mentor": "ext-073",
    "year": 2001,
    "type": "博士",
    "strength": "直接",
@@ -6054,7 +6332,7 @@ window.LINEAGE_DATA = {
   },
   {
    "student": "bnu-047",
-   "mentor": "ext-020",
+   "mentor": "ext-021",
    "year": null,
    "type": "受业",
    "strength": "直接",
@@ -6071,7 +6349,7 @@ window.LINEAGE_DATA = {
   },
   {
    "student": "bnu-048",
-   "mentor": "ext-002",
+   "mentor": "ext-003",
    "year": 2006,
    "type": "博士",
    "strength": "直接",
@@ -6088,7 +6366,7 @@ window.LINEAGE_DATA = {
   },
   {
    "student": "bnu-049",
-   "mentor": "ext-084",
+   "mentor": "ext-085",
    "year": 2002,
    "type": "博士",
    "strength": "直接",
@@ -6171,7 +6449,7 @@ window.LINEAGE_DATA = {
   },
   {
    "student": "bnu-053",
-   "mentor": "ext-004",
+   "mentor": "ext-005",
    "year": 2024,
    "type": "博士",
    "strength": "直接",
@@ -6188,7 +6466,7 @@ window.LINEAGE_DATA = {
   },
   {
    "student": "bnu-054",
-   "mentor": "ext-097",
+   "mentor": "ext-098",
    "year": 2000,
    "type": "博士",
    "strength": "直接",
@@ -6222,7 +6500,7 @@ window.LINEAGE_DATA = {
   },
   {
    "student": "bnu-056",
-   "mentor": "ext-035",
+   "mentor": "ext-036",
    "year": 2002,
    "type": "博士",
    "strength": "直接",
@@ -6239,7 +6517,7 @@ window.LINEAGE_DATA = {
   },
   {
    "student": "bnu-056",
-   "mentor": "ext-047",
+   "mentor": "ext-048",
    "year": null,
    "type": "硕士",
    "strength": "直接",
@@ -6256,7 +6534,7 @@ window.LINEAGE_DATA = {
   },
   {
    "student": "bnu-056",
-   "mentor": "ext-085",
+   "mentor": "ext-086",
    "year": 2002,
    "type": "受业",
    "strength": "直接",
@@ -6273,7 +6551,7 @@ window.LINEAGE_DATA = {
   },
   {
    "student": "bnu-056",
-   "mentor": "ext-096",
+   "mentor": "ext-097",
    "year": null,
    "type": "问学",
    "strength": "直接",
@@ -6397,7 +6675,7 @@ window.LINEAGE_DATA = {
   },
   {
    "student": "bnu-063",
-   "mentor": "ext-032",
+   "mentor": "ext-033",
    "year": 2011,
    "type": "博士",
    "strength": "直接",
@@ -6414,7 +6692,7 @@ window.LINEAGE_DATA = {
   },
   {
    "student": "bnu-064",
-   "mentor": "ext-064",
+   "mentor": "ext-066",
    "year": 2013,
    "type": "硕士",
    "strength": "直接",
@@ -6645,7 +6923,7 @@ window.LINEAGE_DATA = {
   },
   {
    "student": "bnu-076",
-   "mentor": "ext-081",
+   "mentor": "ext-082",
    "year": 2002,
    "type": "博士",
    "strength": "间接",
@@ -6662,7 +6940,7 @@ window.LINEAGE_DATA = {
   },
   {
    "student": "bnu-077",
-   "mentor": "ext-052",
+   "mentor": "ext-053",
    "year": 2004,
    "type": "博士",
    "strength": "直接",
@@ -6679,7 +6957,7 @@ window.LINEAGE_DATA = {
   },
   {
    "student": "bnu-078",
-   "mentor": "ext-093",
+   "mentor": "ext-094",
    "year": 2008,
    "type": "博士",
    "strength": "直接",
@@ -6730,7 +7008,7 @@ window.LINEAGE_DATA = {
   },
   {
    "student": "bnu-080",
-   "mentor": "ext-090",
+   "mentor": "ext-091",
    "year": 2018,
    "type": "博士后",
    "strength": "间接",
@@ -6747,7 +7025,7 @@ window.LINEAGE_DATA = {
   },
   {
    "student": "bnu-080",
-   "mentor": "ext-095",
+   "mentor": "ext-096",
    "year": 2016,
    "type": "博士",
    "strength": "间接",
@@ -6781,7 +7059,7 @@ window.LINEAGE_DATA = {
   },
   {
    "student": "bnu-082",
-   "mentor": "ext-034",
+   "mentor": "ext-035",
    "year": 2019,
    "type": "博士",
    "strength": "直接",
@@ -6832,7 +7110,7 @@ window.LINEAGE_DATA = {
   },
   {
    "student": "bnu-085",
-   "mentor": "ext-006",
+   "mentor": "ext-007",
    "year": 2020,
    "type": "博士",
    "strength": "直接",
@@ -6849,7 +7127,7 @@ window.LINEAGE_DATA = {
   },
   {
    "student": "bnu-085",
-   "mentor": "ext-010",
+   "mentor": "ext-011",
    "year": 2020,
    "type": "博士",
    "strength": "直接",
@@ -6917,7 +7195,7 @@ window.LINEAGE_DATA = {
   },
   {
    "student": "bnu-089",
-   "mentor": "ext-080",
+   "mentor": "ext-081",
    "year": 2009,
    "type": "博士",
    "strength": "直接",
@@ -6968,7 +7246,7 @@ window.LINEAGE_DATA = {
   },
   {
    "student": "bnu-091",
-   "mentor": "ext-057",
+   "mentor": "ext-058",
    "year": 2014,
    "type": "博士",
    "strength": "直接",
@@ -6985,7 +7263,7 @@ window.LINEAGE_DATA = {
   },
   {
    "student": "bnu-091",
-   "mentor": "ext-087",
+   "mentor": "ext-088",
    "year": null,
    "type": "硕士",
    "strength": "直接",
@@ -7002,7 +7280,7 @@ window.LINEAGE_DATA = {
   },
   {
    "student": "bnu-092",
-   "mentor": "ext-059",
+   "mentor": "ext-061",
    "year": 2024,
    "type": "博士",
    "strength": "直接",
@@ -7070,7 +7348,7 @@ window.LINEAGE_DATA = {
   },
   {
    "student": "bnu-096",
-   "mentor": "ext-022",
+   "mentor": "ext-023",
    "year": 1984,
    "type": "就学期间受教",
    "strength": "直接",
@@ -7138,7 +7416,7 @@ window.LINEAGE_DATA = {
   },
   {
    "student": "bnu-100",
-   "mentor": "ext-019",
+   "mentor": "ext-020",
    "year": 1991,
    "type": "硕士",
    "strength": "直接",
@@ -7206,23 +7484,6 @@ window.LINEAGE_DATA = {
   },
   {
    "student": "bnu-102",
-   "mentor": "ext-007",
-   "year": 2008,
-   "type": "博士",
-   "strength": "直接",
-   "evidence": [
-    {
-     "text": "博士论文《共同的实践、秘传的知识与“拜”：中国农村的幽冥想象》Shared Practice, Esoteric Knowledge, and Bai: Envisioning the Yin World in Rural China,导师 Drs. David Hufford, Dan Ben-Amos, Nathan Sivin）",
-     "url": "https://chinafolklore.org/forum/viewthread.php?tid=2328"
-    }
-   ],
-   "sources": [
-    "官方媒体"
-   ],
-   "channel": ""
-  },
-  {
-   "student": "bnu-102",
    "mentor": "ext-008",
    "year": 2008,
    "type": "博士",
@@ -7240,7 +7501,7 @@ window.LINEAGE_DATA = {
   },
   {
    "student": "bnu-102",
-   "mentor": "ext-012",
+   "mentor": "ext-009",
    "year": 2008,
    "type": "博士",
    "strength": "直接",
@@ -7257,7 +7518,24 @@ window.LINEAGE_DATA = {
   },
   {
    "student": "bnu-102",
-   "mentor": "ext-062",
+   "mentor": "ext-013",
+   "year": 2008,
+   "type": "博士",
+   "strength": "直接",
+   "evidence": [
+    {
+     "text": "博士论文《共同的实践、秘传的知识与“拜”：中国农村的幽冥想象》Shared Practice, Esoteric Knowledge, and Bai: Envisioning the Yin World in Rural China,导师 Drs. David Hufford, Dan Ben-Amos, Nathan Sivin）",
+     "url": "https://chinafolklore.org/forum/viewthread.php?tid=2328"
+    }
+   ],
+   "sources": [
+    "官方媒体"
+   ],
+   "channel": ""
+  },
+  {
+   "student": "bnu-102",
+   "mentor": "ext-064",
    "year": 1997,
    "type": "硕士",
    "strength": "弱（不建议入图谱）",
@@ -7274,7 +7552,7 @@ window.LINEAGE_DATA = {
   },
   {
    "student": "bnu-102",
-   "mentor": "ext-066",
+   "mentor": "ext-068",
    "year": 1997,
    "type": "硕士",
    "strength": "弱（不建议入图谱）",
@@ -7291,7 +7569,7 @@ window.LINEAGE_DATA = {
   },
   {
    "student": "bnu-103",
-   "mentor": "ext-011",
+   "mentor": "ext-012",
    "year": 2001,
    "type": "博士",
    "strength": "直接",
@@ -7308,7 +7586,7 @@ window.LINEAGE_DATA = {
   },
   {
    "student": "bnu-103",
-   "mentor": "ext-013",
+   "mentor": "ext-014",
    "year": 2001,
    "type": "博士",
    "strength": "直接",
@@ -7325,7 +7603,7 @@ window.LINEAGE_DATA = {
   },
   {
    "student": "bnu-104",
-   "mentor": "ext-033",
+   "mentor": "ext-034",
    "year": 2016,
    "type": "博士",
    "strength": "直接",
@@ -7359,7 +7637,7 @@ window.LINEAGE_DATA = {
   },
   {
    "student": "bnu-107",
-   "mentor": "ext-002",
+   "mentor": "ext-003",
    "year": 2004,
    "type": "博士",
    "strength": "直接",
@@ -7410,7 +7688,7 @@ window.LINEAGE_DATA = {
   },
   {
    "student": "bnu-110",
-   "mentor": "ext-016",
+   "mentor": "ext-017",
    "year": 2007,
    "type": "博士",
    "strength": "弱（不建议入图谱）",
@@ -7427,7 +7705,7 @@ window.LINEAGE_DATA = {
   },
   {
    "student": "bnu-110",
-   "mentor": "ext-102",
+   "mentor": "ext-103",
    "year": 2004,
    "type": "硕士",
    "strength": "弱（不建议入图谱）",
@@ -7478,7 +7756,7 @@ window.LINEAGE_DATA = {
   },
   {
    "student": "bnu-113",
-   "mentor": "ext-017",
+   "mentor": "ext-018",
    "year": 1985,
    "type": "就学期间受教",
    "strength": "直接",
@@ -7529,7 +7807,7 @@ window.LINEAGE_DATA = {
   },
   {
    "student": "bnu-114",
-   "mentor": "ext-054",
+   "mentor": "ext-055",
    "year": 1993,
    "type": "硕士",
    "strength": "直接",
@@ -7559,7 +7837,8 @@ window.LINEAGE_DATA = {
    "sources": [
     "官方媒体（中国日报网，毛峰本人文章《〈神秘主义诗学〉初版自序及缘起》）"
    ],
-   "channel": ""
+   "channel": "",
+   "flag": "领名招生：以王向峰名义招进，实际由童庆炳指导；题录导师栏记童庆炳，不另建王向峰师承边。"
   },
   {
    "student": "bnu-115",
@@ -7580,7 +7859,7 @@ window.LINEAGE_DATA = {
   },
   {
    "student": "bnu-116",
-   "mentor": "ext-082",
+   "mentor": "ext-083",
    "year": 1986,
    "type": "硕士",
    "strength": "直接",
@@ -7597,7 +7876,7 @@ window.LINEAGE_DATA = {
   },
   {
    "student": "bnu-116",
-   "mentor": "ext-098",
+   "mentor": "ext-099",
    "year": 2004,
    "type": "博士",
    "strength": "直接",
@@ -7614,6 +7893,24 @@ window.LINEAGE_DATA = {
   },
   {
    "student": "bnu-117",
+   "mentor": "ext-001",
+   "year": null,
+   "type": "博士",
+   "strength": "回忆转述",
+   "evidence": [
+    {
+     "text": "王向峰自述：「1990年我被国务院学位委员会第三批直接评定为文艺学专业博士生导师。此时，北师大文艺学博士点唯一的导师黄药眠先生去世已两年，因而未能继续招生……这时庆炳对我热诚相邀，我成了北师文艺学专业当时唯一的导师，李春青和杨乃乔成了我首次在北师指导的博士生。」李春青经赵勇当面核实的原话：「童老师说1991年当了博导，这个时间绝对记忆有误。他是1993年评上的……所以黄卓越是91年入学，我和乃乔是92年进来。」赵勇按：「这也就是说，李春青和杨乃乔是1992级博士生，而王老师则是当之无愧的指导教师。」两说并存：库内另有「李春青←童庆炳（博士）」边，其 1985 入童门读硕、1988 毕业留校为既有依据。在职读博的导师署名与实际指导在王向峰—童庆炳交接期存在制度性错位，题录/署名不足以单独定案，待学位论文原件或答辩材料核定。不据「92 级」推算学位年。",
+     "url": "https://mp.weixin.qq.com/s?__biz=MzI3ODk0NDY3OA==&mid=2247490384&idx=1&sn=266d6c295bb314ce7b22159161f99cc7&chksm=eae2519d4b1e76c1506e72f3e08b97821a534c75903ad7a2ef7a7a9a253e82aa722e1a8521f2"
+    }
+   ],
+   "sources": [
+    "回忆转述 · 本人自述（王向峰《我是北师大文艺学博士点的过渡人》，赵勇文转引）"
+   ],
+   "channel": "博士阶段：1992 级，王向峰为指导教师（两说并存，见童庆炳边）",
+   "flag": "两说并存：李春青的博士导师，既有资料记童庆炳，王向峰自述记其本人指导；在职读博的署名与实际指导在交接期错位，待学位论文原件或答辩材料核定。"
+  },
+  {
+   "student": "bnu-117",
    "mentor": "master-022",
    "year": null,
    "type": "博士",
@@ -7622,16 +7919,27 @@ window.LINEAGE_DATA = {
     {
      "text": "（经学习者人工核实）李春青为童庆炳博士｜人工录入",
      "url": "https://etd.calis.edu.cn/searchList/index"
+    },
+    {
+     "text": "北师大「学风建设」专题网站《教学相长育英才——记童庆炳先生》列其开门弟子名单：「那一年的13名学生成为他的开门弟子，这串名单如今在学界已经具有相当的份量：陶东风、蒋原伦、李春青、黄卓越……」（该稿记为 1984 年，童庆炳本人口述史记为 1985 年，两说并存，以本人自述为准）。李春青回忆文另记其 1985 年入童门读硕、1988 年毕业留校，硕士论文《艺术情感论》后收入天津百花文艺出版社《文艺心理学丛书》。按：北师大学位论文服务系统按作者「李春青」、按题名「艺术情感论」两种检索均返回 0 条，该硕士论文题录未检得，故本条只作回忆证据附于既有博士边，不另立硕士边、不据以填写年份。博士年份仍待补。",
+     "url": "https://xuefeng.bnu.edu.cn/ssfc/yxkxj/78708.html"
+    },
+    {
+     "text": "两说并存：王向峰自述李春青为其「首次在北师指导的博士生」（见王向峰→李春青回忆转述边）；本边依据为既有开门弟子名单与李春青 1985 年入童门读硕、1988 年毕业留校的回忆。在职读博的导师署名与实际指导在王向峰—童庆炳交接期存在制度性错位，题录/署名不足以单独定案，待学位论文原件或答辩材料核定。",
+     "url": "https://mp.weixin.qq.com/s?__biz=MzI3ODk0NDY3OA==&mid=2247490384&idx=1&sn=266d6c295bb314ce7b22159161f99cc7&chksm=eae2519d4b1e76c1506e72f3e08b97821a534c75903ad7a2ef7a7a9a253e82aa722e1a8521f2"
     }
    ],
    "sources": [
-    "学者库既有边（人工核实）"
+    "学者库既有边（人工核实）",
+    "回忆转述 · 第三方回忆（李春青《一个学科的辉煌史》，《文艺争鸣》2026 年第 11 期）",
+    "回忆转述 · 第三方回忆（赵勇《无间同撑一博点》，《艺术广角》2024 年第 1 期）"
    ],
-   "channel": ""
+   "channel": "",
+   "flag": "两说并存：李春青的博士导师，既有资料记童庆炳，王向峰自述记其本人指导；在职读博的署名与实际指导在交接期错位，待学位论文原件或答辩材料核定。"
   },
   {
    "student": "bnu-118",
-   "mentor": "ext-055",
+   "mentor": "ext-056",
    "year": 1987,
    "type": "硕士",
    "strength": "直接",
@@ -7682,7 +7990,7 @@ window.LINEAGE_DATA = {
   },
   {
    "student": "bnu-119",
-   "mentor": "ext-037",
+   "mentor": "ext-038",
    "year": 1991,
    "type": "博士",
    "strength": "直接",
@@ -7733,7 +8041,7 @@ window.LINEAGE_DATA = {
   },
   {
    "student": "bnu-121",
-   "mentor": "ext-018",
+   "mentor": "ext-019",
    "year": 1998,
    "type": "博士",
    "strength": "直接",
@@ -7823,7 +8131,7 @@ window.LINEAGE_DATA = {
   },
   {
    "student": "bnu-125",
-   "mentor": "ext-024",
+   "mentor": "ext-025",
    "year": 1991,
    "type": "硕士",
    "strength": "直接",
@@ -7874,7 +8182,7 @@ window.LINEAGE_DATA = {
   },
   {
    "student": "bnu-128",
-   "mentor": "ext-101",
+   "mentor": "ext-102",
    "year": null,
    "type": "硕士",
    "strength": "直接",
@@ -7925,7 +8233,7 @@ window.LINEAGE_DATA = {
   },
   {
    "student": "bnu-130",
-   "mentor": "ext-071",
+   "mentor": "ext-072",
    "year": null,
    "type": "硕士",
    "strength": "直接",
@@ -7942,7 +8250,7 @@ window.LINEAGE_DATA = {
   },
   {
    "student": "bnu-130",
-   "mentor": "ext-075",
+   "mentor": "ext-076",
    "year": 1991,
    "type": "博士",
    "strength": "直接",
@@ -7959,7 +8267,7 @@ window.LINEAGE_DATA = {
   },
   {
    "student": "bnu-131",
-   "mentor": "ext-049",
+   "mentor": "ext-050",
    "year": 1997,
    "type": "博士",
    "strength": "直接",
@@ -8195,7 +8503,7 @@ window.LINEAGE_DATA = {
   },
   {
    "student": "bnu-142",
-   "mentor": "ext-078",
+   "mentor": "ext-079",
    "year": null,
    "type": "硕士",
    "strength": "间接",
@@ -8213,19 +8521,24 @@ window.LINEAGE_DATA = {
   {
    "student": "bnu-146",
    "mentor": "master-022",
-   "year": null,
-   "type": "硕士",
+   "year": 1988,
+   "type": "硕士、博士",
    "strength": "直接",
    "evidence": [
     {
      "text": "1985年，考入北京师范大学中文系攻读硕士学位，师从童庆炳教授；1988年，北京师范大学中文系获硕士学位；",
      "url": "https://wxy.bnu.edu.cn/yjdw/ltxls/4f54f3986a464945aebe0431ac064d32.htm"
+    },
+    {
+     "text": "中西诗学形态差异及其神话背景（2000）｜北师大学位论文服务系统题录，导师栏：童庆炳。李春青回忆文记其 1985 级硕士提前毕业赴文艺报，90 年代后期回北师大中文系任教并在职读博，与此条相合。",
+     "url": "https://etdlib.bnu.edu.cn/"
     }
    ],
    "sources": [
-    "学校官网"
+    "学校官网",
+    "北师大官网（文学院·先贤名师 / 民俗典籍文字研究中心·学者春秋）原文直录"
    ],
-   "channel": ""
+   "channel": "学位论文指导（在职博士，2000）"
   },
   {
    "student": "bnu-147",
@@ -8246,7 +8559,7 @@ window.LINEAGE_DATA = {
   },
   {
    "student": "bnu-148",
-   "mentor": "ext-039",
+   "mentor": "ext-040",
    "year": 1985,
    "type": "硕士",
    "strength": "直接",
@@ -8331,7 +8644,7 @@ window.LINEAGE_DATA = {
   },
   {
    "student": "bnu-155",
-   "mentor": "ext-077",
+   "mentor": "ext-078",
    "year": null,
    "type": "受业",
    "strength": "直接",
@@ -8416,7 +8729,7 @@ window.LINEAGE_DATA = {
   },
   {
    "student": "bnu-160",
-   "mentor": "ext-063",
+   "mentor": "ext-065",
    "year": null,
    "type": "受业",
    "strength": "直接",
@@ -8433,7 +8746,7 @@ window.LINEAGE_DATA = {
   },
   {
    "student": "bnu-160",
-   "mentor": "ext-100",
+   "mentor": "ext-101",
    "year": null,
    "type": "博士",
    "strength": "直接",
@@ -8506,7 +8819,7 @@ window.LINEAGE_DATA = {
   },
   {
    "student": "bnu-163",
-   "mentor": "ext-021",
+   "mentor": "ext-022",
    "year": null,
    "type": "问学",
    "strength": "直接",
@@ -8579,7 +8892,7 @@ window.LINEAGE_DATA = {
   },
   {
    "student": "bnu-168",
-   "mentor": "ext-003",
+   "mentor": "ext-004",
    "year": 2012,
    "type": "博士",
    "strength": "直接",
@@ -8596,7 +8909,7 @@ window.LINEAGE_DATA = {
   },
   {
    "student": "bnu-168",
-   "mentor": "ext-014",
+   "mentor": "ext-015",
    "year": 2012,
    "type": "博士",
    "strength": "直接",
@@ -8613,7 +8926,7 @@ window.LINEAGE_DATA = {
   },
   {
    "student": "bnu-169",
-   "mentor": "ext-029",
+   "mentor": "ext-030",
    "year": null,
    "type": "硕士",
    "strength": "直接",
@@ -8647,7 +8960,7 @@ window.LINEAGE_DATA = {
   },
   {
    "student": "bnu-171",
-   "mentor": "ext-065",
+   "mentor": "ext-067",
    "year": 2020,
    "type": "博士",
    "strength": "直接",
@@ -8703,7 +9016,7 @@ window.LINEAGE_DATA = {
   },
   {
    "student": "bnu-174",
-   "mentor": "ext-025",
+   "mentor": "ext-026",
    "year": 2006,
    "type": "博士",
    "strength": "直接",
@@ -8720,7 +9033,7 @@ window.LINEAGE_DATA = {
   },
   {
    "student": "bnu-175",
-   "mentor": "ext-023",
+   "mentor": "ext-024",
    "year": 2009,
    "type": "博士",
    "strength": "直接",
@@ -8754,7 +9067,7 @@ window.LINEAGE_DATA = {
   },
   {
    "student": "bnu-177",
-   "mentor": "ext-067",
+   "mentor": "ext-069",
    "year": 2021,
    "type": "博士",
    "strength": "直接",
@@ -8771,7 +9084,7 @@ window.LINEAGE_DATA = {
   },
   {
    "student": "bnu-178",
-   "mentor": "ext-058",
+   "mentor": "ext-059",
    "year": null,
    "type": "硕士",
    "strength": "直接",
@@ -8788,7 +9101,7 @@ window.LINEAGE_DATA = {
   },
   {
    "student": "bnu-179",
-   "mentor": "ext-074",
+   "mentor": "ext-075",
    "year": null,
    "type": "博士后",
    "strength": "间接",
@@ -8805,7 +9118,7 @@ window.LINEAGE_DATA = {
   },
   {
    "student": "bnu-179",
-   "mentor": "ext-094",
+   "mentor": "ext-095",
    "year": 2020,
    "type": "博士",
    "strength": "间接",
@@ -8839,7 +9152,7 @@ window.LINEAGE_DATA = {
   },
   {
    "student": "bnu-181",
-   "mentor": "ext-103",
+   "mentor": "ext-104",
    "year": 2021,
    "type": "博士",
    "strength": "直接",
@@ -8856,7 +9169,7 @@ window.LINEAGE_DATA = {
   },
   {
    "student": "bnu-182",
-   "mentor": "ext-070",
+   "mentor": "ext-071",
    "year": 2020,
    "type": "博士",
    "strength": "间接",
@@ -8873,7 +9186,7 @@ window.LINEAGE_DATA = {
   },
   {
    "student": "bnu-183",
-   "mentor": "ext-048",
+   "mentor": "ext-049",
    "year": null,
    "type": "博士",
    "strength": "直接",
@@ -8890,7 +9203,7 @@ window.LINEAGE_DATA = {
   },
   {
    "student": "bnu-184",
-   "mentor": "ext-041",
+   "mentor": "ext-042",
    "year": 2012,
    "type": "博士",
    "strength": "直接",
@@ -8907,7 +9220,7 @@ window.LINEAGE_DATA = {
   },
   {
    "student": "bnu-185",
-   "mentor": "ext-053",
+   "mentor": "ext-054",
    "year": null,
    "type": "博士",
    "strength": "直接",
@@ -8958,7 +9271,7 @@ window.LINEAGE_DATA = {
   },
   {
    "student": "bnu-187",
-   "mentor": "ext-046",
+   "mentor": "ext-047",
    "year": 2020,
    "type": "博士后",
    "strength": "直接",
@@ -9006,6 +9319,257 @@ window.LINEAGE_DATA = {
     "学者库既有边（学位论文库题录）"
    ],
    "channel": ""
+  },
+  {
+   "student": "bnu-191",
+   "mentor": "master-014",
+   "year": 1987,
+   "type": "博士",
+   "strength": "直接",
+   "evidence": [
+    {
+     "text": "历史汇流中的抉择——中国现代文艺思想家与西方文艺理论（1987）｜北师大学位论文服务系统题录，导师栏：黄药眠。题录年份为论文年；官方记 1988 年获文艺学博士学位（皮书数据库作者简介 https://www.pishu.com.cn/skwx_ps/expertsDetail?authorID=711555&SiteID=14 ；澎湃新闻「开山大师兄」访谈 https://m.thepaper.cn/yidian_promDetail.jsp?contid=2551434&from=yidian ），两说并存。童庆炳口述史载 1984 年首届博士生三人：王一川、罗钢、张本楠，「黄药眠先生作为导师指引我做副导师」（ https://xcb.bnu.edu.cn/xywh/jsff/14059.html ）。",
+     "url": "https://etdlib.bnu.edu.cn/"
+    }
+   ],
+   "sources": [
+    "学者库既有边（学位论文题录（北师大图书馆学位论文服务系统））"
+   ],
+   "channel": "学位论文指导（1984 年入学，文艺学博士点首届）"
+  },
+  {
+   "student": "bnu-192",
+   "mentor": "master-014",
+   "year": 1987,
+   "type": "博士",
+   "strength": "直接",
+   "evidence": [
+    {
+     "text": "意义的瞬间生成——西方体验美学的超越性结构（下）（1987）｜北师大学位论文服务系统题录，中文系，导师栏：黄药眠。题录年份为论文年；北京大学艺术学院官网记 1988 年获北师大博士学位（ https://www.art.pku.edu.cn/bflm/wyc/index.htm ），两说并存。与罗钢同届同门，童庆炳口述史载二人同为 1984 年首届博士生（ https://xcb.bnu.edu.cn/xywh/jsff/14059.html ）。",
+     "url": "https://etdlib.bnu.edu.cn/"
+    }
+   ],
+   "sources": [
+    "学者库既有边（学位论文题录（北师大图书馆学位论文服务系统））"
+   ],
+   "channel": "学位论文指导（1984 年入学，文艺学博士点首届；在职攻读）"
+  },
+  {
+   "student": "bnu-193",
+   "mentor": "master-021",
+   "year": 1994,
+   "type": "博士",
+   "strength": "直接",
+   "evidence": [
+    {
+     "text": "玄学与魏晋六朝文学（1994）｜北师大学位论文服务系统题录，导师栏：启功。清华新闻网原文互证：「1991年在职师从启功先生攻读中国古典文献学专业博士，1994年7月获博士学位」（ https://www.tsinghua.edu.cn/info/1907/75435.htm ）；清华中文系个人页载 1991.09—1994.07 北师大中国古典文献学在职博士（ https://www.zhongwen.tsinghua.edu.cn/info/1192/1867.htm ）。此为博士阶段；其 1985 年文艺学硕士阶段的导师官方未载，另见回忆转述边。",
+     "url": "https://etdlib.bnu.edu.cn/"
+    }
+   ],
+   "sources": [
+    "学者库既有边（学位论文题录＋清华大学官网互证）"
+   ],
+   "channel": "学位论文指导（1991—1994 在职攻读，中国古典文献学）"
+  },
+  {
+   "student": "bnu-193",
+   "mentor": "master-039",
+   "year": 1985,
+   "type": "硕士",
+   "strength": "回忆转述",
+   "evidence": [
+    {
+     "text": "清华大学中文系个人页载其 1982.09—1985.07 在北京师范大学攻读文艺学专业硕士，但官方页面未载硕士导师姓名；导师为钟子翱一说据李春青回忆文（该文称张海明为钟子翱学生、「四大金刚」中治古代文论者）。其博士阶段另从启功，1994 年获中国古典文献学博士，两条边分属硕博两阶段，非两说冲突。",
+     "url": "https://www.zhongwen.tsinghua.edu.cn/info/1192/1867.htm"
+    }
+   ],
+   "sources": [
+    "回忆转述 · 第三方回忆（李春青《一个学科的辉煌史》，《文艺争鸣》2026 年第 11 期）"
+   ],
+   "channel": "硕士阶段受业（1982—1985 文艺学硕士；导师姓名系回忆文所载）"
+  },
+  {
+   "student": "bnu-194",
+   "mentor": "master-022",
+   "year": 1988,
+   "type": "硕士",
+   "strength": "直接",
+   "evidence": [
+    {
+     "text": "艺术范式导论（1988）｜北师大学位论文服务系统题录，导师栏：童庆炳。为 1985 年三位导师联名招收的 13 名硕士生之一，入学后全归童门。童庆炳口述史载该课题三步骤：「首先每个人写出一篇三万字到五万字的硕士论文，硕士论文等于是这本书的一个提纲；然后你再写成一本书；第三步，你参与最终成果的写作」（ https://xcb.bnu.edu.cn/xywh/jsff/14059.html ）。该论文后出版为《艺术心理范式》（天津百花文艺出版社1991）。另据北语官网与吉首大学学报访谈，其 1994 年另获北师大博士学位，导师未载，待补。",
+     "url": "https://etdlib.bnu.edu.cn/"
+    }
+   ],
+   "sources": [
+    "学者库既有边（学位论文题录（北师大图书馆学位论文服务系统））"
+   ],
+   "channel": "学位论文指导；硕士论文→专著→集体成果三步骤（文艺心理学课题，三万元资助）"
+  },
+  {
+   "student": "bnu-195",
+   "mentor": "master-014",
+   "year": 1990,
+   "type": "博士",
+   "strength": "直接",
+   "evidence": [
+    {
+     "text": "庄子与中国美学（1990）｜北师大学位论文服务系统题录，中文系，导师栏：黄药眠；题录作者栏作「陶东海」，2026-12-07 经核对系统原始记录确认系「陶东风」之误，题录照录原文、本库用正名。题录年份为论文年；广州大学官网记 1991 年毕业于北师大中文系获文学博士学位（ http://rw.gzhu.edu.cn/info/1093/7040.htm ），两说并存。该论文 1995 年由首都师范大学出版社出版为《从超迈到随俗——庄子与中国美学》。",
+     "url": "https://etdlib.bnu.edu.cn/"
+    }
+   ],
+   "sources": [
+    "学者库既有边（学位论文题录（北师大图书馆学位论文服务系统，作者栏经校勘））"
+   ],
+   "channel": "学位论文指导"
+  },
+  {
+   "student": "bnu-196",
+   "mentor": "master-022",
+   "year": 1987,
+   "type": "硕士、博士",
+   "strength": "直接",
+   "evidence": [
+    {
+     "text": "船山诗学研究（1999，博士）｜北师大学位论文服务系统题录，导师栏：童庆炳。硕士阶段（1987）据专著作者简介：「1985年、1987年、1999年先后毕业于北京师范大学中文系本科、硕士和博士，获文学学士、硕士、博士学位，师从童庆炳先生」（ https://thinker.cnki.net/bookStore/chapter/chapterdetail?bookcode=9787520137065000_30&type=chapter ）；硕士论文题录中未检得。本硕博均在北师大，为童庆炳门下唯一本硕博连贯者之一。《审美态度心理学》为童庆炳主持文艺心理学课题成果。",
+     "url": "https://etdlib.bnu.edu.cn/"
+    }
+   ],
+   "sources": [
+    "学者库既有边（学位论文题录（博士）＋出版物作者简介（硕士））"
+   ],
+   "channel": "学位论文指导（硕士 1987、博士 1999，同一导师）"
+  },
+  {
+   "student": "bnu-197",
+   "mentor": "master-030",
+   "year": 2000,
+   "type": "博士",
+   "strength": "直接",
+   "evidence": [
+    {
+     "text": "（2000）｜北师大学位论文服务系统题录，导师栏：程正民。南开大学文学院官网原文互证：「1997-2000年就读于北京师范大学文艺学专业，师从程正民教授，获博士学位」（ https://wxy.nankai.edu.cn/2019/1101/c18317a244214/page.htm ）。其《宗教文化语境下的陀思妥耶夫斯基诗学》收入童庆炳主编《文化与诗学》丛书，属集体著述而非师承。",
+     "url": "https://etdlib.bnu.edu.cn/"
+    }
+   ],
+   "sources": [
+    "学者库既有边（学位论文题录＋现任单位官网个人页互证）"
+   ],
+   "channel": "学位论文指导（1997—2000 在职攻读）"
+  },
+  {
+   "student": "bnu-200",
+   "mentor": "master-022",
+   "year": 1996,
+   "type": "博士",
+   "strength": "直接",
+   "evidence": [
+    {
+     "text": "（1996）｜北师大学位论文服务系统题录，《语言与形象——对形象理论的再探讨》，导师栏：童庆炳。",
+     "url": "https://etdlib.bnu.edu.cn/"
+    },
+    {
+     "text": "赵勇据对赵炎秋的访谈记：「1993级的赵炎秋、李建盛和毛峰虽然也是以王老师的名义招进来的，但他们进来时，童老师的博导资格已经到手，于是第一次见面他就跟三位博士生说：『我现在已经是博导了……以后就由我来指导你们的博士论文，就不要再写王老师的名字了。』」按：此为领名招生与实际指导的错位，师承仍归童庆炳（与学位论文题录一致），不另建王向峰边。",
+     "url": "https://mp.weixin.qq.com/s?__biz=MzI3ODk0NDY3OA==&mid=2247490384&idx=1&sn=266d6c295bb314ce7b22159161f99cc7&chksm=eae2519d4b1e76c1506e72f3e08b97821a534c75903ad7a2ef7a7a9a253e82aa722e1a8521f2"
+    }
+   ],
+   "sources": [
+    "学者库既有边（学位论文题录（北师大图书馆学位论文服务系统））",
+    "回忆转述 · 第三方回忆（赵勇《无间同撑一博点》，《艺术广角》2024 年第 1 期）"
+   ],
+   "channel": "学位论文指导（文艺学博士 1996）",
+   "flag": "领名招生：以王向峰名义招进，实际由童庆炳指导；题录导师栏记童庆炳，不另建王向峰师承边。"
+  },
+  {
+   "student": "bnu-201",
+   "mentor": "master-022",
+   "year": 1996,
+   "type": "博士",
+   "strength": "直接",
+   "evidence": [
+    {
+     "text": "（1996）｜北师大学位论文服务系统题录，《在诗与哲学的途中——庄子美学思想的现代阐释》，导师栏：童庆炳。北外中文学院官网互证 1996 年北师大中文系博士毕业（ https://iei.bfsu.edu.cn/info/1130/2831.htm ）。",
+     "url": "https://etdlib.bnu.edu.cn/"
+    },
+    {
+     "text": "赵勇据访谈记：「1993级的赵炎秋、李建盛和毛峰虽然也是以王老师的名义招进来的，但他们进来时，童老师的博导资格已经到手，于是第一次见面他就跟三位博士生说：『我现在已经是博导了……以后就由我来指导你们的博士论文，就不要再写王老师的名字了。』」按：此为领名招生与实际指导的错位，师承仍归童庆炳（与学位论文题录一致），不另建王向峰边。",
+     "url": "https://mp.weixin.qq.com/s?__biz=MzI3ODk0NDY3OA==&mid=2247490384&idx=1&sn=266d6c295bb314ce7b22159161f99cc7&chksm=eae2519d4b1e76c1506e72f3e08b97821a534c75903ad7a2ef7a7a9a253e82aa722e1a8521f2"
+    }
+   ],
+   "sources": [
+    "学者库既有边（学位论文题录＋现任单位官网互证）",
+    "回忆转述 · 第三方回忆（赵勇《无间同撑一博点》，《艺术广角》2024 年第 1 期）"
+   ],
+   "channel": "学位论文指导（文艺学博士 1996）",
+   "flag": "领名招生：以王向峰名义招进，实际由童庆炳指导；题录导师栏记童庆炳，不另建王向峰师承边。"
+  },
+  {
+   "student": "bnu-202",
+   "mentor": "master-022",
+   "year": 1997,
+   "type": "博士",
+   "strength": "直接",
+   "evidence": [
+    {
+     "text": "（1997）｜北师大学位论文服务系统题录，《艺术创造之光——作家人格特质研究》，导师栏：童庆炳；国家图书馆该论文著录页同（ http://read.nlc.cn/allSearch/searchDetail?fid=012002618621&indexName=data_408&searchType=&showType=1 ）。身份待补，未把「叶千华」视为同一人。",
+     "url": "https://etdlib.bnu.edu.cn/"
+    }
+   ],
+   "sources": [
+    "学者库既有边（学位论文题录（北师大图书馆学位论文服务系统））"
+   ],
+   "channel": "学位论文指导（文艺学博士 1997）"
+  },
+  {
+   "student": "bnu-203",
+   "mentor": "master-022",
+   "year": 1997,
+   "type": "博士",
+   "strength": "直接",
+   "evidence": [
+    {
+     "text": "（1997）｜北师大学位论文服务系统题录，《西汉文学思想研究》，导师栏：童庆炳。北大高校古籍整理委员会学科带头人页记其现职湖南大学岳麓书院（ https://gwh.pku.edu.cn/jgjs/hndxgjzlyjs/xkdtr.htm ）。",
+     "url": "https://etdlib.bnu.edu.cn/"
+    }
+   ],
+   "sources": [
+    "学者库既有边（学位论文题录＋高校古籍整理委员会页面互证）"
+   ],
+   "channel": "学位论文指导（文艺学博士 1997）"
+  },
+  {
+   "student": "bnu-204",
+   "mentor": "master-022",
+   "year": 1997,
+   "type": "博士",
+   "strength": "直接",
+   "evidence": [
+    {
+     "text": "（1997）｜北师大学位论文服务系统题录，《中国古代审美诗学三论》，导师栏：童庆炳；国家图书馆该论文著录页同（ http://read.nlc.cn/allSearch/searchDetail?fid=012002618578&indexName=data_408&searchType=&showType=1 ）。",
+     "url": "https://etdlib.bnu.edu.cn/"
+    }
+   ],
+   "sources": [
+    "学者库既有边（学位论文题录（北师大图书馆学位论文服务系统））"
+   ],
+   "channel": "学位论文指导（文艺学博士 1997）"
+  },
+  {
+   "student": "bnu-205",
+   "mentor": "ext-001",
+   "year": null,
+   "type": "博士",
+   "strength": "回忆转述",
+   "evidence": [
+    {
+     "text": "王向峰自述：「李春青和杨乃乔成了我首次在北师指导的博士生。」李春青经赵勇核实：「我和乃乔是92年进来。」赵勇按：「这也就是说，李春青和杨乃乔是1992级博士生，而王老师则是当之无愧的指导教师。」按：年份为入学级，不填 year；1995 年北师大文艺学博士毕业见《学术月刊》杨乃乔教授访谈。",
+     "url": "https://mp.weixin.qq.com/s?__biz=MzI3ODk0NDY3OA==&mid=2247490384&idx=1&sn=266d6c295bb314ce7b22159161f99cc7&chksm=eae2519d4b1e76c1506e72f3e08b97821a534c75903ad7a2ef7a7a9a253e82aa722e1a8521f2"
+    }
+   ],
+   "sources": [
+    "回忆转述 · 本人自述（王向峰《我是北师大文艺学博士点的过渡人》，赵勇文转引）"
+   ],
+   "channel": "博士阶段：1992 级，王向峰为指导教师",
+   "flag": "年份待核：1992 级入学、1995 年北师大文艺学博士；王向峰自述其为首次在北师指导的博士生，题录导师栏待核。"
   },
   {
    "student": "master-003",
@@ -9076,6 +9640,23 @@ window.LINEAGE_DATA = {
    "channel": "拜门（由章门弟子吴检斋引荐）→ 作《集韵》表 → 连点三部《说文解字注》→ 形音义综合系联 → 过录师批"
   },
   {
+   "student": "master-022",
+   "mentor": "master-014",
+   "year": 1958,
+   "type": "受业",
+   "strength": "回忆转述",
+   "evidence": [
+    {
+     "text": "童庆炳口述史：「黄药眠先生是我毕业留校之后的指导教师，我是他的助教」；「黄药眠先生带三四个助教，给我们开课。他给我们开的是作品分析课……都由他手把手教我们」；「他给我们批改作业是一字一句地批改，非常认真。所以，分析作品成为北师大文学理论学科的重点和特色……这是黄药眠先生开创的传统」。按：童庆炳并非黄药眠的研究生，此系留校后的教研室身教。",
+     "url": "https://xcb.bnu.edu.cn/xywh/jsff/14059.html"
+    }
+   ],
+   "sources": [
+    "回忆转述 · 本人自述（官方渠道发布）"
+   ],
+   "channel": "留校任助教，随黄药眠学作品分析；黄逐字批改作业（《卖油郎独占花魁》等）"
+  },
+  {
    "student": "master-023",
    "mentor": "master-021",
    "year": null,
@@ -9093,6 +9674,40 @@ window.LINEAGE_DATA = {
    "channel": "书法师承（原文仅作「书法师承启功先生」，未载授受方式）"
   },
   {
+   "student": "master-030",
+   "mentor": "master-014",
+   "year": 1959,
+   "type": "受业",
+   "strength": "回忆转述",
+   "evidence": [
+    {
+     "text": "程正民访谈：「我1959年毕业，在文艺理论教研室从事文艺理论教学和科研工作，师从黄药眠先生和他的大弟子钟子翱先生」；「他听过我的课，也批改过我的『作业』」；「我至今还珍藏着他们为我批改的分析文学作品的『作业』」。按：非研究生关系，系教研室内的听课与作业批改。",
+     "url": "https://www.chinawriter.com.cn/n1/2022/0301/c405057-32362849.html"
+    }
+   ],
+   "sources": [
+    "回忆转述 · 本人自述（官方渠道发布）"
+   ],
+   "channel": "教研室指导：听课、批改作品分析「作业」（本人至今珍藏）"
+  },
+  {
+   "student": "master-030",
+   "mentor": "master-039",
+   "year": 1959,
+   "type": "受业",
+   "strength": "回忆转述",
+   "evidence": [
+    {
+     "text": "程正民访谈：「师从黄药眠先生和他的大弟子钟子翱先生」；「刚进北师大中文系文艺理论教研室时，黄药眠先生和钟子翱先生在教学和科研方面就给我许多具体的指导，我至今还珍藏着他们为我批改的分析文学作品的『作业』」。",
+     "url": "https://www.chinawriter.com.cn/n1/2022/0301/c405057-32362849.html"
+    }
+   ],
+   "sources": [
+    "回忆转述 · 本人自述（官方渠道发布）"
+   ],
+   "channel": "教研室指导：批改作品分析「作业」（与黄药眠同）"
+  },
+  {
    "student": "master-038",
    "mentor": "master-037",
    "year": 1907,
@@ -9108,6 +9723,23 @@ window.LINEAGE_DATA = {
     "北师大官网（文学院·先贤名师 / 民俗典籍文字研究中心·学者春秋）原文直录"
    ],
    "channel": "拜门受业；再走日本往依章师，「日夕研讨国学」"
+  },
+  {
+   "student": "master-039",
+   "mentor": "master-014",
+   "year": null,
+   "type": "受业",
+   "strength": "回忆转述",
+   "evidence": [
+    {
+     "text": "程正民访谈称钟子翱为「黄药眠先生……的大弟子」，并记二人共同批改其作品分析作业。按：原文只作「大弟子」，未载授受方式与年份，故传承载体与年份留空，不替史料概括。",
+     "url": "https://www.chinawriter.com.cn/n1/2022/0301/c405057-32362849.html"
+    }
+   ],
+   "sources": [
+    "回忆转述 · 本人自述（官方渠道发布）"
+   ],
+   "channel": ""
   }
  ],
  "colleagueEdges": [
@@ -18424,6 +19056,18 @@ window.LINEAGE_DATA = {
    ]
   },
   {
+   "a": "bnu-191",
+   "b": "bnu-193",
+   "org": "清华大学中文系（曾执教北师大）",
+   "label": "同事：清华大学中文系（曾执教北师大）",
+   "evidence": [
+    {
+     "text": "清华大学中文系（曾执教北师大） 师资名单",
+     "url": "https://m.thepaper.cn/yidian_promDetail.jsp?contid=2551434&from=yidian"
+    }
+   ]
+  },
+  {
    "a": "ext-王炳照",
    "b": "ext-曹卫东",
    "org": "外源导师",
@@ -18605,22 +19249,23 @@ window.LINEAGE_DATA = {
   }
  ],
  "stats": {
-  "edges": 242,
-  "fromLibrary": 85,
-  "fromSearch": 157,
-  "scholarNodes": 178,
-  "masterNodes": 26,
-  "externalNodes": 109,
-  "colleagueEdges": 791,
-  "totalScholars": 196,
+  "edges": 263,
+  "fromLibrary": 98,
+  "fromSearch": 165,
+  "scholarNodes": 191,
+  "masterNodes": 28,
+  "externalNodes": 110,
+  "colleagueEdges": 792,
+  "totalScholars": 211,
   "extWithBio": 103,
+  "memoirEdges": 7,
   "relTypes": {
-   "博士": 134,
-   "硕士": 66,
-   "受业": 14,
+   "博士": 146,
+   "硕士": 69,
+   "受业": 18,
    "博士后": 10,
    "就学期间受教": 9,
-   "硕士、博士": 5,
+   "硕士、博士": 7,
    "问学": 3,
    "研究生": 1
   }

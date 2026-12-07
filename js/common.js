@@ -54,6 +54,9 @@
     edgeGrade(e) {
       const lab = (e.sources || []).join(" ");
       if (/^弱/.test(e.strength || "") || /\(弱\)|百度百科|商业网站|校友平台|纪念文章/.test(lab)) return "弱";
+      // 第四档「回忆转述」：来源可靠但体裁是回忆，可能记错年份/称谓/授受方式，
+      // 故一律折算为「中」，不因出自官方口述史而升为「强」。定义见 data-sources.html。
+      if ((e.strength || "") === "回忆转述") return "中";
       if (/转载|转引|CALIS|中国知网|万方|国图|国家图书馆/.test(lab)) return "中";
       return "强";
     },

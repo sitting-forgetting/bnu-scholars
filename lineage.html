@@ -154,17 +154,6 @@
   .sp-name { font-family: var(--f-serif); font-size: 14px; font-weight: 700; letter-spacing: .5px; }
   .sp-meta { font-family: var(--f-sans); font-size: 11px; color: var(--muted); margin-left: auto; text-align: right; }
   .sp-empty { padding: 12px; font-family: var(--f-sans); font-size: 12.5px; color: var(--muted); }
-  /* 更新提示：浮在画布左上、调校栏右侧，不压小地图与缩放 */
-  .notice-bar {
-    position: absolute; left: calc(var(--rail-w) + 26px); top: 62px; display: none; align-items: center; gap: 8px;
-    background: var(--hud-bg); color: var(--muted); border: 1px solid var(--hud-line);
-    font-family: var(--f-sans); font-size: 10.5px; border-radius: 3px;
-    -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px);
-    padding: 5px 6px 5px 10px; box-shadow: var(--hud-shadow); z-index: 24;
-  }
-  .notice-bar::before { content: ""; width: 5px; height: 5px; border-radius: 50%; background: var(--accent); flex: none; }
-  .notice-bar button { background: none; border: none; color: var(--faint); cursor: pointer; font-size: 13px; line-height: 1; padding: 0 4px; }
-  .notice-bar button:hover { color: var(--accent); }
   /* 暗色主题 */
   body.dark {
     --bg: #141613; --paper: #1c1e1a; --paper-2: #242721; --ink: #e8e9e3; --ink-2: #c3c6bd;
@@ -185,7 +174,6 @@
   body.dark .card-edge { fill: #b08d3f; }
   body.dark .band-label { fill: #9ba095; stroke: #171915; }
   body.dark line.band-rule { stroke: #34372f; }
-  body.dark .notice-bar { background: rgba(28,30,26,.95); color: var(--muted); }
   body.dark .search-pop { background: var(--paper); }
   body.dark .sp-item:hover, body.dark .sp-item.on { background: #242721; }
   body.dark .hud-top input[type="text"], body.dark .mini-btn, body.dark .fchip { background-color: #1c1e1a; color: var(--ink); }
@@ -357,6 +345,10 @@
   .side-card + .side-card { margin-top: 14px; padding-top: 12px; border-top: 1px solid var(--hud-line); }
   .side-card h3 { font-family: var(--f-serif); font-size: 12.5px; margin: 0 0 10px; color: var(--ink); letter-spacing: 2px; padding-bottom: 7px; border-bottom: 1px solid var(--line); }
   .side-card .empty { color: var(--muted); font-size: 12.5px; margin: 0; line-height: 1.9; }
+  .bound-note {
+    margin: 12px 0 0; padding-top: 10px; border-top: 1px dashed var(--hud-line);
+    font-family: var(--f-sans); font-size: 10.5px; line-height: 1.8; color: var(--faint);
+  }
 
   /* ---- 右下：小地图 + 缩放 + 三个视图动作 ---- */
   .hud-nav {
@@ -415,12 +407,17 @@
   .rel-item .ri-name { font-family: var(--f-serif); font-weight: 700; letter-spacing: .6px; }
   .rel-item .ri-type { font-family: var(--f-sans); font-size: 10px; color: var(--green); background: rgba(31,138,102,.08); border: 0; border-radius: 2px; padding: 0 6px; line-height: 1.7; }
   .rel-item .ri-weak { font-family: var(--f-sans); font-size: 10px; color: var(--gold-deep); background: var(--gold-wash); border: 1px solid #e7d9bc; border-radius: 2px; padding: 0 6px; }
+  .rel-item .ri-memoir { color: #5c6b8a; background: #eef1f7; border-color: #ccd4e4; }
   .rel-item .ri-ev { color: var(--muted); font-size: 12px; margin-top: 4px; line-height: 1.7; }
   .rel-item .ri-ev-note { display: block; margin-top: 2px; font-size: 11px; color: var(--faint); }
   .rel-item .ri-grade { color: var(--muted); background: var(--paper); border-color: var(--line-strong); }
   /* 传承载体：这门学问当年靠什么方式往下走，取自证据原文，没有就整行不出现 */
   .rel-item .ri-channel { font-size: 12px; margin-top: 4px; line-height: 1.7; color: var(--ink-soft, #4a4a4a); }
   .rel-item .ri-channel b { font-family: var(--f-sans); font-size: 10px; font-weight: 600; letter-spacing: .5px; color: var(--accent); margin-right: 4px; }
+  /* 特别说明：领名招生/两说并存/制度性留白等，不改证据等级，只如实标注 */
+  .rel-item .ri-flag { font-size: 12px; margin-top: 5px; line-height: 1.75; color: #5c6b8a; background: #eef1f7; border-left: 2px solid #ccd4e4; padding: 5px 8px; }
+  .rel-item .ri-flag b, .node-flag b { font-family: var(--f-sans); font-size: 10px; font-weight: 600; letter-spacing: .5px; margin-right: 5px; }
+  .node-flag { font-family: var(--f-sans); font-size: 11.5px; color: #5c6b8a; background: #eef1f7; border: 1px solid #ccd4e4; border-radius: 2px; padding: 8px 10px; margin-top: 8px; line-height: 1.75; }
   .rel-item .ri-ev a { word-break: break-all; color: var(--muted); text-decoration: underline; text-decoration-color: var(--line-strong); text-underline-offset: 2px; }
   .rel-item .ri-ev a:hover { color: var(--accent); }
   .ext-note { font-family: var(--f-sans); font-size: 11.5px; color: var(--gold-deep); background: var(--gold-wash); border: 1px solid #e7d9bc; border-radius: 2px; padding: 8px 10px; margin-top: 8px; line-height: 1.75; }
@@ -434,6 +431,42 @@
   .tour-card .tour-text { font-size: 12.5px; color: var(--muted); line-height: 1.75; margin-bottom: 10px; }
   .tour-card .tour-skip { background: none; border: none; font-family: var(--f-sans); font-size: 11.5px; color: var(--muted); cursor: pointer; margin-left: 10px; }
   .tour-card .tour-skip:hover { color: var(--accent); }
+  /* 总览卡片：首次落地先讲「这张图在说什么」，再放人去操作 */
+  .overview-card {
+    position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%);
+    width: min(560px, calc(100% - 40px)); max-height: calc(100% - 120px); overflow-y: auto;
+    background: var(--hud-solid); border: 1px solid var(--hud-line); border-top: 2px solid var(--gold);
+    border-radius: 4px; padding: 22px 26px 20px; box-shadow: 0 22px 60px rgba(23,25,22,.28);
+    z-index: 46; scrollbar-width: thin;
+  }
+  .overview-card[hidden] { display: none; }
+  .overview-card .ov-eyebrow {
+    font-family: var(--f-sans); font-size: 10px; letter-spacing: 2.4px;
+    color: var(--accent); text-transform: uppercase;
+  }
+  .overview-card .ov-title {
+    font-family: var(--f-serif); font-size: 20px; font-weight: 700; line-height: 1.5;
+    letter-spacing: 1px; color: var(--ink); margin: 8px 0 16px;
+  }
+  .overview-card .ov-grid { margin: 0; display: flex; flex-direction: column; gap: 12px; }
+  .overview-card .ov-row { display: grid; grid-template-columns: 82px 1fr; gap: 12px; align-items: start; }
+  .overview-card .ov-row dt {
+    font-family: var(--f-sans); font-size: 11px; color: var(--muted); line-height: 1.9;
+    border-left: 2px solid var(--line-strong); padding-left: 8px;
+  }
+  .overview-card .ov-row dd { margin: 0; font-size: 13px; line-height: 1.9; color: var(--ink-2); }
+  .overview-card .ov-row-limit dt { border-left-color: var(--vermillion); color: var(--vermillion); }
+  .overview-card .ov-row-limit dd { background: var(--gold-wash); border-radius: 2px; padding: 8px 10px; }
+  .overview-card .ov-acts {
+    display: flex; align-items: center; gap: 16px; margin-top: 18px;
+    padding-top: 14px; border-top: 1px solid var(--line-soft);
+  }
+  .overview-card .ov-skip {
+    background: none; border: none; font-family: var(--f-sans); font-size: 11.5px;
+    color: var(--muted); cursor: pointer; padding: 0;
+  }
+  .overview-card .ov-skip:hover { color: var(--accent); }
+  body.dark .overview-card .ov-row-limit dd { background: rgba(176,141,63,.14); }
   /* 深链定位条：?id= 进入时告诉来访者「在看谁、祖链展到哪」，并链回首页章黄叙事 */
   #deep-bar { position: absolute; top: 64px; left: 50%; transform: translateX(-50%); z-index: 45; display: flex; align-items: center; gap: 12px; background: var(--hud-solid); border: 1px solid var(--hud-line); border-radius: 4px; padding: 8px 10px 8px 14px; box-shadow: 0 10px 30px rgba(23, 25, 22, .16); max-width: min(92vw, 760px); font-size: 12.5px; color: var(--ink-2); white-space: nowrap; }
   #deep-bar[hidden] { display: none; }
@@ -505,8 +538,8 @@
   #shitu .node:hover .tog-face { fill: var(--accent-wash); stroke: var(--accent); }
   #shitu .node:focus-visible { outline: 2px solid #c9a227; outline-offset: 2px; }
   #shitu .node:hover .toggle .fold-label { fill: var(--accent-dark); }
-  /* 选中态：点了哪张卡，图上要看得出来。 */
-  #shitu .node.selected .card-face { fill: var(--accent-wash); stroke: var(--accent); stroke-width: 1.4; }
+  /* 选中态：点了哪张卡，图上要看得出来（金色外框）。 */
+  #shitu .node.selected .card-face { fill: var(--accent-wash); stroke: #c9a227; stroke-width: 1.6; }
   #shitu .node.selected .card-name { fill: var(--accent-dark); }
   /* 轮廓模式：缩到 30% 以下时隐藏文字，只留色块与连线，避免糊成噪点 */
   #shitu.overview .card-name,
@@ -580,7 +613,6 @@
     .hud-status { left: 8px; right: 164px; bottom: calc(var(--sheet-h) + 10px); height: 26px; padding: 0 9px; }
     .hud-status .st-links, .hud-status .st-keys { display: none; }
     body.rail-off .hud-nav, body.rail-off .hud-status { bottom: 10px; }
-    .notice-bar { display: none !important; }
     .path-bar { bottom: calc(var(--sheet-h) + 44px); width: calc(100% - 16px); max-height: 34dvh; overflow: auto; }
     .path-bar input { width: 104px; }
     .tour-card { bottom: calc(var(--sheet-h) + 48px); }
@@ -616,6 +648,7 @@
     <div class="hud-acts">
       <button class="mini-btn primary" id="btn-path" title="任选两人，高亮最短师承链"><span class="btn-i">⇄</span> <span class="btn-t">查师承路径</span></button>
       <button class="mini-btn" id="btn-zhanghuang" title="一键追 章太炎 → 黄侃 → 陆宗达 → 王宁，看每一代靠什么传下去"><span class="btn-i">章</span> <span class="btn-t">章黄一脉</span></button>
+      <button class="mini-btn" id="btn-wenyixue" title="一键追 黄药眠 → 童庆炳 → 赵勇，看文艺学一脉如何用师承与博士点传下去"><span class="btn-i">文</span> <span class="btn-t">文艺学一脉</span></button>
       <button class="mini-btn" id="btn-struct" title="结构速览：家族规模、兼师从的桥、库外导师"><span class="btn-i">▤</span> <span class="btn-t">结构</span></button>
       <button class="icon-btn" id="btn-legend" title="图例与线型筛选" aria-label="图例与线型筛选">◩</button>
       <button class="icon-btn" id="btn-drawer" title="节点信息抽屉（I）" aria-label="节点信息抽屉" aria-expanded="false">▥</button>
@@ -746,10 +779,6 @@
 
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-  <div class="notice-bar" id="notice-bar">
-    <span>更新：全屏工作台 · 左栏视图调校 · 横排名片</span>
-    <button id="notice-close" aria-label="关闭">×</button>
-  </div>
 
   <!-- 师承路径查询：任选两人，高亮他们之间最短的师承链 -->
   <div class="path-bar" id="path-bar" style="display:none">
@@ -762,6 +791,29 @@
     <button class="mini-btn" id="path-clear">清除</button>
     <button class="mini-btn" id="path-close" title="收起路径栏">×</button>
     <span class="pb-result" id="path-result"></span>
+  </div>
+
+  <div class="overview-card" id="overview-card" role="dialog" aria-modal="false" aria-labelledby="ov-title" hidden>
+    <div class="ov-eyebrow">师承世表 · 总览</div>
+    <h2 class="ov-title" id="ov-title">北师大中文系师承世表</h2>
+    <dl class="ov-grid">
+      <div class="ov-row">
+        <dt>这张图是什么</dt>
+        <dd><span id="ov-edge-count">全部</span> 条逐条附证据的师承关系，每条标注证据强度（强／中／弱）。纵轴是学位论文年份，横轴按共同导师聚成家族。</dd>
+      </div>
+      <div class="ov-row">
+        <dt>你可以做什么</dt>
+        <dd>点姓名卡片看门下与受业师；点连线看证据原文与出处；左栏调校视图；导出 SVG 或此屏 PNG。</dd>
+      </div>
+      <div class="ov-row ov-row-limit">
+        <dt>这张图不能说明什么</dt>
+        <dd>不代表学术水平或影响力排名；不含课程指导、非论文指导的师承；未入库的师承不会显示。<b>中心度不等于更重要</b>——被数字化记录更多的人天然更中心。</dd>
+      </div>
+    </dl>
+    <div class="ov-acts">
+      <button class="mini-btn primary" id="ov-enter">进入世表</button>
+      <button class="ov-skip" id="ov-tour">先看操作引导</button>
+    </div>
   </div>
 
   <div class="tour-card" id="tour-card">
@@ -778,8 +830,8 @@
   </div>
 </main>
 
-<script src="data/lineage.js?v=202611261854"></script>
-<script src="data/media.js?v=202611261854"></script>
+<script src="data/lineage.js?v=202612071547"></script>
+<script src="data/media.js?v=202612071547"></script>
 <script src="js/common.js"></script>
 <script>
 (function () {
@@ -838,6 +890,8 @@
     data.stats.masterNodes + " 位先贤 · " + data.stats.externalNodes + " 位外源导师 · " +
     "证据分级 强 " + gradeTally["强"] + " · 中 " + gradeTally["中"] + " · 弱 " + gradeTally["弱"] + "（默认隐藏） · " +
     directEdges + " 条直接证据 · " + data.stats.colleagueEdges + " 条同事关系（可叠加）";
+  const ovCount = document.getElementById("ov-edge-count");
+  if (ovCount) ovCount.textContent = data.stats.edges;
 
   /* ================= 布局（仿 mulu：折叠 + 树形分层 + 直角连线） =================
      核心规则：只有「自己也带学生」的学者才展开为姓名卡片；
@@ -1803,7 +1857,7 @@
     }).join("");
   }
   function relBadge(type, strength, grade) {
-    const w = strength === "直接" ? "" : `<span class="ri-weak">${esc(strength)}</span>`;
+    const w = strength === "直接" ? "" : `<span class="ri-weak${strength === "回忆转述" ? " ri-memoir" : ""}">${esc(strength)}</span>`;
     const g = grade && grade !== "强" ? `<span class="ri-weak ri-grade">证据·${esc(grade)}</span>` : "";
     return `<span class="ri-type">${esc(type)}</span>${w}${g}`;
   }
@@ -1811,10 +1865,14 @@
     if (!e.channel) return "";
     return `<div class="ri-channel"><b>传承载体</b>${esc(e.channel)}</div>`;
   }
+  function flagHtml(e) {
+    if (!e.flag) return "";
+    return `<div class="ri-flag"><b>特别说明</b>${esc(e.flag)}</div>`;
+  }
   function relRows(edges, side) {
     return edges.map(e => {
       const other = nodeById[side === "student" ? e.mentor : e.student];
-      return `<div class="rel-item"><div class="ri-head"><span class="ri-name">${esc(other.name)}</span>${relBadge(e.type, e.strength, BNU.edgeGrade(e))}${e.year ? ' <span style="font-size:11.5px;color:var(--muted)">' + e.year + "</span>" : ""}</div>${channelHtml(e)}${evidenceHtml(e.evidence)}</div>`;
+      return `<div class="rel-item"><div class="ri-head"><span class="ri-name">${esc(other.name)}</span>${relBadge(e.type, e.strength, BNU.edgeGrade(e))}${e.year ? ' <span style="font-size:11.5px;color:var(--muted)">' + e.year + "</span>" : ""}</div>${channelHtml(e)}${flagHtml(e)}${evidenceHtml(e.evidence)}</div>`;
     }).join("");
   }
   function markSelected(id) {
@@ -1848,6 +1906,7 @@
         ${n.bioSource ? `<br/><a href="${esc(n.bioSource)}" target="_blank" rel="noopener">身份来源</a>` : ""}
         <br/>该导师为学者库外源人物（据公开文献确认其师承关系，尚未收入学者名录）。
       </div>` : "";
+    const flagBlock = n.flag ? `<div class="node-flag"><b>特别说明</b>${esc(n.flag)}</div>` : "";
     infoCard.setAttribute("data-pinned", "1");
     infoCard.innerHTML = `
       <h3>节点信息</h3>
@@ -1859,15 +1918,17 @@
         </div>
       </div>
       ${extBlock}
+      ${flagBlock}
       <div class="rel-block">
         <div class="rb-title">受业于（${mentors.length}）</div>
         ${mentors.length ? relRows(mentors, "student") : '<p class="empty">暂无记载。</p>'}
       </div>
       <div class="rel-block">
         <div class="rb-title">门下（${students.length}）</div>
-        ${students.length ? '<p style="font-size:11.5px;color:var(--muted);margin:-2px 0 10px">门下按本库收录口径统计，未必是全量门生。</p>' + relRows(students, "mentor") : '<p class="empty">暂无记载。</p>'}
+        ${students.length ? relRows(students, "mentor") : '<p class="empty">暂无记载。</p>'}
       </div>
-      ${n.kind === "external" ? "" : `<a href="detail.html?id=${encodeURIComponent(id)}" style="font-size:13px">查看学者详情 →</a>`}`;
+      ${n.kind === "external" ? "" : `<a href="detail.html?id=${encodeURIComponent(id)}" style="font-size:13px">查看学者详情 →</a>`}
+      <p class="bound-note">库里显示的关系条数少，可能是因为相关论文未入库，<b>不等于实际师承稀少</b>；本表只统计学位论文指导关系。</p>`;
     openDrawer();
     drawerBd.scrollTop = 0;
   }
@@ -1880,6 +1941,7 @@
       <div class="rel-item">
         <div class="ri-head"><span class="ri-name">${esc(m.name)} → ${esc(s.name)}</span>${relBadge(e.type, e.strength, BNU.edgeGrade(e))}${e.year ? ' <span style="font-size:11.5px;color:var(--muted)">' + e.year + " 年</span>" : ""}</div>
         ${channelHtml(e)}
+        ${flagHtml(e)}
         ${evidenceHtml(e.evidence)}
         <div class="ri-ev" style="color:var(--muted)">来源：${esc((e.sources || []).join("；"))}</div>
       </div>
@@ -2257,12 +2319,15 @@
     });
     document.getElementById("path-go").addEventListener("click", runPath);
     document.getElementById("path-clear").addEventListener("click", () => clearPath(true));
-    // 章黄一脉：一条链看四代，每一传后面挂的就是「传承载体」
-    document.getElementById("btn-zhanghuang").addEventListener("click", () => {
+    // 两条预设链：章黄看四代传承载体，文艺学看「受业→博士」怎样接上
+    const runPreset = (from, to) => {
       bar.style.display = "flex";
-      a.value = "章太炎"; b.value = "王宁";
+      a.value = from; b.value = to;
       runPath();
-    });
+    };
+    document.getElementById("btn-zhanghuang").addEventListener("click", () => runPreset("章太炎", "王宁"));
+    document.getElementById("btn-wenyixue").addEventListener("click", () => runPreset("黄药眠", "赵勇"));
+    window.__runPresetPath = runPreset;   // 供首页 ?preset=wenyixue 深链调用
     [a, b].forEach(el2 => el2.addEventListener("keydown", ev => {
       if (ev.isComposing || ev.keyCode === 229) return;   // 输入法组词态：回车是确认汉字，不是执行查询
       if (ev.key === "Enter") { ev.preventDefault(); runPath(); }
@@ -2493,14 +2558,20 @@
   setPlaceholder();
   narrowMQ.addEventListener("change", setPlaceholder);
 
-  /* ================= 更新公告 + 操作引导按钮 ================= */
-  const notice = document.getElementById("notice-bar");
-  const deepId = new URLSearchParams(location.search).get("id");   // 深链定位：?id=xxx。带着 id 来的访客有明确目的，公告与新手引导都不弹，画布直接给定位视图
-  try { if (deepId || localStorage.getItem("lineage-notice-closed")) notice.style.display = "none"; else notice.style.display = "flex"; } catch (e) { notice.style.display = deepId ? "none" : "flex"; }
-  document.getElementById("notice-close").addEventListener("click", () => {
-    notice.style.display = "none";
-    try { localStorage.setItem("lineage-notice-closed", "1"); } catch (e) {}
-  });
+  /* ================= 总览卡片 + 操作引导按钮 ================= */
+  const urlParams = new URLSearchParams(location.search);
+  const deepId = urlParams.get("id");   // 深链定位：?id=xxx。带着 id 来的访客有明确目的，总览与新手引导都不弹，画布直接给定位视图
+  const preset = urlParams.get("preset");   // ?preset=wenyixue：首页「在世表中追这条链」直接展开文艺学预设路径
+  const hasEntryHint = Boolean(deepId || preset);
+  // 总览卡片：先讲「这张图在说什么」，再进操作引导（教师所说的总览→聚焦→边界）
+  const overview = document.getElementById("overview-card");
+  const OVERVIEW_DONE = "lineage-overview-done";
+  function showOverview() { if (overview) overview.hidden = false; }
+  function hideOverview() { if (overview) overview.hidden = true; }
+  function dismissOverview(persist) {
+    hideOverview();
+    if (persist) { try { localStorage.setItem(OVERVIEW_DONE, "1"); } catch (e) {} }
+  }
 
   document.getElementById("btn-tour").addEventListener("click", () => {
     try { localStorage.removeItem("lineage-tour-done"); } catch (e) {}
@@ -2583,7 +2654,39 @@
     localStorage.setItem("lineage-tour-done", "1");
     tourCard.style.display = "none";
   });
-  if (deepId) tourCard.style.display = "none"; else showTour();   // 深链进入跳过引导（? 键随时可唤出）
+  if (hasEntryHint) tourCard.style.display = "none"; else showTour();   // 深链/预设链进入跳过引导（? 键随时可唤出）
+
+  /* ---- 总览卡片：首次访问先讲这张图是什么，再放人去操作 ---- */
+  let overviewSeen = false;
+  try { overviewSeen = localStorage.getItem(OVERVIEW_DONE) === "1"; } catch (e) {}
+  if (overview && !hasEntryHint && !overviewSeen) {
+    tourCard.style.display = "none";   // 总览在前，引导在其后
+    showOverview();
+  }
+  document.getElementById("ov-enter").addEventListener("click", () => {
+    dismissOverview(true);
+    if (!localStorage.getItem("lineage-tour-done")) { tourStep = 0; tourCard.style.display = ""; showTour(); }
+  });
+  document.getElementById("ov-tour").addEventListener("click", () => {
+    dismissOverview(true);
+    try { localStorage.removeItem("lineage-tour-done"); } catch (e) {}
+    tourStep = 0;
+    tourCard.style.display = "";
+    showTour();
+  });
+  // 点击画布空白处也可以关掉总览（但记下已看过，避免每次都弹）
+  stage.addEventListener("pointerdown", () => { if (overview && !overview.hidden) dismissOverview(true); }, true);
+
+  // 「全部收起」双击＝回到总览，随时重新理解这张图在说什么
+  const btnCollapse = document.getElementById("btn-collapse");
+  let collapseClicks = 0, collapseTimer = null;
+  btnCollapse.addEventListener("click", () => {
+    collapseClicks++;
+    clearTimeout(collapseTimer);
+    collapseTimer = setTimeout(() => { collapseClicks = 0; }, 420);
+    if (collapseClicks >= 2) { collapseClicks = 0; showOverview(); }
+  });
+  btnCollapse.title = "收起所有已展开的门下（双击＝回到总览）";
 
   // 恢复上次的展开集合与视野（深链接优先，见下）
   const savedState = loadState();
@@ -2624,6 +2727,9 @@
       showDeepBar(target);
     }
   }
+  if (preset === "wenyixue" && typeof window.__runPresetPath === "function") {
+    window.__runPresetPath("黄药眠", "赵勇");
+  }
 
   // 深链定位条：告诉来访者「你在看谁、祖链展到哪了」，并把世表与首页的章黄叙事缝起来。
   // 主链取每步年份最早的一条导师边（与画布的全量祖先展开并行不悖，条上只标主干）。
@@ -2644,12 +2750,22 @@
     const names = chain.map(mid => (nodeById[mid] || {}).name || mid);
     const root = names[names.length - 1] || "";
     const isZhang = root === "章太炎";
+    const isWen = root === "黄药眠";
     const bar = document.getElementById("deep-bar");
     document.getElementById("deep-bar-txt").innerHTML =
-      (isZhang ? `<span class="db-tag">章黄一脉 · 第 ${chain.length + 1} 传</span>` : "") +
+      (isZhang ? `<span class="db-tag">章黄一脉 · 第 ${chain.length + 1} 传</span>`
+        : isWen ? `<span class="db-tag">文艺学一脉 · 第 ${chain.length + 1} 传</span>` : "") +
       `已定位：<b>${esc(n.name)}</b>` +
       (names.length ? `｜ 上溯：${names.map(esc).join(" → ")}` : "");
-    document.getElementById("deep-bar-link").innerHTML = isZhang ? `<a href="index.html#tradition">回看「章黄一脉」四传叙事 →</a>` : "";
+    document.getElementById("deep-bar-link").innerHTML = isZhang
+      ? `<a href="index.html#tradition">回看「章黄一脉」四传叙事 →</a>
+         <span style="color:var(--hud-line);margin:0 6px">|</span>
+         <a href="data-sources.html">证据分级与取舍 →</a>`
+      : isWen
+      ? `<a href="index.html#wenyixue">回看「文艺学一脉」四段叙事 →</a>
+         <span style="color:var(--hud-line);margin:0 6px">|</span>
+         <a href="data-sources.html">证据分级与取舍 →</a>`
+      : "";
     bar.hidden = false;
     document.getElementById("deep-bar-close").onclick = () => { bar.hidden = true; };
   }

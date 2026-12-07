@@ -262,6 +262,11 @@
     letter-spacing: 5px; margin: 6px 0 6px; color: var(--ink);
   }
   .cp-sub { font-size: 13px; color: var(--muted); margin: 0; line-height: 1.8; }
+  /* 总览问题：先给读者一个明确的问题 */
+  .cp-hero-q {
+    font-family: var(--f-serif); font-size: 17px; line-height: 1.75; letter-spacing: .5px;
+    color: var(--ink); margin: 12px 0 10px; font-weight: 600;
+  }
   .cp-desc { font-size: 14.5px; line-height: 2.08; margin: 20px 0 14px; color: var(--ink-2); }
   .cp-tags { display: flex; flex-wrap: wrap; gap: 6px; }
   .cp-tags span {
@@ -405,7 +410,7 @@
     <div>
       <div class="eyebrow">学术方向探索 · 十二题</div>
       <h1>如果我在师大中文系……</h1>
-      <p class="cp-lede">课程自制的小测试：用十二个具体选择，看你更容易被哪类学术或实践工作吸引。非心理测量，不代表能力、水平或专业分流结论；十个方向也不排学科等级。</p>
+      <p class="cp-hero-q">面对一份材料，你的第一反应更靠近哪类工作？</p>
       <p class="cp-meta">约 3 分钟<i>·</i>12 题<i>·</i>结果可存图<i>·</i>答案仅存本机</p>
     </div>
     <svg class="cp-compass" viewBox="0 0 200 200" aria-hidden="true" focusable="false">
@@ -437,8 +442,8 @@
 </main>
 <div id="site-footer"></div>
 
-<script src="data/scholars.js?v=202611261854"></script>
-<script src="data/lineage.js?v=202611261854"></script>
+<script src="data/scholars.js?v=202612071547"></script>
+<script src="data/lineage.js?v=202612071547"></script>
 <script src="js/common.js"></script>
 <script>
 (function () {
@@ -922,10 +927,6 @@
           <button class="cp-btn" type="button" id="cp-restart">再测一次</button>
           <a class="cp-btn" href="lineage.html">去师承世表 →</a>
         </div>
-
-        <p class="cp-fine">
-          结果由这 12 道题累加而来：主选记 3 分，邻近方向记 1 分；再按各方向在本题库中的逐题最高可得分折算为 0—100 的相对倾向指数，以校正出现机会差异。指数不是能力百分比；折算后同分时先比较原始累计分，仍相同则并列。十个方向中，创意写作与语文教育偏实践，其余偏学术研究，不构成学科等级。推荐仅基于库内 ${coveredCount()} 位有学科归属的学者，外源导师与未标学科者不计入。人物卡是方向相关的学术精神示例，不是严格的学科归属、官方推荐或师承结论。人物影像引自文学院官网「先贤名师」等栏目及维基共享资源（公有领域），校徽与校园照片引自北师大官网及英文官网；人物剪影系对原影像做背景分离（非生成、不修图），不作师承证据；名言与身份出处随人物标注。
-        </p>
       </div>`;
 
     if (focus) {

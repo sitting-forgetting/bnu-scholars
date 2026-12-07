@@ -153,7 +153,7 @@
       <dt>收录滞后</dt><dd>CALIS 对近年学位论文收录不全，青年教师的学生论文多未入库</dd>
       <dt>非本校学位</dt><dd>外校博士入职者，其学位论文不在北师大，需另行核实</dd>
       <dt>合著空缺</dt><dd>合著关系尚未系统采集，当前合著图为空</dd>
-      <dt>籍贯缺口</dt><dd>170/228 人可定位到省份（在录 152/190、先贤 18/38），其余 58 人公开资料确实未载（官网简历不写、百科无词条或同名无法确认）</dd>
+      <dt>籍贯缺口</dt><dd>179/238 人可定位到省份（在录 160/199、先贤 19/39），其余 59 人公开资料确实未载（官网简历不写、百科无词条或同名无法确认）</dd>
     </dl>
   </div>
 
@@ -180,8 +180,14 @@
       <tr>
         <td>证据录入</td>
         <td>不参与</td>
-        <td>证据原文摘抄、来源 URL 与采集日期录入、证据强度（直接 / 间接 / 弱）标注</td>
+        <td>证据原文摘抄、来源 URL 与采集日期录入、证据强度（直接 / 间接 / 弱 / 回忆转述）标注</td>
         <td>世表每条边侧栏可点开，对照原页面回查</td>
+      </tr>
+      <tr>
+        <td>肖像背景分离</td>
+        <td>macOS Vision 框架做前景分割（设备端推理，非生成式），输出透明底剪影供人物卡使用</td>
+        <td>逐张验收：9 张采用，6 张因脸部缺损、头顶残缺或残底弃用；椭圆旧影改逐行扫描轮廓生成 alpha；胸像再做头顶线对齐</td>
+        <td>抠像结果与原图逐张对照；不合格者回退原照或留空，不以生成图替代</td>
       </tr>
       <tr>
         <td>文案</td>
@@ -202,6 +208,55 @@
   </div>
 
   <div class="chart-box" style="margin-top:24px">
+    <h2>站点层级与面向读者</h2>
+    <p class="chart-desc" style="margin-bottom:14px">
+      页面层级本身就是一种叙事安排：一级页面给全貌，越往下越聚焦。本站按四层组织，每一层回答一个问题。
+    </p>
+    <table class="reltype">
+      <tr><th style="width:96px">层级</th><th style="width:210px">页面</th><th>回答的问题</th></tr>
+      <tr>
+        <td>一级 · 总览</td>
+        <td><a href="index.html">首页</a></td>
+        <td>这个站是什么？北师大中文系的师承关系怎样传下来？（章黄四传在此展开）</td>
+      </tr>
+      <tr>
+        <td rowspan="2">二级 · 领域</td>
+        <td><a href="lineage.html">师承世表</a> · <a href="masters.html">先贤名师</a> · <a href="timeline.html">学科时间线</a></td>
+        <td>具体是哪些人、哪些年份、哪些家族？分布形态如何？</td>
+      </tr>
+      <tr>
+        <td><a href="data-sources.html">数据来源</a> · <a href="compass.html">学术方向探索</a></td>
+        <td>这些结论凭什么成立？我自己更容易被哪类工作吸引？</td>
+      </tr>
+      <tr>
+        <td>三级 · 细读</td>
+        <td>学者详情 · <a href="schema.html">字段口径</a> · 本页（构建方法）</td>
+        <td>某一个人的完整信息是什么？字段怎么定义？数据怎么来的？</td>
+      </tr>
+    </table>
+    <p style="font-size:13.5px;line-height:1.9;margin:14px 0 0;color:var(--muted)">
+      <b style="color:var(--ink)">面向读者</b>：对北师大中文学科师承感兴趣的师生、校友，以及数字人文课程的学习者。
+      本站<b>不用于学术评价、绩效考核或排名</b>——图谱中的中心度反映的是数据收录情况，不是学术重要性。
+      需要快速理解图谱时，建议从师承世表的「总览」卡片读起；需要引用时，请先看数据来源页的证据分级与已知缺口。
+    </p>
+  </div>
+
+  <div class="chart-box" style="margin-top:24px">
+    <h2>设计说明：为什么是黛蓝与金色</h2>
+    <p class="chart-desc" style="margin-bottom:10px">
+      站点主色取自北师大品牌色与学术传统的视觉转译：
+    </p>
+    <dl class="kvs">
+      <dt>黛蓝（#1d4f8c）</dt><dd>北师大校徽主色，用于强调色、链接与细线，传递学术机构的稳定与可信。</dd>
+      <dt>金色（#b08d3f / #c9a227）</dt><dd>印章 bronze 色与古籍书口金的当代转译，用于徽标、边界提示与高亮，呼应「学林」的书卷气与师承的庄重感。</dd>
+      <dt>朱砂（#c92820）</dt><dd>传统批注与藏书印色，用于边界声明与重要提醒，提示读者「此处需停一下，想清楚数据的局限」。</dd>
+    </dl>
+    <p style="font-size:13.5px;line-height:1.9;margin:14px 0 0;color:var(--muted)">
+      三色共同构成「纸白底 · 墨色字 · 师大蓝细线 · 朱砂印记」的视觉语言，让数据可视化在技术表达之外，仍保有中文学科的书卷气质。
+    </p>
+  </div>
+
+  <div class="chart-box" style="margin-top:24px">
     <h2>数据引用与更正通道</h2>
     <p style="font-size:14px;margin:0;line-height:1.9">
       本库全部数据来自北京师范大学文学院 / 文理学院官网、北师大图书馆学位论文服务系统等<b>公开渠道</b>，
@@ -213,8 +268,8 @@
 </main>
 <div id="site-footer"></div>
 
-<script src="data/scholars.js?v=202611261854"></script>
-<script src="data/lineage.js?v=202611261854"></script>
+<script src="data/scholars.js?v=202612071547"></script>
+<script src="data/lineage.js?v=202612071547"></script>
 <script src="js/common.js"></script>
 <script>
 (function () {
