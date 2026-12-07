@@ -53,7 +53,7 @@
   "@id": "https://sitting-forgetting.github.io/bnu-scholars/data/lineage.jsonld",
   "@type": "schema:Dataset",
   "name": "京师学林 · 北师大中文系师承谱系（Linked Data 导出）",
-  "description": "265 条师承传承事件（每条挂证据原文与来源 URL）与 331 位谱系人物。与 site/data/lineage.js 同源生成，只含库内已存储字段，不做推断性补写；无年份的边保持无 startDate（留空即结论）。",
+  "description": "267 条师承传承事件（每条挂证据原文与来源 URL）与 333 位谱系人物。与 site/data/lineage.js 同源生成，只含库内已存储字段，不做推断性补写；无年份的边保持无 startDate（留空即结论）。",
   "dateModified": "2026-12-08",
   "version": "v20261208",
   "usageInfo": "https://sitting-forgetting.github.io/bnu-scholars/data-sources.html",
@@ -472,9 +472,10 @@
       "knowsAbout": [
         "汉语言文字学"
       ],
-      "description": "籍贯据人工核实：洪爽(1979-) 女,辽宁人,北京师范大学文学院讲师,博士,研究方向汉语语法学　｜籍贯　｜学术期刊论文作者简介（洪爽、石定栩《汉语合成复合词的组合结构》）　｜https://core.ac.uk/download/pdf/61166061.pdf",
+      "description": "籍贯据人工核实：洪爽(1979-) 女,辽宁人,北京师范大学文学院讲师,博士,研究方向汉语语法学　｜籍贯　｜学术期刊论文作者简介（洪爽、石定栩《汉语合成复合词的组合结构》）　｜https://core.ac.uk/download/pdf/61166061.pdf　｜师承补录（2026-12-08）　｜据洪爽专著《汉语的最小词》（北京语言大学出版社，2015）后记自述：博士导师沈阳教授，博士后导师石定栩。用户提供书目线索，后记原文未在本库自动核验流程中逐字读取，页码待补，两条边暂列间接档。公开履历交叉佐证（不写导师姓名）：北语社官网作者简介记「2009年毕业于北京大学，获博士学位……2009—2012年在香港理工大学做博士后研究」；长沙理工大学官网讲座页记沈阳 2001—2011 年任北京大学中文系教授、博士生导师；广外官网记石定栩 2005—2012 年任香港理工大学中文及双语学系教授、2012—2016 年汉语语言学讲座教授，任职时段与洪爽博士后阶段吻合。　｜书目：https://blcup.com/PInfo/index/8441　｜旁证：https://www.csust.edu.cn/xtw/info/1022/1593.htm　｜旁证：https://clal.gdufs.edu.cn/info/1465/2677.htm",
       "recordSource": "https://wxy.bnu.edu.cn/yjdw/xdhyyjs/4210f0c3926b46be8f963cca75cb5df4.htm",
-      "fetched": "2026-10-21"
+      "fetched": "2026-10-21",
+      "asStudent": 2
     },
     {
       "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-019",
@@ -6304,6 +6305,23 @@
       "asMentor": 1
     },
     {
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-%E6%B2%88%E9%98%B3",
+      "@type": [
+        "crm:E21_Person",
+        "schema:Person"
+      ],
+      "name": "沈阳",
+      "kind": "external",
+      "jobTitle": "外源导师",
+      "affiliation": "外源导师",
+      "knowsAbout": [
+        "汉语言文字学 / 生成语法理论"
+      ],
+      "description": "北京大学中文系教授、博士生导师（2001—2011），曾任现代汉语教研室主任、中文系副主任；1993 年北京大学中文系现代汉语专业博士。2011 年起任南京大学文学院教授、博士生导师、语言学系主任，教育部长江学者特聘教授。研究汉语句法、语义与生成语法理论，著《现代汉语空语类研究》《生成语法理论与汉语语法研究》《汉语和汉语研究十五讲》等。（据高校官网讲座介绍，身份可核；与洪爽的师承关系另见该边「特别说明」。）",
+      "bioConfidence": "高",
+      "asMentor": 1
+    },
+    {
       "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-%E7%8E%8B%E7%82%B3%E7%85%A7",
       "@type": [
         "crm:E21_Person",
@@ -6339,6 +6357,23 @@
       ],
       "description": "北京大学中国语言文学系博士生导师（据 2023-05-23 博士论文答辩公告导师栏）；具体职称与研究方向待补，不据姓名推测。",
       "bioConfidence": "中",
+      "asMentor": 1
+    },
+    {
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-%E7%9F%B3%E5%AE%9A%E6%A0%A9",
+      "@type": [
+        "crm:E21_Person",
+        "schema:Person"
+      ],
+      "name": "石定栩",
+      "kind": "external",
+      "jobTitle": "外源导师",
+      "affiliation": "外源导师",
+      "knowsAbout": [
+        "句法学 / 语义学"
+      ],
+      "description": "广东外语外贸大学外国语言学及应用语言学研究中心教授、博导；2005—2012 年任香港理工大学中文及双语学系教授，2012—2016 年任香港理工大学汉语语言学讲座教授；1986—1992 年美国南加州大学语言学博士。研究句法、语义、教学语法。（据广东外语外贸大学官网简历，身份可核；与洪爽的师承关系另见该边「特别说明」。）",
+      "bioConfidence": "高",
       "asMentor": 1
     },
     {
@@ -7943,6 +7978,64 @@
           "@type": "bnu:Evidence",
           "description": "博士毕业后，我跟随先生做博士后，并选择以复句为题。",
           "url": "http://mp.weixin.qq.com/s?__biz=MzI0NzIyNDEyMg==&mid=2687941535&idx=2&sn=50589f328f77e5318628eecea4b0f5c4&chksm=cc7159cafb06d0dc31f609d68b9e591bc2efe78c84f8075d13a5fd50093a950f31743816e0e9#rd"
+        }
+      ]
+    },
+    {
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-018#edge-ext-沈阳",
+      "@type": [
+        "crm:E7_Activity",
+        "schema:Event"
+      ],
+      "name": "沈阳 → 洪爽（博士）",
+      "student": {
+        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-018",
+        "name": "洪爽"
+      },
+      "mentor": {
+        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-%E6%B2%88%E9%98%B3",
+        "name": "沈阳"
+      },
+      "relType": "博士",
+      "strength": "间接",
+      "channel": "博士阶段（北京大学中文系；2009 年获博士学位；后记原文待逐字复核）",
+      "source": [
+        "学者库既有边（用户提供线索（洪爽专著《汉语的最小词》后记；页码待补））"
+      ],
+      "evidence": [
+        {
+          "@type": "bnu:Evidence",
+          "description": "洪爽专著《汉语的最小词》（北京语言大学出版社，2015，ISBN 9787561943625）后记自述：博士生导师为沈阳教授。据用户提供的书目线索录入；后记原文未在本库自动核验流程中逐字读取，页码待补，暂列间接档。旁证只核求学时点、不写导师姓名：北语社官网作者简介记「2009年毕业于北京大学，获博士学位（2007—2008年在美国哈佛大学联合培养）」；长沙理工大学官网讲座页记沈阳「2001年—2011年 北京大学中文系教授，博士生导师」，时点吻合。",
+          "url": "https://blcup.com/PInfo/index/8441"
+        }
+      ]
+    },
+    {
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-018#edge-ext-石定栩",
+      "@type": [
+        "crm:E7_Activity",
+        "schema:Event"
+      ],
+      "name": "石定栩 → 洪爽（博士后）",
+      "student": {
+        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-018",
+        "name": "洪爽"
+      },
+      "mentor": {
+        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-%E7%9F%B3%E5%AE%9A%E6%A0%A9",
+        "name": "石定栩"
+      },
+      "relType": "博士后",
+      "strength": "间接",
+      "channel": "博士后阶段（香港理工大学；2009—2012；合作导师据后记线索待复核）",
+      "source": [
+        "学者库既有边（用户提供线索（洪爽专著《汉语的最小词》后记；页码待补））"
+      ],
+      "evidence": [
+        {
+          "@type": "bnu:Evidence",
+          "description": "洪爽专著《汉语的最小词》（北京语言大学出版社，2015，ISBN 9787561943625）后记自述：博士后导师为石定栩。据用户提供的书目线索录入；后记原文未在本库自动核验流程中逐字读取，页码待补，暂列间接档。旁证只核求学时点、不写导师姓名：北语社官网作者简介记「2009—2012年在香港理工大学做博士后研究」；广东外语外贸大学官网记石定栩「2005-2012：香港理工大学中文及双语学系教授」「2012-2016：香港理工大学汉语语言学讲座教授」，时点吻合。",
+          "url": "https://blcup.com/PInfo/index/8441"
         }
       ]
     },
