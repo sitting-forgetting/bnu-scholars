@@ -1,6 +1,6 @@
 /* 由 scripts/build_data.py 自动生成，请勿手改；更新数据请改 Excel 后重新运行脚本 */
 window.BNU_DATA = {
- "generatedAt": "2026-12-07",
+ "generatedAt": "2026-12-08",
  "scholars": [
   {
    "id": "bnu-001",
@@ -811,12 +811,21 @@ window.BNU_DATA = {
    "birthplace": "河北省",
    "studyProv": "",
    "almaMater": "",
-   "career": [],
+   "career": [
+    {
+     "year": 2023,
+     "text": "北京大学中国语言文学系汉语言文字学博士论文答辩（导师王韫佳"
+    },
+    {
+     "year": null,
+     "text": "答辩公告，学位年待核）"
+    }
+   ],
    "works": [],
    "homepage": "https://faculty.bnu.edu.cn/zhanggaoyuan/zh_CN/index.htm",
    "source": "https://faculty.bnu.edu.cn/zhanggaoyuan/zh_CN/index.htm",
    "fetched": "2026-10-21",
-   "note": "教师系统主页（未抓取正文）；籍贯据人工核实：作者简介：张高媛（1991-），女，河北邯郸人，硕士研究生，研究方向为实验语音。　｜籍贯　｜《唐山师范学院学报》2018年第40卷第2期作者简介（《承德话语音语调的实验研究》，DOI:10.3969/j.issn.1009-9115.2018.02.007；原文PDF经万方/百度文库核对）　｜https://wenku",
+   "note": "教师系统主页（未抓取正文）；籍贯据人工核实：作者简介：张高媛（1991-），女，河北邯郸人，硕士研究生，研究方向为实验语音。　｜籍贯　｜《唐山师范学院学报》2018年第40卷第2期作者简介（《承德话语音语调的实验研究》，DOI:10.3969/j.issn.1009-9115.2018.02.007；原文PDF经万方/百度文库核对）　｜https://wenku　｜博士阶段（2026-12-07 补录）　｜北京大学研究生院博士论文答辩公告：2023-05-23 09:00，中国语言文学系汉语言文字学，导师王韫佳，论文《清末以来北京话的押韵实践与当代北京话押韵感知研究》，地点中文系人文学苑115室。2018 年作者简介所称「硕士研究生」为更早时点，与博士阶段不冲突；学位授予年未见，不填。　｜https://grs.pku.edu.cn/sjdj/bs/index275.htm",
    "org": "应用语言学研究所",
    "demo": false
   },
@@ -5255,6 +5264,27 @@ window.BNU_DATA = {
    "org": "外源导师",
    "external": true,
    "demo": false
+  },
+  {
+   "id": "ext-王韫佳",
+   "name": "王韫佳",
+   "gender": "",
+   "birth": null,
+   "title": "外源导师",
+   "discipline": "",
+   "interests": [],
+   "birthplace": "",
+   "studyProv": "",
+   "almaMater": "",
+   "career": [],
+   "works": [],
+   "homepage": "",
+   "source": "",
+   "fetched": "",
+   "note": "由师承关系接入的外源导师（非中文系师资名录）",
+   "org": "外源导师",
+   "external": true,
+   "demo": false
   }
  ],
  "masters": [
@@ -7540,6 +7570,20 @@ window.BNU_DATA = {
    "note": "（1997）｜北师大学位论文服务系统题录，《中国古代审美诗学三论》，导师栏：童庆炳；国家图书馆该论文著录页同（ http://read.nlc.cn/allSearch/searchDetail?fid=012002618578&indexName=data_408&searchType=&showType=1 ）。",
    "channel": "学位论文指导（文艺学博士 1997）",
    "sourceType": "学位论文题录（北师大图书馆学位论文服务系统）"
+  },
+  {
+   "student": "bnu-032",
+   "mentor": "ext-王韫佳",
+   "type": "博士",
+   "evidence": [
+    {
+     "text": "北京大学研究生院「博士论文答辩」公告：「张高媛　王韫佳　中国语言文学系　汉语言文字学　清末以来北京话的押韵实践与当代北京话押韵感知研究　20230523 09:00　中文系人文学苑115室」。按：这是答辩公告，答辩时间不等于学位授予年，故年份留空；导师据公告导师栏，论文题据公告原题照录。",
+     "url": "https://grs.pku.edu.cn/sjdj/bs/index275.htm"
+    }
+   ],
+   "note": "北京大学研究生院「博士论文答辩」公告：「张高媛　王韫佳　中国语言文学系　汉语言文字学　清末以来北京话的押韵实践与当代北京话押韵感知研究　20230523 09:00　中文系人文学苑115室」。按：这是答辩公告，答辩时间不等于学位授予年，故年份留空；导师据公告导师栏，论文题据公告原题照录。",
+   "channel": "",
+   "sourceType": "学者库既有边（北京大学研究生院博士论文答辩公告）"
   }
  ],
  "coauthorEdges": [],
@@ -17711,6 +17755,19 @@ window.BNU_DATA = {
    ]
   },
   {
+   "source": "ext-王炳照",
+   "target": "ext-王韫佳",
+   "type": "colleague",
+   "label": "同事：外源导师",
+   "org": "外源导师",
+   "evidence": [
+    {
+     "text": "外源导师 师资名单",
+     "url": ""
+    }
+   ]
+  },
+  {
    "source": "ext-曹卫东",
    "target": "ext-刘锡庆",
    "type": "colleague",
@@ -17763,6 +17820,19 @@ window.BNU_DATA = {
    ]
   },
   {
+   "source": "ext-曹卫东",
+   "target": "ext-王韫佳",
+   "type": "colleague",
+   "label": "同事：外源导师",
+   "org": "外源导师",
+   "evidence": [
+    {
+     "text": "外源导师 师资名单",
+     "url": ""
+    }
+   ]
+  },
+  {
    "source": "ext-刘锡庆",
    "target": "ext-刘宁",
    "type": "colleague",
@@ -17802,6 +17872,19 @@ window.BNU_DATA = {
    ]
   },
   {
+   "source": "ext-刘锡庆",
+   "target": "ext-王韫佳",
+   "type": "colleague",
+   "label": "同事：外源导师",
+   "org": "外源导师",
+   "evidence": [
+    {
+     "text": "外源导师 师资名单",
+     "url": ""
+    }
+   ]
+  },
+  {
    "source": "ext-刘宁",
    "target": "ext-杨庆蕙",
    "type": "colleague",
@@ -17828,8 +17911,47 @@ window.BNU_DATA = {
    ]
   },
   {
+   "source": "ext-刘宁",
+   "target": "ext-王韫佳",
+   "type": "colleague",
+   "label": "同事：外源导师",
+   "org": "外源导师",
+   "evidence": [
+    {
+     "text": "外源导师 师资名单",
+     "url": ""
+    }
+   ]
+  },
+  {
    "source": "ext-杨庆蕙",
    "target": "ext-刘石",
+   "type": "colleague",
+   "label": "同事：外源导师",
+   "org": "外源导师",
+   "evidence": [
+    {
+     "text": "外源导师 师资名单",
+     "url": ""
+    }
+   ]
+  },
+  {
+   "source": "ext-杨庆蕙",
+   "target": "ext-王韫佳",
+   "type": "colleague",
+   "label": "同事：外源导师",
+   "org": "外源导师",
+   "evidence": [
+    {
+     "text": "外源导师 师资名单",
+     "url": ""
+    }
+   ]
+  },
+  {
+   "source": "ext-刘石",
+   "target": "ext-王韫佳",
    "type": "colleague",
    "label": "同事：外源导师",
    "org": "外源导师",

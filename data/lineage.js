@@ -1,6 +1,6 @@
 /* 由 scripts/build_lineage_data.py 自动生成，请勿手改 */
 window.LINEAGE_DATA = {
- "generatedAt": "2026-12-07",
+ "generatedAt": "2026-12-08",
  "nodes": [
   {
    "id": "bnu-001",
@@ -470,7 +470,7 @@ window.LINEAGE_DATA = {
   {
    "id": "bnu-032",
    "asMentor": 0,
-   "asStudent": 0,
+   "asStudent": 1,
    "name": "张高媛",
    "kind": "scholar",
    "title": "",
@@ -4727,6 +4727,25 @@ window.LINEAGE_DATA = {
    "ab": "wbz"
   },
   {
+   "id": "ext-王韫佳",
+   "asMentor": 1,
+   "asStudent": 0,
+   "name": "王韫佳",
+   "kind": "external",
+   "title": "外源导师",
+   "org": "外源导师",
+   "discipline": "",
+   "birth": null,
+   "death": null,
+   "year": null,
+   "identity": "北京大学中国语言文学系博士生导师（据 2023-05-23 博士论文答辩公告导师栏）；具体职称与研究方向待补，不据姓名推测。",
+   "field": "汉语言文字学（据答辩公告所载专业）",
+   "bioConfidence": "中",
+   "bioSource": "https://grs.pku.edu.cn/sjdj/bs/index275.htm",
+   "py": "wangyunjia",
+   "ab": "wyj"
+  },
+  {
    "id": "master-003",
    "asMentor": 0,
    "asStudent": 1,
@@ -6052,6 +6071,23 @@ window.LINEAGE_DATA = {
     "学校官网（北师大中文信息处理研究所师资页）"
    ],
    "channel": "师承方式：硕/博阶段导师，原文未细分"
+  },
+  {
+   "student": "bnu-032",
+   "mentor": "ext-王韫佳",
+   "year": null,
+   "type": "博士",
+   "strength": "直接",
+   "evidence": [
+    {
+     "text": "北京大学研究生院「博士论文答辩」公告：「张高媛　王韫佳　中国语言文学系　汉语言文字学　清末以来北京话的押韵实践与当代北京话押韵感知研究　20230523 09:00　中文系人文学苑115室」。按：这是答辩公告，答辩时间不等于学位授予年，故年份留空；导师据公告导师栏，论文题据公告原题照录。",
+     "url": "https://grs.pku.edu.cn/sjdj/bs/index275.htm"
+    }
+   ],
+   "sources": [
+    "学者库既有边（北京大学研究生院博士论文答辩公告）"
+   ],
+   "channel": ""
   },
   {
    "student": "bnu-033",
@@ -19128,6 +19164,18 @@ window.LINEAGE_DATA = {
    ]
   },
   {
+   "a": "ext-王炳照",
+   "b": "ext-王韫佳",
+   "org": "外源导师",
+   "label": "同事：外源导师",
+   "evidence": [
+    {
+     "text": "外源导师 师资名单",
+     "url": ""
+    }
+   ]
+  },
+  {
    "a": "ext-曹卫东",
    "b": "ext-刘锡庆",
    "org": "外源导师",
@@ -19176,6 +19224,18 @@ window.LINEAGE_DATA = {
    ]
   },
   {
+   "a": "ext-曹卫东",
+   "b": "ext-王韫佳",
+   "org": "外源导师",
+   "label": "同事：外源导师",
+   "evidence": [
+    {
+     "text": "外源导师 师资名单",
+     "url": ""
+    }
+   ]
+  },
+  {
    "a": "ext-刘锡庆",
    "b": "ext-刘宁",
    "org": "外源导师",
@@ -19212,6 +19272,18 @@ window.LINEAGE_DATA = {
    ]
   },
   {
+   "a": "ext-刘锡庆",
+   "b": "ext-王韫佳",
+   "org": "外源导师",
+   "label": "同事：外源导师",
+   "evidence": [
+    {
+     "text": "外源导师 师资名单",
+     "url": ""
+    }
+   ]
+  },
+  {
    "a": "ext-刘宁",
    "b": "ext-杨庆蕙",
    "org": "外源导师",
@@ -19236,8 +19308,44 @@ window.LINEAGE_DATA = {
    ]
   },
   {
+   "a": "ext-刘宁",
+   "b": "ext-王韫佳",
+   "org": "外源导师",
+   "label": "同事：外源导师",
+   "evidence": [
+    {
+     "text": "外源导师 师资名单",
+     "url": ""
+    }
+   ]
+  },
+  {
    "a": "ext-杨庆蕙",
    "b": "ext-刘石",
+   "org": "外源导师",
+   "label": "同事：外源导师",
+   "evidence": [
+    {
+     "text": "外源导师 师资名单",
+     "url": ""
+    }
+   ]
+  },
+  {
+   "a": "ext-杨庆蕙",
+   "b": "ext-王韫佳",
+   "org": "外源导师",
+   "label": "同事：外源导师",
+   "evidence": [
+    {
+     "text": "外源导师 师资名单",
+     "url": ""
+    }
+   ]
+  },
+  {
+   "a": "ext-刘石",
+   "b": "ext-王韫佳",
    "org": "外源导师",
    "label": "同事：外源导师",
    "evidence": [
@@ -19249,18 +19357,18 @@ window.LINEAGE_DATA = {
   }
  ],
  "stats": {
-  "edges": 263,
-  "fromLibrary": 98,
+  "edges": 264,
+  "fromLibrary": 99,
   "fromSearch": 165,
   "scholarNodes": 191,
   "masterNodes": 28,
-  "externalNodes": 110,
-  "colleagueEdges": 792,
-  "totalScholars": 211,
-  "extWithBio": 103,
+  "externalNodes": 111,
+  "colleagueEdges": 798,
+  "totalScholars": 212,
+  "extWithBio": 104,
   "memoirEdges": 7,
   "relTypes": {
-   "博士": 146,
+   "博士": 147,
    "硕士": 69,
    "受业": 18,
    "博士后": 10,

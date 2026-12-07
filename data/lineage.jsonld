@@ -53,9 +53,9 @@
   "@id": "https://sitting-forgetting.github.io/bnu-scholars/data/lineage.jsonld",
   "@type": "schema:Dataset",
   "name": "京师学林 · 北师大中文系师承谱系（Linked Data 导出）",
-  "description": "263 条师承传承事件（每条挂证据原文与来源 URL）与 329 位谱系人物。与 site/data/lineage.js 同源生成，只含库内已存储字段，不做推断性补写；无年份的边保持无 startDate（留空即结论）。",
-  "dateModified": "2026-12-07",
-  "version": "v20261207",
+  "description": "264 条师承传承事件（每条挂证据原文与来源 URL）与 330 位谱系人物。与 site/data/lineage.js 同源生成，只含库内已存储字段，不做推断性补写；无年份的边保持无 startDate（留空即结论）。",
+  "dateModified": "2026-12-08",
+  "version": "v20261208",
   "usageInfo": "https://sitting-forgetting.github.io/bnu-scholars/data-sources.html",
   "@graph": [
     {
@@ -769,10 +769,11 @@
       "knowsAbout": [
         "语言学及应用语言学"
       ],
-      "description": "教师系统主页（未抓取正文）；籍贯据人工核实：作者简介：张高媛（1991-），女，河北邯郸人，硕士研究生，研究方向为实验语音。　｜籍贯　｜《唐山师范学院学报》2018年第40卷第2期作者简介（《承德话语音语调的实验研究》，DOI:10.3969/j.issn.1009-9115.2018.02.007；原文PDF经万方/百度文库核对）　｜https://wenku",
+      "description": "教师系统主页（未抓取正文）；籍贯据人工核实：作者简介：张高媛（1991-），女，河北邯郸人，硕士研究生，研究方向为实验语音。　｜籍贯　｜《唐山师范学院学报》2018年第40卷第2期作者简介（《承德话语音语调的实验研究》，DOI:10.3969/j.issn.1009-9115.2018.02.007；原文PDF经万方/百度文库核对）　｜https://wenku　｜博士阶段（2026-12-07 补录）　｜北京大学研究生院博士论文答辩公告：2023-05-23 09:00，中国语言文学系汉语言文字学，导师王韫佳，论文《清末以来北京话的押韵实践与当代北京话押韵感知研究》，地点中文系人文学苑115室。2018 年作者简介所称「硕士研究生」为更早时点，与博士阶段不冲突；学位授予年未见，不填。　｜https://grs.pku.edu.cn/sjdj/bs/index275.htm",
       "url": "https://faculty.bnu.edu.cn/zhanggaoyuan/zh_CN/index.htm",
       "recordSource": "https://faculty.bnu.edu.cn/zhanggaoyuan/zh_CN/index.htm",
-      "fetched": "2026-10-21"
+      "fetched": "2026-10-21",
+      "asStudent": 1
     },
     {
       "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-033",
@@ -6323,6 +6324,23 @@
       "asMentor": 1
     },
     {
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-%E7%8E%8B%E9%9F%AB%E4%BD%B3",
+      "@type": [
+        "crm:E21_Person",
+        "schema:Person"
+      ],
+      "name": "王韫佳",
+      "kind": "external",
+      "jobTitle": "外源导师",
+      "affiliation": "外源导师",
+      "knowsAbout": [
+        "汉语言文字学（据答辩公告所载专业）"
+      ],
+      "description": "北京大学中国语言文学系博士生导师（据 2023-05-23 博士论文答辩公告导师栏）；具体职称与研究方向待补，不据姓名推测。",
+      "bioConfidence": "中",
+      "asMentor": 1
+    },
+    {
       "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=master-003",
       "@type": [
         "crm:E21_Person",
@@ -8704,6 +8722,34 @@
           "@type": "bnu:Evidence",
           "description": "2011年于北京师范大学文学院获得学士学位，后进入中文信息处理研究所攻读硕士和博士学位，师从晋耀红教授、许嘉璐教授。",
           "url": "https://icip.bnu.edu.cn/szdw/zrjs/be2f880b25c54e68b81254a50cf69150.htm"
+        }
+      ]
+    },
+    {
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-032#edge-ext-王韫佳",
+      "@type": [
+        "crm:E7_Activity",
+        "schema:Event"
+      ],
+      "name": "王韫佳 → 张高媛（博士）",
+      "student": {
+        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-032",
+        "name": "张高媛"
+      },
+      "mentor": {
+        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=ext-%E7%8E%8B%E9%9F%AB%E4%BD%B3",
+        "name": "王韫佳"
+      },
+      "relType": "博士",
+      "strength": "直接",
+      "source": [
+        "学者库既有边（北京大学研究生院博士论文答辩公告）"
+      ],
+      "evidence": [
+        {
+          "@type": "bnu:Evidence",
+          "description": "北京大学研究生院「博士论文答辩」公告：「张高媛　王韫佳　中国语言文学系　汉语言文字学　清末以来北京话的押韵实践与当代北京话押韵感知研究　20230523 09:00　中文系人文学苑115室」。按：这是答辩公告，答辩时间不等于学位授予年，故年份留空；导师据公告导师栏，论文题据公告原题照录。",
+          "url": "https://grs.pku.edu.cn/sjdj/bs/index275.htm"
         }
       ]
     },
