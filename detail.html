@@ -80,6 +80,26 @@
     font-family: var(--f-sans); font-size: 10px; color: var(--faint);
     border: 1px solid var(--line-soft); padding: 0 5px; margin-left: 6px; white-space: nowrap;
   }
+  /* 证据层：与师承世表节点卡同一口径（等级徽标 + 原文 + 来源链接） */
+  .rel-item-full { display: block; }
+  .ri-head { display: flex; align-items: baseline; gap: 8px; flex-wrap: wrap; }
+  .r-badges { display: inline-flex; gap: 4px; align-items: baseline; flex-wrap: wrap; }
+  .r-year { font-family: var(--f-sans); font-size: 11.5px; color: var(--muted); font-variant-numeric: tabular-nums; }
+  .ri-type, .ri-weak {
+    font-family: var(--f-sans); font-size: 10px; line-height: 1.6;
+    border: 1px solid var(--line-soft); border-radius: 2px; padding: 0 5px;
+    color: var(--muted); white-space: nowrap;
+  }
+  .ri-weak { color: var(--vermillion); border-color: rgba(168,62,48,.28); }
+  .ri-memoir { color: var(--accent); border-color: rgba(176,141,63,.4); }
+  .r-channel, .r-flag, .r-ev {
+    font-size: 12.5px; line-height: 1.8; color: var(--ink-2);
+    margin-top: 5px; padding-left: 9px; border-left: 2px solid var(--line-soft);
+  }
+  .r-channel b, .r-flag b { color: var(--ink); font-weight: 600; margin-right: 6px; }
+  .r-flag { border-left-color: var(--vermillion); background: var(--gold-wash); padding: 6px 9px; }
+  .r-ev-link { color: var(--accent); margin-left: 6px; white-space: nowrap; }
+  body.dark .r-flag { background: rgba(176,141,63,.14); }
   .bio-box { font-size: 14.5px; line-height: 2.05; white-space: pre-wrap; color: var(--ink-2); }
   .interest-line {
     font-size: 13.5px; line-height: 1.95; color: var(--ink-2); margin: 2px 0;
@@ -181,6 +201,9 @@
   });
 
   // 有详情页的才做链接；库外节点（ext-xxx）点了会 404，这里改成纯文本 + 标记
+  // 与「师承世表」节点卡同一口径：每条边都带证据强度、原文与来源链接。
+  // 早期详情页只列「姓名 · 类型 · 年份」，同一人在两页看到的证据详略不同，
+  // 这里把世表的证据层同步过来，避免名录页读起来像「已核定的定论」。
   const relOf = e => {
     const otherId = e.student === id ? e.mentor : e.student;
     const o = all[otherId];
@@ -188,9 +211,23 @@
     const nameHtml = o
       ? `<a class="r-name" href="detail.html?id=${encodeURIComponent(otherId)}">${BNU.esc(label)}</a>`
       : `<span class="r-name">${BNU.esc(label)}</span><span class="ext">库外</span>`;
-    return `<div class="rel-item">
-      <span>${nameHtml}</span>
-      <span class="r-rel">${BNU.esc(e.type || "")}${e.year ? ` · ${e.year}` : ""}</span>
+    const strength = e.strength || "";
+    const grade = BNU.edgeGrade(e);
+    const badges = [
+      `<span class="ri-type">${BNU.esc(e.type || "")}</span>`,
+      strength && strength !== "直接" ? `<span class="ri-weak${strength === "回忆转述" ? " ri-memoir" : ""}">${BNU.esc(strength)}</span>` : "",
+      grade && grade !== "强" ? `<span class="ri-weak ri-grade">证据·${BNU.esc(grade)}</span>` : "",
+    ].filter(Boolean).join("");
+    const evs = (e.evidence || []).map(ev => {
+      const url = /^https?:\/\//.test(ev.url || "") ? ev.url : "";
+      const link = url ? `<a class="r-ev-link" href="${BNU.esc(url)}" target="_blank" rel="noopener">来源 ↗</a>` : "";
+      return `<div class="r-ev">${BNU.esc(ev.text || "")}${link}</div>`;
+    }).join("");
+    const note = e.flag ? `<div class="r-flag"><b>特别说明</b>${BNU.esc(e.flag)}</div>` : "";
+    const channel = e.channel ? `<div class="r-channel"><b>传承载体</b>${BNU.esc(e.channel)}</div>` : "";
+    return `<div class="rel-item rel-item-full">
+      <div class="ri-head"><span>${nameHtml}</span><span class="r-badges">${badges}</span>${e.year ? `<span class="r-year">${e.year}</span>` : ""}</div>
+      ${channel}${note}${evs}
     </div>`;
   };
 
