@@ -53,9 +53,9 @@
   "@id": "https://sitting-forgetting.github.io/bnu-scholars/data/lineage.jsonld",
   "@type": "schema:Dataset",
   "name": "京师学林 · 北师大中文系师承谱系（Linked Data 导出）",
-  "description": "269 条师承传承事件（每条挂证据原文与来源 URL）与 336 位谱系人物。与 site/data/lineage.js 同源生成，只含库内已存储字段，不做推断性补写；无年份的边保持无 startDate（留空即结论）。",
-  "dateModified": "2026-12-08",
-  "version": "v20261208",
+  "description": "270 条师承传承事件（每条挂证据原文与来源 URL）与 336 位谱系人物。与 site/data/lineage.js 同源生成，只含库内已存储字段，不做推断性补写；无年份的边保持无 startDate（留空即结论）。",
+  "dateModified": "2026-12-09",
+  "version": "v20261209",
   "usageInfo": "https://sitting-forgetting.github.io/bnu-scholars/data-sources.html",
   "@graph": [
     {
@@ -929,10 +929,10 @@
         "@value": "2007",
         "@type": "xsd:gYear"
       },
-      "description": "籍贯据人工核实：吕黎，北京师范大学文学院教授，博士，蕲春县蕲州镇东长街人。（感谢网友RUP的报料）　｜籍贯　｜微信公众号「蕲春莲荧」（蕲春本地文化号）「蕲春教授群英录之一百六十六，吕黎」　｜http://mp.weixin.qq.com/s?__biz=MzAwNTQ5MTA4NQ==&mid=2247495365&idx=1&sn=",
+      "description": "籍贯据人工核实：吕黎，北京师范大学文学院教授，博士，蕲春县蕲州镇东长街人。（感谢网友RUP的报料）　｜籍贯　｜微信公众号「蕲春莲荧」（蕲春本地文化号）「蕲春教授群英录之一百六十六，吕黎」　｜http://mp.weixin.qq.com/s?__biz=MzAwNTQ5MTA4NQ==&mid=2247495365&idx=1&sn=　｜硕士师承补录（2026-12-09）　｜据用户提供的北京师范大学学位论文管理系统题录深链，吕黎硕士导师为罗钢；该系统详情页需登录，本库自动核验流程未能逐字读取题录字段，页码与题名待补，暂列间接档。官网可核求学时段：北师大文学院教师主页记「1992 年和 1998 年在北京师范大学中文系获得文学学士和文学硕士，2007 年在 University of Massachusetts Amherst 获得比较文学博士学位」。特别排除：网络所见《先锋小说人物研究》（中文系 97 级，导师罗钢，2000 年 5 月）封面作者为梁晶，非吕黎，未采作证据。　｜题录：https://etdlib.bnu.edu.cn/detail?keyid=1N5ZnZBuUhpvqOjEdnT0%2FEdl%2Fn0cBo1wIHmbEFZH31w%3D　｜求学时段：https://wxy.bnu.edu.cn/yjdw/wyxyjs/176fea1ae4df4d1e95ff4514fef639dd.htm",
       "recordSource": "https://wxy.bnu.edu.cn/yjdw/wyxyjs/176fea1ae4df4d1e95ff4514fef639dd.htm",
       "fetched": "2026-10-21",
-      "asStudent": 1
+      "asStudent": 2
     },
     {
       "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-040",
@@ -3873,6 +3873,7 @@
       "url": "https://www.zhongwen.tsinghua.edu.cn/info/1192/1865.htm",
       "recordSource": "https://m.thepaper.cn/yidian_promDetail.jsp?contid=2551434&from=yidian",
       "fetched": "2026-12-07",
+      "asMentor": 1,
       "asStudent": 1
     },
     {
@@ -9213,6 +9214,35 @@
           "@type": "bnu:Evidence",
           "description": "论哈贝马斯的艺术理论：视域关涉的可能性｜汪尧翀｜曹卫东｜文学院｜2016",
           "url": "https://etdlib.bnu.edu.cn/"
+        }
+      ]
+    },
+    {
+      "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-039#edge-bnu-191",
+      "@type": [
+        "crm:E7_Activity",
+        "schema:Event"
+      ],
+      "name": "罗钢 → 吕黎（硕士）",
+      "student": {
+        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-039",
+        "name": "吕黎"
+      },
+      "mentor": {
+        "@id": "https://sitting-forgetting.github.io/bnu-scholars/lineage.html?id=bnu-191",
+        "name": "罗钢"
+      },
+      "relType": "硕士",
+      "strength": "间接",
+      "channel": "硕士阶段（北京师范大学中文系；1998 年获硕士学位；题录原文待逐字复核）",
+      "source": [
+        "学者库既有边（用户提供线索（北师大学位论文管理系统题录；页面需登录未复核））"
+      ],
+      "evidence": [
+        {
+          "@type": "bnu:Evidence",
+          "description": "用户提供的北京师范大学学位论文管理系统（etdlib.bnu.edu.cn）题录深链记吕黎硕士导师为罗钢。该系统详情页需登录，本库自动核验流程未能逐字读取导师栏等字段，题名与页码待补，暂列间接档。旁证只核求学时段、不写导师姓名：北师大文学院教师主页记吕黎「1992 年和 1998 年在北京师范大学中文系获得文学学士和文学硕士，2007 年在 University of Massachusetts Amherst 获得比较文学博士学位」；罗钢 1988 年获北师大文艺学博士学位后留校，1993 年破格晋升教授，1998 年时在北师大中文系任教，时点吻合。排除误配：网络公开副本《先锋小说人物研究》（导师罗钢，中文系 97 级，2000 年 5 月）封面作者为梁晶，非吕黎。",
+          "url": "https://etdlib.bnu.edu.cn/detail?keyid=1N5ZnZBuUhpvqOjEdnT0%2FEdl%2Fn0cBo1wIHmbEFZH31w%3D"
         }
       ]
     },

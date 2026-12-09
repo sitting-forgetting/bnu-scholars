@@ -1,6 +1,6 @@
 /* 由 scripts/build_lineage_data.py 自动生成，请勿手改 */
 window.LINEAGE_DATA = {
- "generatedAt": "2026-12-08",
+ "generatedAt": "2026-12-09",
  "nodes": [
   {
    "id": "bnu-001",
@@ -575,7 +575,7 @@ window.LINEAGE_DATA = {
   {
    "id": "bnu-039",
    "asMentor": 0,
-   "asStudent": 1,
+   "asStudent": 2,
    "name": "吕黎",
    "kind": "scholar",
    "title": "副教授",
@@ -2689,7 +2689,7 @@ window.LINEAGE_DATA = {
   },
   {
    "id": "bnu-191",
-   "asMentor": 0,
+   "asMentor": 1,
    "asStudent": 1,
    "name": "罗钢",
    "kind": "scholar",
@@ -6392,6 +6392,24 @@ window.LINEAGE_DATA = {
     "学位论文库题录（按「作者」字段检索本人，2026-10-28）"
    ],
    "channel": ""
+  },
+  {
+   "student": "bnu-039",
+   "mentor": "bnu-191",
+   "year": null,
+   "type": "硕士",
+   "strength": "间接",
+   "evidence": [
+    {
+     "text": "用户提供的北京师范大学学位论文管理系统（etdlib.bnu.edu.cn）题录深链记吕黎硕士导师为罗钢。该系统详情页需登录，本库自动核验流程未能逐字读取导师栏等字段，题名与页码待补，暂列间接档。旁证只核求学时段、不写导师姓名：北师大文学院教师主页记吕黎「1992 年和 1998 年在北京师范大学中文系获得文学学士和文学硕士，2007 年在 University of Massachusetts Amherst 获得比较文学博士学位」；罗钢 1988 年获北师大文艺学博士学位后留校，1993 年破格晋升教授，1998 年时在北师大中文系任教，时点吻合。排除误配：网络公开副本《先锋小说人物研究》（导师罗钢，中文系 97 级，2000 年 5 月）封面作者为梁晶，非吕黎。",
+     "url": "https://etdlib.bnu.edu.cn/detail?keyid=1N5ZnZBuUhpvqOjEdnT0%2FEdl%2Fn0cBo1wIHmbEFZH31w%3D"
+    }
+   ],
+   "sources": [
+    "学者库既有边（用户提供线索（北师大学位论文管理系统题录；页面需登录未复核））"
+   ],
+   "channel": "硕士阶段（北京师范大学中文系；1998 年获硕士学位；题录原文待逐字复核）",
+   "flag": "题录待逐字复核：硕士导师为罗钢据用户提供的北师大学位论文管理系统（etdlib.bnu.edu.cn）题录深链；该系统详情页需登录，题录字段未能逐字读取，题名与页码待补，暂列间接档。北师大文学院官网可核吕黎 1992、1998 年获北师大中文系学士、硕士，2007 年获 UMass Amherst 比较文学博士；罗钢时任北师大中文系教授，时点吻合但旁证不写导师姓名。特别排除：网络所见《先锋小说人物研究》（导师罗钢，中文系 97 级，2000 年 5 月）封面作者为梁晶，非吕黎，未采作证据。"
   },
   {
    "student": "bnu-039",
@@ -19305,8 +19323,8 @@ window.LINEAGE_DATA = {
   }
  ],
  "stats": {
-  "edges": 269,
-  "fromLibrary": 104,
+  "edges": 270,
+  "fromLibrary": 105,
   "fromSearch": 165,
   "scholarNodes": 192,
   "masterNodes": 28,
@@ -19317,7 +19335,7 @@ window.LINEAGE_DATA = {
   "memoirEdges": 7,
   "relTypes": {
    "博士": 150,
-   "硕士": 70,
+   "硕士": 71,
    "受业": 18,
    "博士后": 11,
    "就学期间受教": 9,
