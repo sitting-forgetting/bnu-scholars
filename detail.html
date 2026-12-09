@@ -128,9 +128,9 @@
 </main>
 <div id="site-footer"></div>
 
-<script src="data/scholars.js?v=202612091426"></script>
-<script src="data/lineage.js?v=202612091426"></script>
-<script src="data/media.js?v=202612091426"></script>
+<script src="data/scholars.js?v=202612091441"></script>
+<script src="data/lineage.js?v=202612091441"></script>
+<script src="data/media.js?v=202612091441"></script>
 <script src="js/common.js"></script>
 <script>
 (function () {
@@ -142,6 +142,18 @@
   const all = {};
   (data.scholars || []).forEach(s => { all[s.id] = { ...s, _kind: s.external ? "external" : "scholar" }; });
   (data.masters || []).forEach(m => { all[m.id] = { ...m, _kind: "master" }; });
+  // 世表节点可能带本校任职导师的展示标签（如北师大老校长陈垣），
+  // 用同 ID 覆盖到名录对象上，避免详情页仍写「外源导师／外处他任」。
+  ((window.LINEAGE_DATA && window.LINEAGE_DATA.nodes) || []).forEach(n => {
+    if (all[n.id] && (n.roleLabel || n.affiliation)) {
+      Object.assign(all[n.id], {
+        roleLabel: n.roleLabel || all[n.id].roleLabel,
+        affiliation: n.affiliation || all[n.id].affiliation,
+        title: n.title || all[n.id].title,
+        org: n.org || all[n.id].org,
+      });
+    }
+  });
   const s = all[id];
   const box = document.getElementById("detail");
 
@@ -236,14 +248,17 @@
     .map(e => `<div class="tl-item"><span class="year">${e.year || "—"}</span><span class="evt">${BNU.esc(e.text)}</span></div>`).join("");
   // 空字段就地解释：缺席的原因写在缺席现场，而不是让评审去三跳之外的数据来源页找答案
   const emptyNote = s._kind === "external"
-    ? `外源导师仅作谱系身份锚点，履历与代表作不在采集范围（<a href="data-sources.html">见数据来源页</a>）。`
+    ? (s.roleLabel && s.affiliation === "本校"
+        ? `${BNU.esc(s.roleLabel)}仅作谱系身份锚点，履历与代表作不在本库采集范围（<a href="data-sources.html">见数据来源页</a>）。`
+        : `外源导师仅作谱系身份锚点，履历与代表作不在采集范围（<a href="data-sources.html">见数据来源页</a>）。`)
     : s._kind === "master"
       ? (s.note ? "" : `先贤材料以官网先贤栏生平为准，履历与代表作未另采集（<a href="data-sources.html">见数据来源页</a>）。`)
       : ((career || works || s.note) ? "" : `官网未系统著录履历与代表作，本库不做补写——留空即结论（<a href="data-sources.html">见数据来源页</a>）。`);
 
-  const kindLabel = s._kind === "master" ? "先贤名师" : s._kind === "external" ? "外源导师" : "本库学者";
+  const extLabel = s.roleLabel || "外源导师";
+  const kindLabel = s._kind === "master" ? "先贤名师" : s._kind === "external" ? extLabel : "本库学者";
   const kindTag = s._kind === "master" ? '<span class="master-tag">先贤名师</span>'
-    : s._kind === "external" ? '<span class="master-tag">外源导师</span>' : "";
+    : s._kind === "external" ? `<span class="master-tag">${BNU.esc(extLabel)}</span>` : "";
 
   const portrait = BNU.portrait(id);
   const heroFace = portrait

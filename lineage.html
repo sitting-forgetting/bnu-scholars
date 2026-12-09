@@ -830,8 +830,8 @@
   </div>
 </main>
 
-<script src="data/lineage.js?v=202612091426"></script>
-<script src="data/media.js?v=202612091426"></script>
+<script src="data/lineage.js?v=202612091441"></script>
+<script src="data/media.js?v=202612091441"></script>
 <script src="js/common.js"></script>
 <script>
 (function () {
@@ -881,13 +881,17 @@
   const directEdges = data.edges.filter(e => e.strength === "直接").length;
   const gradeTally = BNU.gradeTally(data.edges);
   const leadEl = document.getElementById("lead");
+  // 导师节点里可能有个别本校任职者（如北师大老校长陈垣），统计仍按数据分类计入，
+  // 但在悬停提示里点明，免得被读成「全部在校外」。
+  const localExternal = data.nodes.filter(n => n.kind === "external" && n.affiliation === "本校");
+  const extNote = localExternal.length ? `（其中 ${localExternal.length} 位本校任职：${localExternal.map(n => n.name).join("、")}）` : "";
   // 顶栏只留读得懂的四项；证据分级与同事关系的细账挂在悬停提示与「结构」抽屉里
   leadEl.textContent =
     data.stats.edges + " 条师承 · " + data.stats.scholarNodes + " 位本库学者 · " +
     data.stats.masterNodes + " 位先贤 · " + data.stats.externalNodes + " 位库外导师";
   leadEl.title =
     data.stats.edges + " 条师承关系 · " + data.stats.scholarNodes + " 位本库学者 · " +
-    data.stats.masterNodes + " 位先贤 · " + data.stats.externalNodes + " 位外源导师 · " +
+    data.stats.masterNodes + " 位先贤 · " + data.stats.externalNodes + " 位外源导师" + extNote + " · " +
     "证据分级 强 " + gradeTally["强"] + " · 中 " + gradeTally["中"] + " · 弱 " + gradeTally["弱"] + "（默认隐藏） · " +
     directEdges + " 条直接证据 · " + data.stats.colleagueEdges + " 条同事关系（可叠加）";
   const ovCount = document.getElementById("ov-edge-count");
@@ -1639,7 +1643,7 @@
       const orgDot = el("circle", { cx: n.kind === "master" ? (compact ? 10 : 12) : (compact ? 8 : 10), cy: markY, r: compact ? 2.2 : 2.6, fill: os.hollow ? "var(--paper)" : os.color, stroke: os.color, "stroke-width": 1 }, g);
       const orgTip = el("title", {}, orgDot);   // 圆点是纯颜色编码，补文字说明（色觉障碍友好）
       orgTip.textContent = n.kind === "master" ? "先贤（曾执教本校）"
-        : n.kind === "external" ? "外处他任 / 外源（不在本库任职）"
+        : n.kind === "external" ? (n.roleLabel && n.affiliation === "本校" ? `${n.roleLabel}（本校任职）` : "外处他任 / 外源（不在本库任职）")
         : "本校任职";
       // 兼师从角标（◆）：该学生另有多位导师（图中虚线次父边）。点击飞往其中一位并高亮，再点轮换。
       const otherMentors = mentorsOf[n.id].filter(m => m !== mainParentMap[n.id]);
@@ -1704,7 +1708,7 @@
       // 键盘可达：Tab 走到卡片，Enter/Space 等同点击
       g.setAttribute("tabindex", "0");
       g.setAttribute("role", "button");
-      g.setAttribute("aria-label", n.name + "，" + (n.kind === "master" ? "先贤" : n.kind === "external" ? "外源导师" : "本库学者") + (n.year ? "，入谱 " + n.year + " 年" : "") + "，门下 " + n.asMentor + " 人");
+      g.setAttribute("aria-label", n.name + "，" + (n.kind === "master" ? "先贤" : n.kind === "external" ? (n.roleLabel || "外源导师") : "本库学者") + (n.year ? "，入谱 " + n.year + " 年" : "") + "，门下 " + n.asMentor + " 人");
       // 单击卡片 = 只看右侧信息，不动图结构；展开/收起交给下方 tg 开关
       const activate = () => { showNode(n.id); };
       g.addEventListener("click", ev => { ev.stopPropagation(); activate(); });
@@ -1896,7 +1900,7 @@
     const avatar = portrait
       ? `<div class="avatar has-img" style="--focus:${esc(portrait.focus)}" title="肖像来源见「先贤名师」影像节"><img src="${esc(portrait.file)}" alt="${esc(n.name)}肖像"></div>`
       : `<div class="avatar" style="background:${color}">${esc(n.name.slice(0, 1))}</div>`;
-    const kindLabel = n.kind === "master" ? "先贤" : (n.kind === "external" ? "外源导师" : "本库学者");
+    const kindLabel = n.kind === "master" ? "先贤" : (n.kind === "external" ? (n.roleLabel || "外源导师") : "本库学者");
     const meta = [n.title, n.org, n.discipline].filter(Boolean).map(esc).join(" · ") || "—";
     const mentors = data.edges.filter(e => e.student === id);
     const students = data.edges.filter(e => e.mentor === id);
@@ -1904,7 +1908,9 @@
       <div class="ext-note">
         <b>${esc(n.identity || "身份待考")}</b>${n.bioConfidence && n.bioConfidence !== "无" ? "（来源置信：" + esc(n.bioConfidence) + "）" : ""}
         ${n.bioSource ? `<br/><a href="${esc(n.bioSource)}" target="_blank" rel="noopener">身份来源</a>` : ""}
-        <br/>该导师为学者库外源人物（据公开文献确认其师承关系，尚未收入学者名录）。
+        <br/>${n.roleLabel && n.affiliation === "本校"
+          ? `该导师为${esc(n.roleLabel)}，据公开文献确认其师承关系；因不属文学院官网「先贤名师」名单、亦非中文系在录学者，故在本库以导师节点收录，不计入外源导师。`
+          : `该导师为学者库外源人物（据公开文献确认其师承关系，尚未收入学者名录）。`}
       </div>` : "";
     const flagBlock = n.flag ? `<div class="node-flag"><b>特别说明</b>${esc(n.flag)}</div>` : "";
     infoCard.setAttribute("data-pinned", "1");
