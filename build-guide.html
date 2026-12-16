@@ -184,6 +184,12 @@
         <td>世表每条边侧栏可点开，对照原页面回查</td>
       </tr>
       <tr>
+        <td>世表问句</td>
+        <td>不参与。搜索框里的问句（如「童庆炳的学生」「罗钢 黄药眠」「1993 年」）由写死的模板比对完成：先在人名索引里认人，再按六个疑问词族（门下 / 师承 / 关系 / 年份 / 机构 / 规模）折成一次查询。无模型、无外部接口、不生成任何文字，答案就是库内那几条边</td>
+        <td>划定只答五类库内可答的问题；答不出的（如「黄药眠的导师」）一律回「没有」，并注明「不等于没有，可能是尚未建边」</td>
+        <td>tests/test_qa.js 共 23 项：逐条把答案里的数字与 site/data/lineage.js 现场比对；答案中的计数全部运行时计算，页面不存数字</td>
+      </tr>
+      <tr>
         <td>肖像背景分离</td>
         <td>macOS Vision 框架做前景分割（设备端推理，非生成式），输出透明底剪影供人物卡使用</td>
         <td>逐张验收：9 张采用，6 张因脸部缺损、头顶残缺或残底弃用；椭圆旧影改逐行扫描轮廓生成 alpha；胸像再做头顶线对齐</td>
@@ -222,7 +228,7 @@
       <tr>
         <td rowspan="2">二级 · 领域</td>
         <td><a href="lineage.html">师承世表</a> · <a href="masters.html">先贤名师</a> · <a href="timeline.html">学科时间线</a></td>
-        <td>具体是哪些人、哪些年份、哪些家族？分布形态如何？</td>
+        <td>具体是哪些人、哪些年份、哪些师门？分布形态如何？</td>
       </tr>
       <tr>
         <td><a href="data-sources.html">数据来源</a> · <a href="compass.html">学术方向探索</a></td>
@@ -268,8 +274,8 @@
 </main>
 <div id="site-footer"></div>
 
-<script src="data/scholars.js?v=202612091441"></script>
-<script src="data/lineage.js?v=202612091441"></script>
+<script src="data/scholars.js?v=202612091426"></script>
+<script src="data/lineage.js?v=202612091426"></script>
 <script src="js/common.js"></script>
 <script>
 (function () {

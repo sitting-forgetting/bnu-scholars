@@ -189,13 +189,13 @@
   add("二级学科", s.discipline ? `<span class="tag discipline" style="background:${color}">${BNU.esc(s.discipline)}</span>` : "");
   // 研究方向：官网有的填关键词、有的填整句话。短词做标签，长句单独成行，
   // 否则一个 40 字的句子被塞进药丸里，既读不了也撑破版面
-  const interests = (s.interests || []).filter(Boolean);
+  const interests = (s.interests || []).map(t => String(t).replace(/^[\s：:、，,；;]+/, "")).filter(Boolean);
   const shortTags = interests.filter(t => t.length <= 14);
   const longLines = interests.filter(t => t.length > 14);
   add("研究方向", [
     shortTags.map(t => `<span class="tag">${BNU.esc(t)}</span>`).join(" "),
     longLines.map(t => `<div class="interest-line">${BNU.esc(t)}</div>`).join(""),
-  ].filter(Boolean).join(""));
+  ].filter(Boolean).join("") || '<span style="color:var(--faint);font-size:13px">官网未载</span>');
   add("生卒年", s._kind === "master" ? `${s.birth || "?"}–${s.death || "?"}` : (s.birth ? `${s.birth} 年生` : ""));
   add("籍贯", BNU.esc(s.birthplace));
   add("主要求学地", BNU.esc(s.studyProv));

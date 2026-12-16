@@ -12,7 +12,6 @@
   html, body { height: 100%; }
   body.app {
     height: 100dvh; overflow: hidden; display: flex; flex-direction: column;
-    --header-h: 46px;
     --hud-bg: rgba(255, 254, 251, .86);
     --hud-solid: #fffefb;
     --hud-line: rgba(23, 25, 22, .13);
@@ -32,13 +31,7 @@
     --jade: #4cc39a;
   }
   body.app #site-header { position: relative; flex: none; height: auto; }
-  body.app .header-inner { max-width: none; padding: 0 14px; gap: 14px; }
-  body.app .brand-text em { display: none; }
-  body.app .brand .seal { width: 25px; height: 25px; }
-  body.app .brand-text strong { font-size: 16px; letter-spacing: 2px; }
-  body.app .main-nav { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; height: auto; min-height: 34px; }
-  body.app .main-nav::-webkit-scrollbar { display: none; }
-  body.app .main-nav a { padding: 0 9px; font-size: 12.5px; white-space: nowrap; }
+  /* 页眉宽度、字号一律沿用 shared.css（max-width 1440 / padding 0 32px），和其他页对齐，不再单独收窄 */
   body.app.fs #site-header { display: none; }
   #app { position: relative; flex: 1 1 auto; min-height: 0; overflow: hidden; }
 
@@ -147,6 +140,17 @@
   .mini-btn.primary:hover { background: var(--accent); color: #fff; }
   .mini-btn.warn:hover { border-color: var(--vermillion); color: var(--vermillion); background: rgba(201,40,32,.08); }
   .search-wrap { position: relative; flex: 1 1 260px; min-width: 170px; max-width: 420px; }
+  /* 语音提问：搜索框右侧的小麦克风（没有讯飞配置时不显示） */
+  .q-mic {
+    position: absolute; right: 3px; top: 50%; transform: translateY(-50%);
+    width: 26px; height: 26px; display: none; align-items: center; justify-content: center;
+    border: 0; border-radius: 3px; background: none; color: var(--muted); cursor: pointer; padding: 0;
+  }
+  .q-mic.on { display: inline-flex; }
+  .q-mic:hover { color: var(--accent); background: var(--accent-wash); }
+  .q-mic.rec { color: var(--vermillion); background: rgba(201,40,32,.10); animation: micPulse 1s infinite; }
+  @keyframes micPulse { 50% { opacity: .45; } }
+  .search-wrap.has-mic input[type="text"] { padding-right: 34px; }
   .search-pop { position: absolute; left: 0; right: 0; top: calc(100% + 5px); background: var(--hud-solid); border: 1px solid var(--hud-line); border-radius: 3px; box-shadow: 0 16px 40px rgba(23,25,22,.20); max-height: min(330px, 60dvh); overflow: auto; z-index: 40; display: none; }
   .sp-item { display: flex; align-items: baseline; gap: 10px; padding: 8px 12px; cursor: pointer; border-bottom: 1px solid var(--line-soft); }
   .sp-item:last-child { border-bottom: none; }
@@ -154,6 +158,42 @@
   .sp-name { font-family: var(--f-serif); font-size: 14px; font-weight: 700; letter-spacing: .5px; }
   .sp-meta { font-family: var(--f-sans); font-size: 11px; color: var(--muted); margin-left: auto; text-align: right; }
   .sp-empty { padding: 12px; font-family: var(--f-sans); font-size: 12.5px; color: var(--muted); }
+  /* 问一句：答案卡（沿用搜索面板的容器与投影） */
+  .search-pop.qa-pop { width: min(560px, calc(100vw - 28px)); right: auto; max-height: min(460px, 70dvh); padding-bottom: 4px; }
+  /* 搜索提示：输入框空着时给几句能直接点的问法 */
+  .search-pop.hint-pop { width: min(520px, calc(100vw - 28px)); right: auto; padding: 7px 12px 9px; }
+  .hint-grp { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; padding: 4px 0; }
+  .hint-t { font-family: var(--f-sans); font-size: 10.5px; color: var(--faint); min-width: 44px; }
+  .hint-chip { font-family: var(--f-sans); font-size: 12px; color: var(--ink-2); background: none; border: 1px solid var(--line-soft); border-radius: 3px; padding: 3px 8px; cursor: pointer; }
+  .hint-chip:hover { border-color: var(--accent); color: var(--accent); background: var(--accent-wash); }
+  .hint-foot { margin-top: 5px; padding-top: 6px; border-top: 1px solid var(--line-soft); font-family: var(--f-sans); font-size: 10.5px; color: var(--faint); }
+  .qa-head { padding: 10px 12px 7px; font-family: var(--f-serif); font-size: 13.5px; color: var(--ink); line-height: 1.65; }
+  .qa-head b { color: var(--accent-dark); letter-spacing: .5px; }
+  .qa-head .qa-n { font-family: var(--f-sans); font-size: 11px; font-weight: 400; color: var(--muted); margin-left: 6px; }
+  .qa-row { display: flex; align-items: baseline; gap: 8px; padding: 5px 12px; cursor: pointer; border-top: 1px solid var(--line-soft); }
+  .qa-row:hover { background: var(--paper-2); }
+  .qa-row:hover .qa-meta::after { content: " ↗"; color: var(--accent); }
+  .qa-row.static { cursor: default; }
+  .qa-row.static:hover { background: none; }
+  .qa-nm { font-family: var(--f-serif); font-size: 13px; font-weight: 700; letter-spacing: .3px; }
+  .qa-meta { font-family: var(--f-sans); font-size: 11px; color: var(--muted); margin-left: auto; text-align: right; }
+  .qa-foot { position: sticky; bottom: 0; padding: 7px 12px 5px; font-family: var(--f-sans); font-size: 10.5px; color: var(--faint); line-height: 1.7; background: inherit; box-shadow: 0 -1px 0 var(--line-soft); }
+  .qa-empty { padding: 11px 12px 12px; font-family: var(--f-sans); font-size: 12.5px; color: var(--muted); line-height: 1.85; }
+  .qa-empty b { color: var(--ink-2); }
+  .qa-hint { color: var(--faint); }
+  /* 答案卡底部：朗读 / 问星火 */
+  .qa-acts { display: flex; justify-content: flex-end; gap: 6px; padding: 6px 12px 8px; border-top: 1px solid var(--line-soft); }
+  .qa-say, .sp-ask button, .qa-spark .qa-again {
+    font-family: var(--f-sans); font-size: 11.5px; border: 1px solid var(--hud-line); background: none;
+    border-radius: 3px; padding: 3px 9px; cursor: pointer; color: var(--muted);
+  }
+  .qa-say:hover, .sp-ask button:hover { border-color: var(--accent); color: var(--accent); }
+  .qa-say.on { color: var(--vermillion); border-color: var(--vermillion); }
+  .sp-ask { padding: 8px 12px; border-top: 1px solid var(--line-soft); }
+  .qa-spark { padding: 9px 12px 10px; border-top: 1px solid var(--line-soft); font-size: 12.5px; line-height: 1.85; color: var(--ink-2); }
+  .qa-spark .tag-s { font-family: var(--f-sans); font-size: 10.5px; color: var(--gold-deep); border: 1px solid #e3d3b0; border-radius: 2px; padding: 0 5px; margin-right: 6px; white-space: nowrap; }
+  .qa-spark .qa-src { display: block; margin-top: 6px; font-family: var(--f-sans); font-size: 10.5px; color: var(--faint); }
+  body.dark .qa-row:hover { background: #242721; }
   /* 暗色主题 */
   body.dark {
     --bg: #141613; --paper: #1c1e1a; --paper-2: #242721; --ink: #e8e9e3; --ink-2: #c3c6bd;
@@ -323,7 +363,7 @@
   .stage-legend .lg-item.off { opacity: .32; text-decoration: line-through; }
   .stage-legend .ln { display: inline-block; width: 16px; border-top: 1px solid; margin-right: 4px; vertical-align: 3px; }
   .stage-legend .dot { display: inline-block; width: 7px; height: 7px; border-radius: 50%; margin-right: 4px; vertical-align: 0; }
-  /* ---- 右抽屉：节点信息 / 主要家族 / 结构速览，点卡片滑出 ---- */
+  /* ---- 右抽屉：节点信息 / 主要师门 / 结构速览，点卡片滑出 ---- */
   .hud-right {
     position: absolute; right: 12px; top: 64px; bottom: calc(var(--nav-h) + 12px); width: var(--drawer-w);
     z-index: 26; display: flex; flex-direction: column; overflow: hidden;
@@ -505,7 +545,9 @@
   .path-bar .pb-result .hop { color: var(--muted); font-size: 11px; margin: 0 4px; }
   .path-bar .pb-result b { color: var(--accent-dark); font-family: var(--f-serif); letter-spacing: .5px; }
   /* 路径高亮：非路径节点淡出 */
-  #shitu.path-mode .node:not(.on-path) { opacity: .13; }
+  #path-labels { position: absolute; inset: 0; pointer-events: none; overflow: hidden; z-index: 2; }
+  #path-labels .pl { position: absolute; transform: translate(-50%, -100%); white-space: nowrap; font-family: var(--f-sans); font-size: 12px; line-height: 1; padding: 3px 7px; border-radius: 3px; background: #fbf3dd; border: 1px solid #c9a227; color: var(--ink); box-shadow: 0 2px 8px rgba(23,25,22,.16); }
+  #shitu.path-mode .node:not(.on-path):not(.selected) { opacity: .13; }
   #shitu.path-mode .node.on-path .card-face { fill: #fbf3dd; stroke: #c9a227; stroke-width: 1.5; }
   #shitu .node.on-bridge .card-face { fill: #fbf3dd; stroke: #c9a227; stroke-width: 1.5; }
   .card-bridge-dot { cursor: pointer; }
@@ -632,6 +674,7 @@
   <!-- 画布：铺满整个工作区 -->
   <div id="stage" class="grid" role="group" aria-label="师承世表图谱：可拖拽平移、滚轮缩放">
     <svg id="shitu" xmlns="http://www.w3.org/2000/svg"></svg>
+    <div id="path-labels" aria-hidden="true"></div>
   </div>
 
   <!-- 顶栏：找人 + 全局动作 -->
@@ -642,14 +685,17 @@
       <span class="lead" id="lead"></span>
     </div>
     <div class="search-wrap">
-      <input type="text" id="q" placeholder="找学者：姓名 / 拼音（按 / 聚焦）" autocomplete="off" aria-label="搜索学者">
+      <input type="text" id="q" placeholder="找学者，或问一句：王宁的学生" autocomplete="off" aria-label="搜索学者，或输入问句">
+      <button class="q-mic" id="q-mic" type="button" title="语音提问：点一下说话" aria-label="语音提问">
+        <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="2" width="6" height="12" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v4"/></svg>
+      </button>
       <div class="search-pop" id="search-pop"></div>
     </div>
     <div class="hud-acts">
       <button class="mini-btn primary" id="btn-path" title="任选两人，高亮最短师承链"><span class="btn-i">⇄</span> <span class="btn-t">查师承路径</span></button>
       <button class="mini-btn" id="btn-zhanghuang" title="一键追 章太炎 → 黄侃 → 陆宗达 → 王宁，看每一代靠什么传下去"><span class="btn-i">章</span> <span class="btn-t">章黄一脉</span></button>
       <button class="mini-btn" id="btn-wenyixue" title="一键追 黄药眠 → 童庆炳 → 赵勇，看文艺学一脉如何用师承与博士点传下去"><span class="btn-i">文</span> <span class="btn-t">文艺学一脉</span></button>
-      <button class="mini-btn" id="btn-struct" title="结构速览：家族规模、兼师从的桥、库外导师"><span class="btn-i">▤</span> <span class="btn-t">结构</span></button>
+      <button class="mini-btn" id="btn-struct" title="结构速览：学脉规模、兼师从的桥、库外导师"><span class="btn-i">▤</span> <span class="btn-t">结构</span></button>
       <button class="icon-btn" id="btn-legend" title="图例与线型筛选" aria-label="图例与线型筛选">◩</button>
       <button class="icon-btn" id="btn-drawer" title="节点信息抽屉（I）" aria-label="节点信息抽屉" aria-expanded="false">▥</button>
       <button class="icon-btn" id="btn-tour" title="操作引导（?）" aria-label="操作引导">?</button>
@@ -724,7 +770,7 @@
     <div class="stage-legend" id="stage-legend" aria-label="图例与线型筛选"></div>
   </div>
 
-  <!-- 右抽屉：节点信息 / 主要家族 / 结构速览 -->
+  <!-- 右抽屉：节点信息 / 主要师门 / 结构速览 -->
   <aside class="hud-right" id="drawer" aria-label="节点信息与谱系结构">
     <div class="drawer-hd">
       <h3>谱系细读</h3>
@@ -736,7 +782,7 @@
         <p class="empty">点击世表中的姓名卡片，这里会显示该学者的受业师与门下，每条附原文证据与来源链接。</p>
       </div>
       <div class="side-card" id="family-card">
-        <h3>主要家族</h3>
+        <h3>主要师门</h3>
         <p class="empty" style="margin-bottom:8px">门下三人以上的导师，点击在图中单独高亮其谱系。</p>
         <div class="family-chips" id="family-chips"></div>
       </div>
@@ -799,7 +845,7 @@
     <dl class="ov-grid">
       <div class="ov-row">
         <dt>这张图是什么</dt>
-        <dd><span id="ov-edge-count">全部</span> 条逐条附证据的师承关系，每条标注证据强度（强／中／弱）。纵轴是学位论文年份，横轴按共同导师聚成家族。</dd>
+        <dd><span id="ov-edge-count">全部</span> 条逐条附证据的师承关系，每条标注证据强度（强／中／弱）。纵轴是学位论文年份，横轴按共同导师聚成一支支学脉。</dd>
       </div>
       <div class="ov-row">
         <dt>你可以做什么</dt>
@@ -832,7 +878,11 @@
 
 <script src="data/lineage.js?v=202612091441"></script>
 <script src="data/media.js?v=202612091441"></script>
+<script src="data/scholars.js?v=202612091441"></script>
+<script src="data/works.js"></script>
 <script src="js/common.js"></script>
+<script src="js/iflytek-config.js"></script>
+<script src="js/iflytek.js"></script>
 <script>
 (function () {
   const data = window.LINEAGE_DATA;
@@ -923,7 +973,7 @@
     }
   });
 
-  /* ---- 结构速览：并查集算家族、数根、数桥，全部运行时计算不写死 ---- */
+  /* ---- 结构速览：并查集算学脉（连通分量）、数根、数桥，全部运行时计算不写死 ---- */
   const NET = {};
   (function netStrip() {
     const N = data.nodes, E = data.edges;
@@ -945,14 +995,14 @@
     if (!strip) return;
     NET.fams = fams; NET.byStu = byStu;
     strip.innerHTML =
-      `<button class="ns-stat" type="button" data-key="fam" aria-expanded="false" aria-controls="net-pop"><b>${fams.length}</b> 个师承家族</button>` +
+      `<button class="ns-stat" type="button" data-key="fam" aria-expanded="false" aria-controls="net-pop"><b>${fams.length}</b> 条学脉</button>` +
       `<span>最大分量 <b>${big.length}</b> 人、<b>${rootCount}</b> 个独立源头——多个师门粘连，不是一棵树</span>` +
       `<button class="ns-stat" type="button" data-key="bridge" aria-expanded="false" aria-controls="net-pop"><b>${multi}</b> 位学者师从多人（桥）</button>` +
       `<button class="ns-stat" type="button" data-key="ext" aria-expanded="false" aria-controls="net-pop"><b>${(extEdges / E.length * 100).toFixed(1)}%</b> 的边导师在库外</button>` +
       `<span class="ns-hint">点数字看发现 · 卡片右上 ◆＝兼师从，点击定位另一位导师</span>`;
   })();
 
-  /* ---- 结构发现面板：点速览条数字弹出（家族规模 / 桥名单 / 外源边年代），全部运行时计算 ---- */
+  /* ---- 结构发现面板：点速览条数字弹出（学脉规模 / 桥名单 / 外源边年代），全部运行时计算 ---- */
   const netPop = document.getElementById("net-pop");
   let netPopKey = null;
 
@@ -1014,18 +1064,18 @@
     return NET.cache;
   }
 
-  const NET_TITLES = { fam: "家族规模分布", bridge: "兼师从的桥", ext: "库外导师的年代" };
+  const NET_TITLES = { fam: "学脉规模分布", bridge: "兼师从的桥", ext: "库外导师的年代" };
   function renderNetPop(key) {
     const F = netFindings();
     if (key === "fam") {
       const mx = Math.max(...F.famRows.map(r => r.n));
       netPop.innerHTML =
-        `<p class="np-cap">按连通分量统计的 ${NET.fams.length} 个家族的规模分布。没有一人孤族——最小的家族也有一对师徒；多数师承仍是点对点，成链（三代以上）仅 ${F.chainFams} 族，最深 ${F.maxD} 代（${esc(F.deepRoot)}一脉）。</p>` +
-        F.famRows.map(r => `<div class="np-row"><span class="np-k">${r.label}</span><span class="np-bar" style="width:${Math.max(4, Math.round(r.n / mx * 260))}px"></span><span>${r.n} 族</span></div>`).join("");
+        `<p class="np-cap">按连通分量统计的 ${NET.fams.length} 条学脉的规模分布。没有孤立的一人——最短的学脉也有一对师徒；多数师承仍是点对点，成链（三代以上）仅 ${F.chainFams} 条，最深 ${F.maxD} 代（${esc(F.deepRoot)}一脉）。</p>` +
+        F.famRows.map(r => `<div class="np-row"><span class="np-k">${r.label}</span><span class="np-bar" style="width:${Math.max(4, Math.round(r.n / mx * 260))}px"></span><span>${r.n} 条</span></div>`).join("");
     } else if (key === "bridge") {
       const top = F.bridges[0];
       netPop.innerHTML =
-        `<p class="np-cap">师从多位导师的 ${F.bridges.length} 位学者，按导师数排序——桥是师门之间的渡口，把各自独立的家族连成网。兼师最多：${esc(top.name)}（${top.n} 位导师）。点击任意一行定位到该学者。</p>` +
+        `<p class="np-cap">师从多位导师的 ${F.bridges.length} 位学者，按导师数排序——桥是师门之间的渡口，把各自独立的学脉连成网。兼师最多：${esc(top.name)}（${top.n} 位导师）。点击任意一行定位到该学者。</p>` +
         F.bridges.map(b => `<div class="np-item" data-id="${esc(b.id)}" tabindex="0" role="button" aria-label="定位 ${esc(b.name)}"><span class="np-name">${esc(b.name)}</span><span class="np-meta">${b.n} 位导师：${esc(b.ms.join("、"))}</span></div>`).join("");
     } else {
       const mx = Math.max(...F.decRows.map(r => r.n));
@@ -1099,8 +1149,8 @@
   const layout = { contentW: 0, contentH: 0 };
   let mainParentMap = {};   // 主父映射：多导师的学生只挂一个主父（其余为次父边，弱化显示）
 
-  // 重算布局（展开/收起后调用）——森林布局：每棵家族树独立排布、树间留隙，
-  // 同一导师的学生紧贴其下，不同家族不穿插（仿 mulu 的清晰结构）
+  // 重算布局（展开/收起后调用）——森林布局：每棵师承树独立排布、树间留隙，
+  // 同一导师的学生紧贴其下，不同师承树不穿插（仿 mulu 的清晰结构）
   function relayout() {
     effCard = {};
     data.nodes.forEach(n => { effCard[n.id] = n.asMentor > 0 || mentorsOf[n.id].length === 0; });
@@ -1133,8 +1183,8 @@
     });
 
     // ===== 布局（mulu 结构三合一）=====
-    // 纵轴 = 年代带（自适应 5 年分带，年份待补置顶）；横轴 = 家族树展开；
-    // 树（家族块）按其最早成员年份从左到右定位——年代骨架 + 家族聚簇。
+    // 纵轴 = 年代带（自适应 5 年分带，年份待补置顶）；横轴 = 师承树展开；
+    // 师承树（连通块）按其最早成员年份从左到右定位——年代骨架 + 师承聚簇。
     for (const k in X) delete X[k];
     for (const k in Y) delete Y[k];
     function bandOf(n) {
@@ -1168,7 +1218,7 @@
         },
       };
     }
-    // 家族树（根）按其最早成员年份排序——年代越早越靠左（mulu 的 block 定位规则）
+    // 师承树（根）按其最早成员年份排序——年代越早越靠左（mulu 的 block 定位规则）
     const roots = cards.filter(c => mainParentMap[c.id] == null)
       .sort((a, b) => (bandOf(a) - bandOf(b)) || a.name.localeCompare(b.name, "zh"));
     // 左侧留出年代标尺的空白，避免年代标签压在卡片姓名上
@@ -1176,7 +1226,7 @@
     roots.forEach(r => {
       const t = layoutSub(r.id);
       t.place(bx);
-      bx += t.width + GAP * 3;   // 家族树之间留大间隙
+      bx += t.width + GAP * 3;   // 师承树之间留大间隙
     });
 
     // 代际修正：父子同带（或倒挂）时父上移一带——否则父居中于唯一孩子会完全重合
@@ -1318,8 +1368,38 @@
     const zo = document.getElementById("out-zoom");
     if (zo) zo.textContent = pct + "%";
     if (typeof drawMinimap === "function" && gRoot) drawMinimap();
+    syncPathLabels();
+    syncPathLine();
     updateStatus();
     if (typeof saveState === "function") saveState();
+  }
+
+  // 路径标签：链横跨多个学脉时视野要缩到轮廓模式（<30%，图上不画字），这里补一层不随缩放变小的名牌
+  function syncPathLabels() {
+    const box = document.getElementById("path-labels");
+    if (!box) return;
+    if (!pathIds.size || view.k >= 0.30) { if (box.childElementCount) box.innerHTML = ""; return; }
+    let html = "";
+    pathIds.forEach(id => {
+      if (X[id] == null || Y[id] == null) return;
+      const sx = (X[id] + CW / 2) * view.k + view.x, sy = Y[id] * view.k + view.y - 7;
+      html += `<div class="pl" style="left:${sx.toFixed(1)}px;top:${sy.toFixed(1)}px">${esc(nameOf_(id))}</div>`;
+    });
+    box.innerHTML = html;
+  }
+  // 轮廓模式下连线太细、路径上的边又不带高亮，补一条不随缩放变细的金线把链上的人按顺序连起来
+  function syncPathLine() {
+    if (!gRoot) return;
+    let g = document.getElementById("path-line");
+    if (!pathIds.size || view.k >= 0.30) { if (g) g.remove(); return; }
+    if (!g) {
+      g = document.createElementNS("http://www.w3.org/2000/svg", "g");
+      g.setAttribute("id", "path-line"); g.setAttribute("pointer-events", "none");
+      gRoot.appendChild(g);
+    }
+    const pts = [...pathIds].filter(id => X[id] != null && Y[id] != null).map(id => [X[id] + CW / 2, Y[id] + CH / 2]);
+    g.innerHTML = pts.slice(1).map((p, i) =>
+      `<line x1="${pts[i][0]}" y1="${pts[i][1]}" x2="${p[0]}" y2="${p[1]}" stroke="#c9a227" stroke-width="2" stroke-linecap="round" opacity=".9" vector-effect="non-scaling-stroke"/>`).join("");
   }
 
   /* ---- 底部状态条：视野里到底看得见几个人，比缩放百分比更有用 ---- */
@@ -1619,7 +1699,7 @@
 
     // 节点卡片：横排姓名 + 任职圆点 + 门下开关
     const kw = q.value.trim();
-    // 家族高亮模式：只画该导师与其学生卡片
+    // 师门高亮模式：只画该导师与其学生卡片
     const cardsToDraw = familyMentor
       ? cards.filter(c => c.id === familyMentor || childrenOf[familyMentor].indexOf(c.id) >= 0)
       : cards;
@@ -1810,7 +1890,7 @@
     };
   }
 
-  /* ================= 右抽屉：节点信息 / 家族 / 结构 ================= */
+  /* ================= 右抽屉：节点信息 / 师门 / 结构 ================= */
   const infoCard = document.getElementById("info-card");
   const drawer = document.getElementById("drawer");
   const drawerBd = document.getElementById("drawer-bd");
@@ -1888,6 +1968,9 @@
   function showNode(id) {
     const n = nodeById[id];
     if (!n) return;
+    // 路径高亮（一脉几人）会把其余卡片压暗到 13%。若这时搜人、点名录、点别处卡片，
+    // 被选中的卡片也看不出来，像是「点了没反应」——跨出路径就把高亮撤掉，画布恢复原亮度。
+    if (pathIds.size && !pathIds.has(id)) clearPath(true);
     markSelected(id);
     // 地址栏同步当前选中的人，方便复制链接分享（replaceState 不污染后退历史）
     try {
@@ -2051,24 +2134,30 @@
   }
   // 视野框住整条路径（路径常横跨多个年代带，单点 flyTo 会看不全）
   function fitToPath(chain) {
-    const w = stage.clientWidth, h = stage.clientHeight;
     const xs = [], ys = [];
     chain.forEach(st => {
       if (X[st.id] != null) xs.push(X[st.id]);
       if (Y[st.id] != null) ys.push(Y[st.id]);
     });
     if (!xs.length || !ys.length) return;
+    const cr = clearRect();
+    const pb = document.getElementById("path-bar");   // 底部路径条会盖住画布下半截，框选时让开
+    if (pb && pb.offsetParent !== null) cr.b = Math.min(cr.b, pb.getBoundingClientRect().top - stage.getBoundingClientRect().top - 14);
+    const availW = Math.max(120, cr.r - cr.l), availH = Math.max(120, cr.b - cr.t);
     const padX = 70, padTop = 80, padBottom = 130;
     const minX = Math.min(...xs) - padX, maxX = Math.max(...xs) + CW + padX;
     const minY = Math.min(...ys) - padTop, maxY = Math.max(...ys) + padBottom;
-    const kFit = Math.min(w / (maxX - minX), h / (maxY - minY)) * 0.92;
-    view.k = Math.max(0.30, Math.min(1.05, kFit));
-    view.x = w / 2 - (minX + maxX) / 2 * view.k;
-    view.y = h / 2 - (minY + maxY) / 2 * view.k;
+    const kFit = Math.min(availW / (maxX - minX), availH / (maxY - minY)) * 0.92;
+    // 链横跨多个学脉时 30% 装不下：允许缩到轮廓模式（名牌由 syncPathLabels 补），再小就贴左上，至少看得见起点
+    const k = Math.max(0.14, Math.min(1.05, kFit));
+    view.k = k;
+    const spanW = (maxX - minX) * k, spanH = (maxY - minY) * k;
+    view.x = (spanW <= availW ? cr.l + (availW - spanW) / 2 : cr.l + 12) - minX * k;
+    view.y = (spanH <= availH ? cr.t + (availH - spanH) / 2 : cr.t + 12) - minY * k;
     applyView();
   }
 
-  // 家族高亮：把视野框选到「导师 + 直接门下」这一整支，并用净空矩形避开右侧抽屉。
+  // 师门高亮：把视野框选到「导师 + 直接门下」这一整支，并用净空矩形避开右侧抽屉。
   // 不这么做的话，卡片照常画在长卷上，但那一支往往在画布之外，看起来就是「点了没显示」。
   function fitToFamily(mid) {
     const ids = [mid, ...childrenOf[mid]];
@@ -2092,6 +2181,8 @@
 
   function clearPath(clearInputs = true) {
     pathIds = new Set();
+    syncPathLabels();
+    syncPathLine();
     Object.values(nodeEl).forEach(g => g.classList.remove("on-path"));
     document.getElementById("shitu").classList.remove("path-mode");
     if (clearInputs) {
@@ -2117,6 +2208,217 @@
         || pool.find(n => n.py && n.py.indexOf(kw) >= 0)
         || (kw.length >= 2 ? pool.find(n => n.ab && n.ab.indexOf(kw) === 0) : null)
         || null;
+  }
+
+  /* ================= 问一句：受控问句（纯本地规则解析，不调用任何外部接口） =================
+     只回答库内真能答的五类问题：谁的门下、谁的师承、两人关系、某年发生了什么、全库规模、某人凭何入谱。
+     答不出就明说答不出，不猜、不补、不生成——这套「问句—边」的对应关系是写死的模板，
+     因此它不会说出库里没有的话，答辩时也可以逐条回溯到 evidence。 */
+  const QA_POOL = data.nodes.filter(n => n.name && n.name.length >= 2)
+    .slice().sort((a, b) => (b.name.length - a.name.length) || (a.kind === "scholar" ? -1 : 1));
+  const qaOrgKey = s => s.replace(/[（(].*?[）)]/g, "");
+  const QA_ORGS = (() => {
+    const seen = new Set(), out = [];
+    data.nodes.forEach(n => {
+      if (!n.org) return;
+      const key = qaOrgKey(n.org);
+      if (key.length >= 2 && !seen.has(key)) { seen.add(key); out.push(key); }
+    });
+    return out.sort((a, b) => b.length - a.length);
+  })();
+  let qaFirst = null;
+
+  // 在问句里找库内人名：长名优先、命中即遮蔽，避免「王宁」吃掉「王宁宁」的一截
+  function qaNames(raw) {
+    const hits = [];
+    let masked = raw;
+    QA_POOL.forEach(n => {
+      let i = masked.indexOf(n.name);
+      while (i >= 0) {
+        hits.push({ id: n.id, name: n.name, at: i });
+        masked = masked.slice(0, i) + "·".repeat(n.name.length) + masked.slice(i + n.name.length);
+        i = masked.indexOf(n.name);
+      }
+    });
+    return hits.sort((a, b) => a.at - b.at);
+  }
+
+  function qaIntent(raw) {
+    const names = qaNames(raw);
+    let skel = raw;
+    names.forEach(n => { skel = skel.split(n.name).join(""); });   // 骨架＝去掉人名后剩下的疑问词
+    const wantCount = /几[个位名]|多少|几条|几位/.test(skel);
+    if (names.length >= 2) return { kind: "relation", names };
+    const ym = raw.match(/(19|20)\d{2}/);
+    if (ym && (/年|届|级/.test(raw) || /^\s*\d{4}\s*$/.test(raw))) return { kind: "year", y: ym[0] };
+    if (!names.length) {
+      const orgHit = QA_ORGS.find(o => raw.includes(o));   // 「古代汉语研究所有谁」——按机构字段检索
+      if (orgHit) return { kind: "org", org: orgHit };
+      // 全库规模只在问「这个库」时答：短问句或明确提到库/世表/收录，否则交给普通搜索，免得把别的问题也揽下来
+      const aboutLib = /库|世表|谱系|收录|一共|总共|总计|系统/.test(raw);
+      if (wantCount || /统计|规模/.test(raw)) {
+        if (aboutLib || raw.replace(/\s/g, "").length <= 6) return { kind: "global" };
+      }
+      return null;
+    }
+    if (/学生|弟子|门下|徒弟|带过|指导过|教过|毕业生|传人/.test(skel)) return { kind: "down", name: names[0], wantCount };
+    if (/老师|导师|师从|受业|问学|谁指导|跟谁|从谁|拜|学于/.test(skel)) return { kind: "up", name: names[0], wantCount };
+    if (/证据|出处|来源|可靠|材料|凭什么|怎么知道/.test(skel)) return { kind: "evidence", name: names[0] };
+    return null;
+  }
+
+  function qaKindLabel(kind) {
+    return kind === "scholar" ? "在录" : kind === "master" ? "先贤" : "外源";
+  }
+
+  function qaAnswer(raw) {
+    const it = qaIntent(raw);
+    if (!it) return null;
+    const nm = id => (nodeById[id] ? nodeById[id].name : id);
+    const jumpRow = (id, meta, note) => `<div class="qa-row" data-jump="${esc(id)}"><span class="qa-nm">${esc(nm(id))}</span><span class="qa-meta">${esc(meta || "")}${note ? " · " + esc(note) : ""}</span></div>`;
+
+    /* ---- 谁的门下 / 谁的师承 ---- */
+    if (it.kind === "down" || it.kind === "up") {
+      const down = it.kind === "down";
+      const who = it.name;
+      const list = data.edges.filter(e => (down ? e.mentor === who.id : e.student === who.id))
+        .slice().sort((a, b) => (a.year || 9999) - (b.year || 9999));
+      if (!list.length) {
+        return {
+          first: who.id,
+          html: `<div class="qa-empty">库内没有 <b>${esc(who.name)}</b> 的${down ? "门下" : "师承"}记录。`
+            + `<br><span class="qa-hint">这不等于没有——可能尚未建边。可到「结构」看留白统计，或点下面飞过去看他的位置。</span>`
+            + `</div><div class="qa-row" data-jump="${esc(who.id)}"><span class="qa-nm">${esc(who.name)}</span><span class="qa-meta">在图上定位</span></div>`,
+        };
+      }
+      const years = list.filter(e => e.year).length;
+      const rows = list.map(e => {
+        const oid = down ? e.student : e.mentor;
+        const meta = [e.type, e.year].filter(Boolean).join(" · ");
+        return jumpRow(oid, meta, e.strength && e.strength !== "直接" ? e.strength : "");
+      }).join("");
+      const head = `<b>${esc(who.name)}</b> ${down ? "门下" : "师承"}<span class="qa-n">${list.length} 条`
+        + (it.wantCount ? "" : "，按年份排") + `</span>`;
+      const foot = `有年份 ${years} 条、无年份 ${list.length - years} 条；无年份多为题录未载，不作推断。`;
+      return { first: down ? (list[0].student || list[0].mentor) : (list[0].mentor || list[0].student), html: `<div class="qa-head">${head}</div>${rows}<div class="qa-foot">${foot}</div>` };
+    }
+
+    /* ---- 两人是什么关系 ---- */
+    if (it.kind === "relation") {
+      const a = it.names[0], b = it.names[1];
+      if (a.id === b.id) return { first: a.id, html: `<div class="qa-empty">问的是同一个人：<b>${esc(a.name)}</b>。</div>` };
+      const direct = data.edges.find(e => (e.student === a.id && e.mentor === b.id) || (e.student === b.id && e.mentor === a.id));
+      if (direct) {
+        const meta = [direct.type, direct.year, direct.strength].filter(Boolean).join(" · ");
+        const evn = (direct.evidence || []).length;
+        let html = `<div class="qa-head"><b>${esc(nm(direct.student))}</b> 师从 <b>${esc(nm(direct.mentor))}</b><span class="qa-n">直接师承</span></div>`;
+        html += `<div class="qa-row static"><span class="qa-nm">${esc(meta)}</span><span class="qa-meta">${evn} 条证据</span></div>`;
+        if (direct.channel) html += `<div class="qa-foot">凭什么这么记：${esc(direct.channel)}</div>`;
+        return { first: direct.student === a.id ? b.id : a.id, html };
+      }
+      const chain = findChain(a.id, b.id);
+      if (!chain || !chain.length) {
+        return { first: b.id, html: `<div class="qa-empty"><b>${esc(a.name)}</b> 与 <b>${esc(b.name)}</b> 在本图中不连通。`
+          + `<br><span class="qa-hint">两人可能分属不同师承，或其中一人的边尚未建。可分别点开看各自的师承。</span></div>`
+          + `<div class="qa-row" data-jump="${esc(a.id)}"><span class="qa-nm">${esc(a.name)}</span><span class="qa-meta">看师承</span></div>`
+          + `<div class="qa-row" data-jump="${esc(b.id)}"><span class="qa-nm">${esc(b.name)}</span><span class="qa-meta">看师承</span></div>` };
+      }
+      let html = `<div class="qa-head"><b>${esc(a.name)}</b> 与 <b>${esc(b.name)}</b> 相隔 <b>${chain.length - 1}</b> 代<span class="qa-n">最短师承链</span></div>`;
+      chain.forEach((st, i) => {
+        if (i > 0) {
+          const e = st.edge, fromId = st.from;
+          const dir = e.mentor === fromId ? "门下" : "师从";
+          const meta = [dir, e.type, e.year].filter(Boolean).join(" · ");
+          html += `<div class="qa-row static"><span class="qa-nm" style="font-size:12px;color:var(--muted)">${esc(meta)}</span></div>`;
+        }
+        html += jumpRow(st.id, i === 0 ? "起点" : i === chain.length - 1 ? "终点" : "第 " + i + " 代");
+      });
+      html += `<div class="qa-foot">只走库内已建的师承边；「隔代」按边数算，不按年份算。</div>`;
+      return { first: b.id, html };
+    }
+
+    /* ---- 某人凭什么入谱（证据） ---- */
+    if (it.kind === "evidence") {
+      const who = it.name;
+      const es = data.edges.filter(e => e.student === who.id || e.mentor === who.id);
+      const evs = [];
+      es.forEach(e => (e.evidence || []).forEach(v => evs.push(v)));
+      if (!evs.length) return { first: who.id, html: `<div class="qa-empty">库内没有 <b>${esc(who.name)}</b> 的证据条目。</div>` };
+      const withUrl = evs.filter(v => /^https?:\/\//.test(v.url || "")).length;
+      let html = `<div class="qa-head"><b>${esc(who.name)}</b> 的证据<span class="qa-n">${es.length} 条边 · ${evs.length} 条证据 · ${withUrl} 条带链接</span></div>`;
+      evs.slice(0, 4).forEach(v => {
+        const t = (v.text || "").replace(/\s+/g, " ").slice(0, 78);
+        html += `<div class="qa-row static"><span class="qa-nm" style="font-size:12px;font-weight:400;line-height:1.6">${esc(t)}${(v.text || "").length > 78 ? "…" : ""}</span></div>`;
+      });
+      if (evs.length > 4) html += `<div class="qa-foot">另有 ${evs.length - 4} 条，点开人物卡「凭什么入谱」可看全部。</div>`;
+      return { first: who.id, html };
+    }
+
+    /* ---- 某一年 ---- */
+    if (it.kind === "year") {
+      const y = +it.y;
+      const list = data.edges.filter(e => e.year === y);
+      if (!list.length) {
+        return { first: null, html: `<div class="qa-empty"><b>${y}</b> 年库内没有记年份的师承边。<span class="qa-hint">年份只记学位/题录年，入学年不进字段。</span></div>` };
+      }
+      let html = `<div class="qa-head"><b>${y}</b> 年<span class="qa-n">${list.length} 条师承边</span></div>`;
+      list.slice(0, 12).forEach(e => {
+        html += `<div class="qa-row" data-jump="${esc(e.student)}"><span class="qa-nm">${esc(nm(e.student))}</span><span class="qa-meta">${esc([e.type, "受业于 " + nm(e.mentor)].join(" · "))}</span></div>`;
+      });
+      if (list.length > 12) html += `<div class="qa-foot">只列前 12 条，共 ${list.length} 条。</div>`;
+      return { first: list[0].student, html };
+    }
+
+    /* ---- 某个机构有谁 ---- */
+    if (it.kind === "org") {
+      const hits = data.nodes.filter(n => n.org && qaOrgKey(n.org) === it.org)
+        .sort((a, b) => (b.asMentor || 0) - (a.asMentor || 0));
+      if (!hits.length) return { first: null, html: `<div class="qa-empty">库内没有「${esc(it.org)}」的人。</div>` };
+      const cnt = { scholar: 0, master: 0, external: 0 };
+      hits.forEach(n => { cnt[n.kind] = (cnt[n.kind] || 0) + 1; });
+      const kinds = Object.keys(cnt).filter(k => cnt[k]);
+      const mixTxt = kinds.length > 1 ? " · " + kinds.map(k => cnt[k] + " " + qaKindLabel(k)).join(" · ") : "";
+      let html = `<div class="qa-head"><b>${esc(it.org)}</b><span class="qa-n">${hits.length} 人${mixTxt}</span></div>`;
+      hits.forEach(n => {
+        const life = n.birth ? (n.death ? n.birth + "—" + n.death : n.birth + " 年生") : "";
+        const meta = [n.title, life].filter(Boolean).join(" · ");
+        html += `<div class="qa-row" data-jump="${esc(n.id)}"><span class="qa-nm">${esc(n.name)}</span><span class="qa-meta">${esc(meta)}</span></div>`;
+      });
+      html += `<div class="qa-foot">按库内「机构」字段原文匹配（括号内注释不参与匹配）；未填机构者不在此列。</div>`;
+      return { first: hits[0].id, html };
+    }
+
+    /* ---- 全库规模（全部现场计算，不写死数字） ---- */
+    if (it.kind === "global") {
+      const byKind = { scholar: 0, master: 0, external: 0 };
+      data.nodes.forEach(n => { byKind[n.kind] = (byKind[n.kind] || 0) + 1; });
+      const dated = data.edges.filter(e => e.year).length;
+      const top = data.nodes.slice().sort((a, b) => (b.asMentor || 0) - (a.asMentor || 0))[0];
+      const html = `<div class="qa-head">库内现有 <b>${data.edges.length}</b> 条师承边、<b>${data.nodes.length}</b> 位谱系人物`
+        + `<span class="qa-n">${byKind.scholar} 在录 · ${byKind.master} 先贤 · ${byKind.external} 外源</span></div>`
+        + `<div class="qa-row static"><span class="qa-nm">有年份</span><span class="qa-meta">${dated} / ${data.edges.length} 条</span></div>`
+        + `<div class="qa-row static"><span class="qa-nm">门下最多</span><span class="qa-meta">${esc(top.name)} · ${top.asMentor} 人</span></div>`
+        + `<div class="qa-foot">统计随数据更新实时计算，页面不存数字。</div>`;
+      return { first: top.id, html };
+    }
+    return null;
+  }
+
+  function qaGo(id) {
+    if (!nodeById[id]) return;
+    if (!effCard[id]) {
+      const walkUp = (x, seen) => {
+        data.edges.filter(e => e.student === x).forEach(e => {
+          if (seen.has(e.mentor)) return;
+          seen.add(e.mentor); expanded.add(e.mentor); walkUp(e.mentor, seen);
+        });
+      };
+      walkUp(id, new Set());
+      relayout(); render();
+    }
+    flyTo(id);
+    showNode(id);
+    searchPop.style.display = "none";
   }
 
   /* ================= 搜索候选面板（仿 mulu 的搜索列表：姓名 + 机构/职称/年份） ================= */
@@ -2169,9 +2471,99 @@
     view.y = (cr.t + cr.b) / 2 - (Y[id] + 20) * view.k;
     applyView();
   }
+  const SCH = (window.BNU_DATA && window.BNU_DATA.scholars) || [];
+  /* ---- 代表作品库：本地精确检索（书名 / 某人的代表作 / 关于某话题的作品）----
+   * 数据来自 data/works.js，每条都带出处；「待复核」= 由官网简介原文抽取、逐字可核，尚未人工复核。 */
+  const WORKS = (window.BNU_WORKS && window.BNU_WORKS.works) || [];
+  const wNorm = t => String(t || "").replace(/[\s《》〈〉「」『』“”"'（）()]/g, "");
+  function worksAnswer(kw) {
+    if (!WORKS.length) return null;
+    const meta = w => [w.year, w.type, w.publisher, w.roles.join("/")].filter(Boolean).join(" · ");
+    const flag = w => (w.status === "已入库" ? "" : " · 待复核");
+    const row = (id, name, m) => `<div class="qa-row" data-jump="${esc(id)}"><span class="qa-nm">${esc(name)}</span><span class="qa-meta">${esc(m || "")}</span></div>`;
+    const card = (head, rows, foot, first) => ({ first, html: `<div class="qa-head">${head}</div>${rows}<div class="qa-foot">${foot}</div>` });
+    const srcNote = ws => {
+      const st = ws.some(w => w.status !== "已入库");
+      return (st ? "含官网简介原文抽取、尚未人工复核的条目（标「待复核」）；" : "") + "题名均出自官网，出版信息不全处留空，不作推断。";
+    };
+    // 1) 书名：带书名号，或「谁写的/作者是谁」，或整句就是题名
+    const tm = kw.match(/《([^》]{2,60})》/) || kw.match(/^(.{2,60}?)(?:是谁写的|谁写的|作者是谁|谁著|谁编|谁译|是谁译的|是谁编的)$/);
+    const tk = tm ? wNorm(tm[1]) : (kw.length >= 4 && kw.length <= 60 ? wNorm(kw) : "");
+    if (tk) {
+      let hits = WORKS.filter(w => wNorm(w.title) === tk);
+      if (!hits.length && tm) hits = WORKS.filter(w => wNorm(w.title).includes(tk) || tk.includes(wNorm(w.title)));
+      if (hits.length) {
+        const w = hits[0];
+        const rows = w.authors.map(a => row(a.id, a.name, [meta(w)].filter(Boolean).join(" · "))).join("")
+          + hits.slice(1).map(x => x.authors.map(a => row(a.id, a.name, "《" + x.title + "》" + (meta(x) ? " · " + meta(x) : ""))).join("")).join("");
+        const foot = `出处：${w.sources.join("、")}${flag(w)}。` + srcNote(hits);
+        return card(`《${esc(w.title)}》<span class="qa-n">${hits.length > 1 ? hits.length + " 条相近题名" : (w.type || "")}</span>`, rows, foot, w.authors[0].id);
+      }
+    }
+    // 2) 某人的代表作 / 著作 / 写过什么
+    if (/(代表作|代表作品|著作|作品|写过|著有|书)/.test(kw)) {
+      const who = data.nodes.filter(n => kw.includes(n.name)).sort((a, b) => b.name.length - a.name.length)[0];
+      if (who) {
+        const mine = WORKS.filter(w => w.authors.some(a => a.name === who.name || a.id === who.id))
+          .sort((a, b) => (a.year || 9999) - (b.year || 9999));
+        if (!mine.length) return null;           // 库里没有就交回普通搜索，末尾会出现「问星火」
+        const rows = mine.slice(0, 12).map(w => row(who.id, "《" + w.title + "》", meta(w) + flag(w))).join("");
+        const foot = `共 ${mine.length} 条` + (mine.length > 12 ? "，显示前 12 条" : "") + "。出处：官网。" + srcNote(mine);
+        return card(`<b>${esc(who.name)}</b> 代表作<span class="qa-n">${mine.length} 条</span>`, rows, foot, who.id);
+      }
+      // 3) 关于某话题的作品：先查题名，再查作者的研究方向
+      const tp = kw.match(/关于(.{1,20}?)的?(?:书|著作|作品|论文)/) || kw.match(/(?:哪些|哪本|什么)书.*?(?:讲|关于|研究|讨论|介绍)(.{1,20})/);
+      if (tp) {
+        const key = wNorm(tp[1]);
+        let hits = WORKS.filter(w => wNorm(w.title).includes(key));
+        let how = "题名含「" + tp[1] + "」";
+        if (!hits.length) {
+          const names = new Set(SCH.filter(x => (x.interests || []).some(i => wNorm(i).includes(key))).map(x => x.name));
+          hits = WORKS.filter(w => w.authors.some(a => names.has(a.name)));
+          how = "作者研究方向含「" + tp[1] + "」";
+        }
+        if (hits.length) {
+          const rows = hits.slice(0, 12).map(w => row(w.authors[0].id, "《" + w.title + "》", w.authors.map(a => a.name).join("、") + (meta(w) ? " · " + meta(w) : "") + flag(w))).join("");
+          const foot = `按${how}找到 ${hits.length} 条` + (hits.length > 12 ? "，显示前 12 条" : "") + "。" + srcNote(hits);
+          return card(`关于「${esc(tp[1])}」的作品<span class="qa-n">${hits.length} 条</span>`, rows, foot, hits[0].authors[0].id);
+        }
+      }
+    }
+    return null;
+  }
+
+  // 搜索提示：输入框空着时给几句能直接点的问法，点一下填进去并出结果
+  const HINTS = [
+    ["问师承", ["王宁的学生", "赵勇的老师", "童庆炳 黄药眠"]],
+    ["问作品", ["《训诂方法论》是谁写的", "王宁的代表作", "关于训诂的书"]],
+    ["问全库", ["1993年", "古代汉语研究所有谁", "一共有多少人"]],
+  ];
+  function showHints() {
+    if (q.value.trim()) return;
+    popHits = []; popIdx = -1; qaFirst = null;
+    searchPop.classList.remove("qa-pop");
+    searchPop.classList.add("hint-pop");
+    searchPop.innerHTML = HINTS.map(([t, arr]) =>
+      `<div class="hint-grp"><span class="hint-t">${t}</span>${arr.map(x => `<button type="button" class="hint-chip" data-hint="${esc(x)}">${esc(x)}</button>`).join("")}</div>`).join("")
+      + `<div class="hint-foot">点一句直接填入；也可以直接输入人名或拼音${window.IFLY && IFLY.ready ? "，或点右边的麦克风说" : ""}。</div>`;
+    searchPop.style.display = "block";
+  }
+  q.addEventListener("focus", showHints);
+
   function updatePop() {
     const kw = q.value.trim();
-    if (!kw) { searchPop.style.display = "none"; popHits = []; popIdx = -1; return; }
+    if (!kw) { showHints(); return; }
+    searchPop.classList.remove("hint-pop");
+    const ans = qaAnswer(kw) || worksAnswer(kw);   // 先试问句：认出「谁·关系·限定」或作品库检索就出答案卡
+    if (ans) {
+      searchPop.innerHTML = ans.html + (window.IFLY && IFLY.ready ? '<div class="qa-acts"><button type="button" class="qa-say" data-say="1" title="用讯飞语音把这段答案读出来">朗读</button></div>' : "");
+      searchPop.classList.add("qa-pop");
+      searchPop.style.display = "block";
+      popHits = []; popIdx = -1; qaFirst = ans.first || null;
+      return;
+    }
+    qaFirst = null;
+    searchPop.classList.remove("qa-pop");
     popHits = data.nodes
       .filter(n => hitName(n, kw))
       .sort((a, b) => (b.asMentor + b.asStudent) - (a.asMentor + a.asStudent))
@@ -2184,6 +2576,10 @@
         <span class="sp-meta">${esc(meta)}</span>
       </div>`;
     }).join("") || '<div class="sp-empty">无匹配（可试「王宁」，或拼音 wang / wn）</div>';
+    // 本地模板认不出的问句：有讯飞配置时，给一个「问星火」的入口（资料仍取自本地世表）
+    if (window.IFLY && IFLY.sparkReady && /[?？]|谁|什么|哪|怎么|为什么|多少|几个|是否|有没有|吗|呢|代表作|著作|写过|研究什么|研究方向|是做什么|呢[?？]?$/.test(kw)) {
+      searchPop.innerHTML += '<div class="sp-ask"><button type="button" id="sp-ask-btn">库里没答上？问星火 →</button></div>';
+    }
     searchPop.style.display = "block";   // 必须显式赋值：CSS 默认 display:none，置空会回退到 none
   }
   function choosePop(i) {
@@ -2206,12 +2602,113 @@
   }
   searchPop.addEventListener("mousedown", ev => {
     ev.preventDefault();   // 阻止输入框失焦（否则面板在点击完成前隐藏，选择落空）
+    const h = ev.target.closest("[data-hint]");
+    if (h) { q.value = h.getAttribute("data-hint"); updatePop(); return; }
+    const j = ev.target.closest("[data-jump]");
+    if (j) { qaGo(j.getAttribute("data-jump")); return; }
     const item = ev.target.closest(".sp-item");
     if (!item) return;
     const idx = [...searchPop.querySelectorAll(".sp-item")].indexOf(item);
     if (idx >= 0) choosePop(idx);
   });
   q.addEventListener("input", updatePop);
+
+  /* ---- 讯飞语音与星火：朗读答案、语音提问、问星火（没有 js/iflytek-config.js 时整块不启用） ---- */
+  let curAudio = null, curSayBtn = null;
+  function stopSay() {
+    if (curAudio) { try { curAudio.pause(); } catch (e) {} curAudio = null; }
+    if (curSayBtn) { curSayBtn.textContent = "朗读"; curSayBtn.classList.remove("on"); curSayBtn = null; }
+  }
+  async function sayPopText(btn) {
+    if (curSayBtn === btn && curAudio) { stopSay(); return; }   // 再点一下＝停
+    stopSay();
+    const txt = [...searchPop.children].filter(el => !el.classList.contains("qa-acts"))
+      .map(el => el.innerText || "").join(" ").replace(/\s+/g, " ").trim();
+    if (!txt) return;
+    btn.classList.add("on"); btn.textContent = "合成中…"; curSayBtn = btn;
+    try {
+      const r = await IFLY.tts(txt);
+      const a = new Audio(r.url);
+      curAudio = a;
+      a.onended = () => { r.revoke(); stopSay(); };
+      btn.textContent = "停止";
+      await a.play();
+    } catch (e) {
+      stopSay();
+      toast("朗读失败：" + ((e && e.message) || e));
+    }
+  }
+  // 把问句里提到的人（或全库概况）从世表里取成资料，交给星火；模型只许照资料答
+  function sparkContextOf(kw) {
+    const names = data.nodes.filter(n => kw.includes(n.name)).slice(0, 6);
+    const lines = [];
+    names.forEach(n => {
+      const s = SCH.find(x => x.name === n.name);
+      if (s) {
+        const bits = [];
+        if (s.org) bits.push("单位：" + s.org);
+        if (s.title) bits.push("职称：" + s.title);
+        if (s.interests && s.interests.length) bits.push("研究方向：" + s.interests.join("、"));
+        const wk = WORKS.filter(w => w.authors.some(a => a.name === n.name));
+        if (wk.length) bits.push("代表作：" + wk.slice(0, 10).map(w => "《" + w.title + "》" + (w.year ? "（" + w.year + "）" : "") + (w.type && w.type !== "未分类" ? "[" + w.type + "]" : "")).join("、"));
+        if (s.career && s.career.length) bits.push("经历：" + s.career.slice(0, 6).map(c => (c.year || "") + c.text).join("；"));
+        lines.push(`【${n.name}】` + bits.join("｜"));
+      }
+      data.edges.filter(e => e.mentor === n.id || e.student === n.id)
+        .sort((a, b) => (a.year || 9999) - (b.year || 9999)).slice(0, 16)
+        .forEach(e => {
+          const m = nodeById[e.mentor], st = nodeById[e.student];
+          const meta = [e.type, e.year, e.strength].filter(Boolean).join(" · ");
+          lines.push(`${m ? m.name : e.mentor} → ${st ? st.name : e.student}（${meta}）`);
+        });
+    });
+    const head = `【全库】${data.nodes.length} 个节点、${data.edges.length} 条师承边。`;
+    return (head + "\n" + (lines.length ? lines.join("\n") : "（按人名没有检索到相关资料）")).slice(0, 3200);
+  }
+  async function askSparkNow(kw) {
+    const old = searchPop.querySelector("#sp-ask-btn");
+    if (old) old.closest(".sp-ask").remove();
+    const hold = document.createElement("div");
+    hold.className = "qa-spark";
+    hold.innerHTML = '<span class="tag-s">星火</span>正在想…';
+    searchPop.appendChild(hold);
+    try {
+      const ans = await IFLY.askSpark(kw, sparkContextOf(kw));
+      hold.innerHTML = '<span class="tag-s">星火生成</span>' + esc(ans).replace(/\n+/g, "<br>") +
+        '<span class="qa-src">由讯飞星火模型依据上方本地检索结果生成，未经人工核对；确切的师承关系请以上方答案卡与详情页证据为准。</span>';
+    } catch (e) {
+      hold.innerHTML = '<span class="tag-s">星火</span>暂时用不了：' + esc((e && e.message) || String(e)) +
+        '<span class="qa-src">如提示「连不上本地中转」，先在项目根目录运行 node server/spark-relay.js 再刷新。</span>';
+    }
+  }
+  searchPop.addEventListener("click", ev => {
+    const say = ev.target.closest(".qa-say");
+    if (say) { sayPopText(say); return; }
+    const ask = ev.target.closest("#sp-ask-btn");
+    if (ask) askSparkNow(q.value.trim());
+  });
+
+  // 麦克风：点一下开始听，再点一下结束；听到的字实时写进输入框
+  const qMic = document.getElementById("q-mic");
+  let asrSession = null;
+  function setMic(rec) {
+    qMic.classList.toggle("rec", !!rec);
+    qMic.title = rec ? "正在听……再点一下结束" : "语音提问：点一下说话";
+  }
+  if (window.IFLY && IFLY.ready && qMic) {
+    document.querySelector(".search-wrap").classList.add("has-mic");
+    qMic.classList.add("on");
+    qMic.addEventListener("mousedown", ev => ev.preventDefault());   // 别让输入框失焦
+    qMic.addEventListener("click", () => {
+      if (asrSession) { asrSession.stop(); return; }
+      setMic(true);
+      asrSession = IFLY.asr({
+        onPartial: t => { q.value = t; },
+        onDone: t => { asrSession = null; setMic(false); if (t) { q.value = t; updatePop(); } else toast("没听清，再说一次"); },
+        onError: e => { asrSession = null; setMic(false); toast((e && e.message) || String(e)); },
+      });
+    });
+  }
   // 全局快捷键：/ 搜索、? 引导、F 全屏、R 复位视野、I 细读抽屉、C 调校栏、+/− 缩放、方向键平移
   document.addEventListener("keydown", ev => {
     const t = ev.target;
@@ -2258,12 +2755,13 @@
     markSelected(null);
     clearPath(true);
     clearBridge();
-    if (familyMentor) { familyMentor = null; syncFamChips(); render(); }   // 家族高亮也一并退出
+    if (familyMentor) { familyMentor = null; syncFamChips(); render(); }   // 师门高亮也一并退出
     if (drawerOpen()) closeDrawer();
   });
 
   q.addEventListener("keydown", ev => {
     if (ev.isComposing || ev.keyCode === 229) return;   // 输入法组词态：回车/方向键属于候选操作，不触发页面行为
+    if (ev.key === "Enter" && qaFirst) { ev.preventDefault(); qaGo(qaFirst); return; }
     if (searchPop.style.display === "none" || !popHits.length) return;
     if (ev.key === "ArrowDown") { ev.preventDefault(); popIdx = Math.min(popIdx + 1, popHits.length - 1); updatePop(); }
     else if (ev.key === "ArrowUp") { ev.preventDefault(); popIdx = Math.max(popIdx - 1, 0); updatePop(); }
@@ -2560,14 +3058,14 @@
 
   // 窄屏顶栏只剩一百来像素，提示语得跟着短，不然被截成半句话
   const narrowMQ = window.matchMedia("(max-width: 900px)");
-  const setPlaceholder = () => { q.placeholder = narrowMQ.matches ? "找学者" : "找学者：姓名 / 拼音（按 / 聚焦）"; };
+  const setPlaceholder = () => { q.placeholder = narrowMQ.matches ? "找学者" : "找学者，或问一句：王宁的学生（按 / 聚焦）"; };
   setPlaceholder();
   narrowMQ.addEventListener("change", setPlaceholder);
 
   /* ================= 总览卡片 + 操作引导按钮 ================= */
   const urlParams = new URLSearchParams(location.search);
   const deepId = urlParams.get("id");   // 深链定位：?id=xxx。带着 id 来的访客有明确目的，总览与新手引导都不弹，画布直接给定位视图
-  const preset = urlParams.get("preset");   // ?preset=wenyixue：首页「在世表中追这条链」直接展开文艺学预设路径
+  const preset = urlParams.get("preset");   // ?preset=wenyixue / zhanghuang：导航二级与首页「在世表中追这条链」直接展开预设路径
   const hasEntryHint = Boolean(deepId || preset);
   // 总览卡片：先讲「这张图在说什么」，再进操作引导（教师所说的总览→聚焦→边界）
   const overview = document.getElementById("overview-card");
@@ -2585,7 +3083,7 @@
     showTour();
   });
 
-  /* ================= 缩放 / 家族 / 筛选 ================= */
+  /* ================= 缩放 / 师门 / 筛选 ================= */
   document.getElementById("btn-fit").addEventListener("click", fitView);
   document.getElementById("btn-fullheight").addEventListener("click", fitFullHeight);
   const zoomBtn = (id, f) => document.getElementById(id).addEventListener("click", () => {
@@ -2608,7 +3106,7 @@
     if (!btn) return;
     const id = btn.dataset.id;
     familyMentor = familyMentor === id ? null : id;
-    if (familyMentor) expanded.add(id);   // 高亮家族时自动展开其门下
+    if (familyMentor) expanded.add(id);   // 高亮师门时自动展开其门下
     relayout();
     render();
     syncFamChips();
@@ -2733,8 +3231,10 @@
       showDeepBar(target);
     }
   }
-  if (preset === "wenyixue" && typeof window.__runPresetPath === "function") {
-    window.__runPresetPath("黄药眠", "赵勇");
+  // 导航二级与首页「追这条链」共用的预设路径：?preset=zhanghuang / ?preset=wenyixue
+  const PRESET_PATHS = { zhanghuang: ["章太炎", "王宁"], wenyixue: ["黄药眠", "赵勇"] };
+  if (PRESET_PATHS[preset] && typeof window.__runPresetPath === "function") {
+    window.__runPresetPath(PRESET_PATHS[preset][0], PRESET_PATHS[preset][1]);
   }
 
   // 深链定位条：告诉来访者「你在看谁、祖链展到哪了」，并把世表与首页的章黄叙事缝起来。

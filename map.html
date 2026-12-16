@@ -8,7 +8,15 @@
 <link rel="stylesheet" href="css/shared.css">
 <link rel="stylesheet" href="vendor/leaflet/leaflet.css">
 <style>
-  .map-layout { display: grid; grid-template-columns: minmax(0, 1.55fr) minmax(320px, 1fr); gap: 18px; align-items: start; }
+  /* 三栏：左窄栏省份排名 · 中间地图 · 右栏省份学者名单（与地图并列，不随地图滚动藏起来） */
+  .map-layout {
+    display: grid; gap: 18px; align-items: stretch;
+    grid-template-columns: 224px minmax(0, 1fr) minmax(280px, 316px);
+  }
+  .map-col { display: flex; flex-direction: column; gap: 18px; min-width: 0; }
+  /* 右栏名单贴顶随页走，滚到「怎么读这张图」时仍能对着地图看 */
+  .map-col-prov > .chart-box { position: sticky; top: calc(var(--header-h) + 14px); }
+  .map-col-prov #prov-list { max-height: calc(100vh - var(--header-h) - 190px); min-height: 120px; }
   .map-card {
     background: var(--paper); border: 1px solid var(--line); border-radius: var(--r-md);
     box-shadow: var(--sh-1); padding: 8px 8px 4px; overflow: hidden;
@@ -28,7 +36,6 @@
     color: #fff; font: 600 11px/18px var(--f-sans); text-align: center;
     text-shadow: 0 1px 2px rgba(60, 10, 8, .45); pointer-events: none;
   }
-  .side-stack { display: grid; gap: 18px; }
 
   .prov-head { display: flex; align-items: baseline; justify-content: space-between; gap: 10px; }
   .prov-head h2 { font-size: 17px; margin: 0; }
@@ -40,7 +47,7 @@
     color: var(--muted); font-size: 13px; line-height: 1.9; margin: 8px 0 0;
     padding: 22px 0; text-align: center; border: 1px dashed var(--line); border-radius: var(--r-sm);
   }
-  #prov-list { display: flex; flex-wrap: wrap; gap: 7px; margin-top: 12px; max-height: 340px; overflow: auto; }
+  #prov-list { display: flex; flex-wrap: wrap; gap: 7px; margin-top: 12px; overflow: auto; }
   .pchip {
     display: inline-flex; flex-direction: column; padding: 6px 11px; border-radius: var(--r-sm);
     background: var(--paper); border: 1px solid var(--line); font-size: 13px; line-height: 1.5;
@@ -51,7 +58,7 @@
   .pchip.master { background: #fdf9f1; border-color: #e8d9c3; }
   a.pchip.master:hover { border-color: var(--gold); background: var(--gold-wash); color: var(--gold-deep); }
   .pchip.master .sub { color: var(--gold-deep); }
-  #rank { width: 100%; height: 440px; }
+  #rank { width: 100%; height: 520px; }
 
   .read-tips { margin: 6px 0 0; padding-left: 18px; font-size: 13.5px; line-height: 1.95; color: var(--ink-2); }
   .read-tips li { margin-bottom: 9px; }
@@ -62,15 +69,23 @@
     display: flex; align-items: center; gap: 10px; padding: 6px 14px 10px;
     font-family: var(--f-sans); font-size: 11.5px; color: var(--muted); flex-wrap: wrap;
   }
+  .legend-mini .legend-hint { margin-left: auto; color: var(--accent-dark); font-weight: 600; }
   .legend-mini .bar {
     width: 96px; height: 6px; border-radius: 0;
     background: linear-gradient(90deg, #f0f1ec, #9fb9d6, #1d4f8c);
   }
+  /* 窄屏退成单列：地图 → 名单 → 排名 → 读图提示，名单不再贴顶 */
   @media (max-width: 1080px) {
     .map-layout { grid-template-columns: 1fr; }
+    .map-col-map { order: 1; }
+    .map-col-prov { order: 2; }
+    .map-col-rank { order: 3; }
+    .map-col-prov > .chart-box { position: static; }
+    .map-col-prov #prov-list { max-height: 300px; }
+    #rank { height: 440px; }
     #map { height: 520px; }
   }
-  @media (max-width: 620px) { #map { height: 420px; } }
+  @media (max-width: 620px) { #map { height: 420px; } #rank { height: 400px; } }
 </style>
 </head>
 <body>
@@ -94,32 +109,25 @@
   </div>
 
   <div class="map-layout">
-    <div class="side-stack">
+    <!-- 左：省份排名（窄栏） -->
+    <aside class="map-col map-col-rank">
+      <div class="chart-box">
+        <h2>省份排名</h2>
+        <p class="chart-desc">与中间地图同一口径的前 15 名；点条形可切换右侧名单。</p>
+        <div id="rank"></div>
+      </div>
+    </aside>
+
+    <!-- 中：地图 + 读图提示 -->
+    <div class="map-col map-col-map">
       <div class="map-card">
         <div id="map"></div>
         <div class="legend-mini">
           <span id="legend-mode">按籍贯着色</span>
           <span class="bar"></span>
           <span id="legend-range">0 — 0</span>
-          <span style="margin-left:auto">滚轮缩放地图，点击省份查看名单</span>
+          <span class="legend-hint">点省份看右侧名单 · 滚轮缩放</span>
         </div>
-      </div>
-
-      <div class="chart-box" id="prov-panel">
-        <div class="prov-head">
-          <h2 id="prov-title">省份学者</h2>
-          <span class="n" id="prov-n"></span>
-        </div>
-        <p class="chart-desc" id="prov-desc">点击左侧地图上的省份，或右侧排名中的条形，这里会列出该省的学人名单。</p>
-        <div id="prov-list"><p class="placeholder">尚未选择省份</p></div>
-      </div>
-    </div>
-
-    <div class="side-stack">
-      <div class="chart-box">
-        <h2>省份排名</h2>
-        <p class="chart-desc">与上图同一口径的前 15 名。</p>
-        <div id="rank"></div>
       </div>
 
       <div class="chart-box">
@@ -134,6 +142,18 @@
         </ul>
       </div>
     </div>
+
+    <!-- 右：省份学者名单（贴顶，与地图左右对照） -->
+    <aside class="map-col map-col-prov">
+      <div class="chart-box" id="prov-panel">
+        <div class="prov-head">
+          <h2 id="prov-title">省份学者</h2>
+          <span class="n" id="prov-n"></span>
+        </div>
+        <p class="chart-desc" id="prov-desc">点地图上的省份，或点左侧排名里的条形，这里会列出该省的学人名单。</p>
+        <div id="prov-list"><p class="placeholder">尚未选择省份</p></div>
+      </div>
+    </aside>
   </div>
 </main>
 <div id="site-footer"></div>
@@ -141,9 +161,9 @@
 <script src="vendor/echarts.min.js"></script>
 <script src="vendor/leaflet/leaflet.js"></script>
 <script src="vendor/china.js"></script>
-<script src="data/scholars.js?v=202612091441"></script>
-<script src="data/lineage.js?v=202612091441"></script>
-<script src="data/geo-centers.js?v=202612091441"></script>
+<script src="data/scholars.js?v=202612091426"></script>
+<script src="data/lineage.js?v=202612091426"></script>
+<script src="data/geo-centers.js?v=202612091426"></script>
 <script src="js/common.js"></script>
 <script>
 (function () {
@@ -172,7 +192,7 @@
       });
       return a;
     };
-    // 分母 = 190 位在录学者 + 38 位先贤；6 条外源条目非中文系师资名录，不计入
+    // 分母 = 在录学者（不含外源条目）+ 先贤名师，运行时现数，不写死
     const TOTAL = data.scholars.filter(s => !s.external).length + (data.masters || []).length;
 
     function stats() {
@@ -259,7 +279,6 @@
     function showProvince(prov) {
       const key = modeSel.value;
       const list = allPeople().filter(s => s[key] === prov);
-      const panel = document.getElementById("prov-panel");
       const title = document.getElementById("prov-title");
       const desc = document.getElementById("prov-desc");
       const box = document.getElementById("prov-list");
@@ -276,7 +295,6 @@
           return `<a class="pchip${isMaster ? " master" : ""}"${isMaster ? ' title="先贤名师"' : ""}
             href="detail.html?id=${encodeURIComponent(x.id)}">${inner}</a>`;
         }).join("");
-      panel.style.display = "block";
     }
     window.__showProvince = showProvince;   // 便于调试与自动化测试
     window.__map = map;
@@ -340,15 +358,15 @@
 
       const sorted = Object.entries(counts).sort((a, b) => b[1] - a[1]).slice(0, 15);
       const rankOption = {
-        grid: { left: 4, right: 40, top: 10, bottom: 6, containLabel: true },
+        grid: { left: 2, right: 34, top: 8, bottom: 4, containLabel: true },
         tooltip: { trigger: "axis", axisPointer: { type: "shadow" }, formatter: p => `<b>${p[0].name}</b><br/>${p[0].value} 人` },
         xAxis: { type: "value", minInterval: 1 },
         yAxis: {
           type: "category", data: sorted.map(x => x[0]), inverse: true,
-          axisLabel: { fontSize: 12, color: "#40453e" }, axisLine: { show: false },
+          axisLabel: { fontSize: 11.5, color: "#40453e" }, axisLine: { show: false },
         },
         series: [{
-          type: "bar", barMaxWidth: 16,
+          type: "bar", barMaxWidth: 14,
           itemStyle: { borderRadius: [0, 2, 2, 0], color: "#1d4f8c" },
           emphasis: { itemStyle: { color: "#4a7fb5" } },
           label: { show: true, position: "right", fontSize: 11.5, color: "#6d726a" },

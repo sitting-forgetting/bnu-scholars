@@ -142,9 +142,27 @@ img { max-width: 100%; }
   transition: transform .2s var(--ease);
 }
 .main-nav a:hover { color: var(--accent); text-decoration: none; }
-.main-nav a:hover::after { transform: scaleX(.5); }
-.main-nav a.active { color: var(--accent-dark); font-weight: 600; }
+.main-nav a:hover::after,
+.main-nav a:focus-visible::after { transform: scaleX(.5); }
+/* 当前页只靠底线区分；其余项用同一套字色字重，免得没高亮的那几项看着像不能点 */
+.main-nav a.active { color: var(--ink-2); font-weight: 600; }
 .main-nav a.active::after { transform: scaleX(1); }
+
+/* 一级导航里的分组：师承世表下挂章黄、文艺学两条脉络，悬停或键盘聚焦展开二级 */
+.nav-group { position: relative; display: flex; align-items: stretch; }
+.nav-caret { font-size: 9px; margin-left: 3px; line-height: 1; opacity: .6; transition: transform .15s var(--ease); }
+.nav-group:hover .nav-caret, .nav-group:focus-within .nav-caret { opacity: 1; transform: translateY(1px); }
+.nav-sub {
+  position: absolute; left: 0; top: 100%; min-width: 148px; padding: 6px 0; z-index: 70;
+  background: var(--paper); border: 1px solid var(--line); border-top: 2px solid var(--accent);
+  box-shadow: 0 14px 34px rgba(23, 25, 22, .13);
+  opacity: 0; visibility: hidden; transform: translateY(-4px);
+  transition: opacity .15s var(--ease), transform .15s var(--ease), visibility .15s;
+}
+.nav-group:hover .nav-sub, .nav-group:focus-within .nav-sub { opacity: 1; visibility: visible; transform: none; }
+.nav-sub a { display: block; padding: 9px 18px; height: auto; font-size: 12.5px; color: var(--ink-2); }
+.nav-sub a::after { display: none; }
+.nav-sub a:hover, .nav-sub a:focus-visible { background: var(--accent-wash); color: var(--accent-dark); text-decoration: none; }
 
 /* ---------- 3. 版面 ---------- */
 .wrap { max-width: 1360px; margin: 0 auto; padding: 40px 32px 84px; }
@@ -262,12 +280,23 @@ img { max-width: 100%; }
   font-family: var(--f-sans); font-size: 12px; color: var(--muted);
   margin-top: 3px; line-height: 1.65;
 }
-.tag-row { display: flex; gap: 5px; flex-wrap: wrap; }
+.tag-row { display: flex; gap: 5px; flex-wrap: wrap; align-items: baseline; }
+.tag-label {
+  font-family: var(--f-sans); font-size: 10.5px; color: var(--faint); letter-spacing: .5px;
+  line-height: 1.7; flex: none;
+}
 .tag {
   font-family: var(--f-sans); font-size: 11px; padding: 1px 7px; border-radius: 2px;
   background: transparent; color: var(--muted); border: 1px solid var(--line-soft);
   line-height: 1.7; max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap;
 }
+/* 官网未写研究方向的卡片：如实留一句说明，不让这一格时有时无 */
+.tag-empty {
+  font-family: var(--f-sans); font-size: 11px; padding: 1px 7px; border-radius: 2px;
+  color: var(--faint); border: 1px dashed var(--line-soft); line-height: 1.7; letter-spacing: .3px;
+}
+/* 卡片上的研究方向：整句照排、允许折行，不再截成省略号 */
+.tag.interest { white-space: normal; overflow: visible; text-overflow: clip; overflow-wrap: anywhere; line-height: 1.65; }
 .tag.discipline { color: #fff; border: none; }
 .badge-demo, .badge-rel {
   font-family: var(--f-sans); font-size: 10.5px; border-radius: 2px; padding: 0 5px;
@@ -471,6 +500,15 @@ table.tbl tbody tr:hover td { background: rgba(29, 79, 140, .025); }
   .main-nav::-webkit-scrollbar { display: none; }
   .main-nav a { white-space: nowrap; padding: 8px 10px 9px; font-size: 12.5px; }
   .main-nav a::after { left: 10px; right: 10px; bottom: 0; }
+  /* 窄屏没有悬停：二级项直接排进同一行，字号小一号、缩进半格，看得出是从属项 */
+  .nav-group { align-items: center; }
+  .nav-caret { display: none; }
+  .nav-sub {
+    position: static; display: inline-flex; min-width: 0; padding: 0; border: 0;
+    background: transparent; box-shadow: none; opacity: 1; visibility: visible; transform: none;
+  }
+  .nav-sub a { padding: 8px 10px 9px; font-size: 11.5px; color: var(--muted); }
+  .nav-sub a::before { content: "·"; margin-right: 4px; color: var(--faint); }
   .wrap { padding: 24px 16px 60px; }
   .page-title { font-size: 23px; letter-spacing: 2px; }
   .chart { height: 400px; }

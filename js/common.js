@@ -27,9 +27,13 @@
       .map(v => v.toString(16).padStart(2, "0")).join("");
   }
 
+  // 导航分两级：「师承世表」下挂它的两条重点脉络（章黄、文艺学），从导航直达预设路径
   const NAV = [
     ["index.html", "学者名录"],
-    ["lineage.html", "师承世表"],
+    ["lineage.html", "师承世表", [
+      ["lineage.html?preset=zhanghuang", "章黄一脉"],
+      ["lineage.html?preset=wenyixue", "文艺学一脉"],
+    ]],
     ["masters.html", "先贤名师"],
     ["compass.html", "学术方向探索"],
     ["timeline.html", "学科时间线"],
@@ -40,9 +44,12 @@
     ["taxonomy.html", "分类依据"],
   ];
 
+  // 官网未写二级学科的学者（多为离退休老师）不画成灰色，用一档暖檀色代替
+  const NEUTRAL_WARM = "#9c6f4e";
+
   const BNU = {
     disciplineColor(discipline) {
-      if (!discipline) return "#9aa0a6";
+      if (!discipline) return NEUTRAL_WARM;
       return PALETTE[discipline] || FALLBACK[hashStr(discipline) % FALLBACK.length];
     },
     esc(s) {
@@ -106,8 +113,12 @@
     },
     scholarCard(s) {
       const color = BNU.disciplineColor(s.discipline);
-      const chips = (s.interests || []).slice(0, 3)
-        .map(t => `<span class="tag" title="${BNU.esc(t)}">${BNU.esc(t)}</span>`).join("");
+      // 研究方向整句照排，不再截成省略号；前面加「研究方向」标明这一行是什么
+      const list = (s.interests || []).map(t => String(t).replace(/^[\s：:、，,；;]+/, "")).filter(Boolean);
+      // 每张卡都带「研究方向」一格：官网没写的如实标「官网未载」，不让这一格时有时无
+      const chips = `<span class="tag-label">研究方向</span>` + (list.length
+        ? list.map(t => `<span class="tag interest" title="${BNU.esc(t)}">${BNU.esc(t)}</span>`).join("")
+        : `<span class="tag-empty">官网未载</span>`);
       const meta = [s.title, s.discipline, s.org].filter(Boolean).map(BNU.esc).join(" · ");
       return `
         <div class="scholar-card" style="--card-accent:${color}">
@@ -118,7 +129,7 @@
               <div class="meta">${meta || "—"}</div>
             </div>
           </div>
-          <div class="tag-row">${chips || ""}</div>
+          <div class="tag-row">${chips}</div>
         </div>`;
     },
     header(active) {
@@ -133,8 +144,16 @@
               </span>
             </a>
             <nav class="main-nav" aria-label="主导航">
-              ${NAV.map(([href, label]) =>
-                `<a href="${href}"${href === active ? ' class="active" aria-current="page"' : ""}>${label}</a>`).join("")}
+              ${NAV.map(([href, label, kids]) => {
+                const act = href === active ? ' class="active" aria-current="page"' : "";
+                if (!kids) return `<a href="${href}"${act}>${label}</a>`;
+                return `<div class="nav-group">
+                  <a class="nav-parent" href="${href}"${act} aria-haspopup="true">${label}<span class="nav-caret" aria-hidden="true">▾</span></a>
+                  <div class="nav-sub" role="group" aria-label="${label}">
+                    ${kids.map(([h2, l2]) => `<a href="${h2}">${l2}</a>`).join("")}
+                  </div>
+                </div>`;
+              }).join("")}
             </nav>
           </div>
         </header>`;
