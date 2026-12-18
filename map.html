@@ -238,6 +238,7 @@
     const vecGroup = L.layerGroup([txVec()]).addTo(map);
     // 影像上淡叠一层矢量注记，地名仍可读
     const imgGroup = L.layerGroup([txSat(), txVec(.38)]);
+    map.attributionControl.setPrefix("");   // 去掉右下角默认的「Leaflet」字样，只留底图署名
     L.control.layers({ "矢量底图": vecGroup, "影像底图": imgGroup }, null, { position: "topright", collapsed: true }).addTo(map);
     L.control.scale({ imperial: false, position: "bottomleft" }).addTo(map);
 
