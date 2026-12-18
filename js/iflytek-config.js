@@ -1,4 +1,4 @@
-/* 对外发布版占位：不存放任何密钥。
- * 本地自用请在本机 site/js/iflytek-config.js 里填讯飞凭据（该文件不随本仓库发布）。
- * 本文件为空时，页面自动隐藏麦克风、朗读与「问星火」入口，其余功能不受影响。 */
-window.IFLYTEK = null;
+/* 对外发布版占位：不存放任何密钥（由 scripts/deploy_github_pages.sh 生成）。
+ * sparkRelay 只填 Cloudflare Worker 的公网地址（中转在 Worker 里存星火 key），
+ * 语音（TTS/IAT）需要讯飞 appId/apiKey/apiSecret，线上本地一律不填，入口自动隐藏。 */
+window.IFLYTEK = { sparkRelay: "https://bnu-spark.zhaoxingz886.workers.dev/api/spark" };

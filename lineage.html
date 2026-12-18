@@ -2678,7 +2678,7 @@
         '<span class="qa-src">由讯飞星火模型依据上方本地检索结果生成，未经人工核对；确切的师承关系请以上方答案卡与详情页证据为准。</span>';
     } catch (e) {
       hold.innerHTML = '<span class="tag-s">星火</span>暂时用不了：' + esc((e && e.message) || String(e)) +
-        '<span class="qa-src">如提示「连不上本地中转」，先在项目根目录运行 node server/spark-relay.js 再刷新。</span>';
+        '<span class="qa-src">稍后再试；本地自用时请确认已运行 node server/spark-relay.js。</span>';
     }
   }
   searchPop.addEventListener("click", ev => {

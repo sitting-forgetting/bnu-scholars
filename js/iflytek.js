@@ -168,7 +168,7 @@
           body: JSON.stringify({ question, context }),
         });
       } catch (e) {
-        throw new Error("连不上本地中转：请先在项目根目录运行 node server/spark-relay.js");
+        throw new Error("连不上星火中转，请稍后再试");
       }
       const j = await r.json().catch(() => null);
       if (!r.ok || !j || j.error) {
