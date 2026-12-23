@@ -736,6 +736,12 @@
     .rag-qbar { padding-left: 12px; padding-right: 12px; }
     .rag-chips { padding-left: 12px; padding-right: 12px; }
   }
+  .rag-ans-line + .rag-ans-line { margin-top: 6px; }
+  .rag-acts { margin-top: 9px; padding-top: 0; border-top: 0; gap: 10px; }
+  .rag-note { flex: 1 1 auto; }
+  .rag-ev-foot { justify-content: flex-end; margin-top: 6px; }
+  .rag-chips { padding-top: 0; }
+  .rag-ev-hd { margin-top: 12px; }
 </style>
 </head>
 <body class="app">
@@ -952,46 +958,44 @@
   <section class="rag-panel" id="rag-panel" role="dialog" aria-modal="true" aria-labelledby="rag-title">
     <header class="rag-hd">
       <div>
-        <h2 id="rag-title">可溯源智能问答 · RAG</h2>
-        <p>128 维向量嵌入余弦检索 + 师承知识图谱扩展，召回相似证据片段并按置信度排序，回答逐条挂 [编号] 出处</p>
+        <h2 id="rag-title">可溯源问答 · RAG</h2>
+        <p>据库内原文检索，点编号核对证据</p>
       </div>
       <button type="button" class="icon-btn" id="rag-close" aria-label="关闭证据问答">✕</button>
     </header>
     <div class="rag-scope-bar" id="rag-scope-bar">
-      <span class="lab">检索范围：</span>
-      <button type="button" class="rag-scope-btn active" data-scope="lineage" aria-pressed="true">师承与学术传承</button>
-      <button type="button" class="rag-scope-btn" data-scope="works" aria-pressed="false">论文著作（含官网直采）</button>
-      <span class="rag-scope-note" id="rag-scope-note">师承模式检索 525 块已核验语料，不受补充题录干扰</span>
+      <button type="button" class="rag-scope-btn active" data-scope="lineage" aria-pressed="true" title="525 块已核验师承语料（不受补充题录干扰）">师承关系</button>
+      <button type="button" class="rag-scope-btn" data-scope="works" aria-pressed="false" title="已入库作品 + 官网公开页题录（独立索引）">论文著作</button>
+      <span class="rag-scope-note" id="rag-scope-note" hidden></span>
     </div>
     <form class="rag-qbar" id="rag-form">
-      <input type="text" id="rag-q" placeholder="问师承方法、多代传承关系或证据边界，如：黄侃怎么教陆宗达？" autocomplete="off" aria-label="输入要检索的问题">
-      <button type="submit" class="mini-btn primary" id="rag-run">检索并回答</button>
+      <input type="text" id="rag-q" placeholder="问师承问题，如：黄侃怎么教陆宗达？" autocomplete="off" aria-label="输入要检索的问题">
+      <button type="submit" class="mini-btn primary" id="rag-run">检索</button>
     </form>
-    <div class="rag-chips" id="rag-chips"><span class="lab">示例问题：</span><span id="rag-chip-list" style="display:contents">
-      <button type="button" class="rag-chip" data-q="黄药眠怎么批改童庆炳的作业？">黄药眠怎么批改童庆炳的作业？</button>
-      <button type="button" class="rag-chip" data-q="黄侃怎么教陆宗达？">黄侃怎么教陆宗达？</button>
-      <button type="button" class="rag-chip" data-q="章太炎的学问怎么传到王宁？">章太炎的学问怎么传到王宁？</button>
-      <button type="button" class="rag-chip" data-q="哪些师承关系是回忆转述的？">哪些师承关系是回忆转述的？</button></span>
+    <div class="rag-chips" id="rag-chips"><span class="lab">试试：</span><span id="rag-chip-list" style="display:contents">
+      <button type="button" class="rag-chip" data-q="黄药眠怎么批改童庆炳的作业？">黄药眠批改作业</button>
+      <button type="button" class="rag-chip" data-q="黄侃怎么教陆宗达？">黄侃怎么教陆宗达</button>
+      <button type="button" class="rag-chip" data-q="章太炎的学问怎么传到王宁？">章太炎学问到王宁</button>
+      <button type="button" class="rag-chip" data-q="哪些师承关系是回忆转述的？">回忆转述有哪些</button></span>
     </div>
     <div class="rag-body">
       <div class="rag-ans-card" id="rag-ans-card">
         <div class="rag-ans-hd">
-          <span class="rag-mode-badge" id="rag-mode-badge">本地检索答案（未调用大模型）</span>
-          <span class="rag-meta" id="rag-meta">输入问题后按回车开始检索</span>
+          <span class="rag-mode-badge" id="rag-mode-badge">本地答案 · 未调用大模型</span>
+          <span class="rag-meta" id="rag-meta">输入问题或点上方示例</span>
         </div>
-        <div class="rag-ans-txt" id="rag-ans-txt">本问答只检索库内已核验的证据（273 条师承边、学者简介与 88 条已入库作品记录；431 条「待复核」题录不作回答依据）。可以先直接查看本地检索组合出的答案，也可以点击「用星火综合这些证据回答」让大模型基于同一批证据生成带编号引用的答案。</div>
+        <div class="rag-ans-txt" id="rag-ans-txt">检索 273 条师承边、简介与 88 条已入库作品（431 条待复核不作依据）。本地直接给答案，也可让星火据证据综合。</div>
         <div class="rag-acts">
-          <button type="button" class="mini-btn primary" id="rag-spark" disabled>用星火综合这些证据回答 →</button>
-          <button type="button" class="mini-btn" id="rag-local-btn" hidden>切回本地检索答案</button>
-          <span class="rag-note" id="rag-note">证据原文与链接固定在下方，不随模型改写。星火模型不可用时本地检索答案照常可用。</span>
+          <button type="button" class="mini-btn" id="rag-spark" disabled>用星火综合 →</button>
+          <button type="button" class="mini-btn" id="rag-local-btn" hidden>返回本地答案</button>
+          <span class="rag-note" id="rag-note"></span>
         </div>
       </div>
       <div class="rag-ev-hd">
-        <span>检索证据片段 <span id="rag-ev-count"></span></span>
-        <span class="rag-ev-legend">向量相似度 = 128 维 LSA 余弦 ／ 词项 TF-IDF 余弦；「图」标表示由知识图谱路径或邻域召回</span>
+        <span>证据片段</span>
+        <span id="rag-ev-count"></span>
       </div>
       <div class="rag-ev-list" id="rag-ev-list"></div>
-      <div class="rag-foot-link"><a href="data-sources.html" target="_blank" rel="noopener">数据许可、Closed Access 与证据分级说明 ↗</a>　<a href="build-guide.html" target="_blank" rel="noopener">RAG 构建与 AI 分工说明 ↗</a></div>
     </div>
   </section>
 </div>
@@ -1004,7 +1008,7 @@
 <script src="js/common.js"></script>
 <script src="js/iflytek-config.js"></script>
 <script src="js/iflytek.js?v=20261224"></script>
-<script src="js/rag.js?v=20261224b"></script>
+<script src="js/rag.js?v=20261224c"></script>
 <script>
 (function () {
   const data = window.LINEAGE_DATA;
@@ -3420,16 +3424,16 @@
     const scopeNote = document.getElementById("rag-scope-note");
     const chipList = document.getElementById("rag-chip-list");
     const LINEAGE_CHIPS = [
-      ["黄药眠怎么批改童庆炳的作业？", "黄药眠怎么批改童庆炳的作业？"],
-      ["黄侃怎么教陆宗达？", "黄侃怎么教陆宗达？"],
-      ["章太炎的学问怎么传到王宁？", "章太炎的学问怎么传到王宁？"],
-      ["哪些师承关系是回忆转述的？", "哪些师承关系是回忆转述的？"]
+      ["黄药眠怎么批改童庆炳的作业？", "黄药眠批改作业"],
+      ["黄侃怎么教陆宗达？", "黄侃怎么教陆宗达"],
+      ["章太炎的学问怎么传到王宁？", "章太炎学问到王宁"],
+      ["哪些师承关系是回忆转述的？", "回忆转述有哪些"]
     ];
     const WORKS_CHIPS = [
-      ["王宁写过哪些著作？", "王宁写过哪些著作？"],
-      ["王立军的论文著作有哪些？", "王立军的论文著作有哪些？"],
-      ["李小龙的古籍整理著作有哪些？", "李小龙的古籍整理著作有哪些？"],
-      ["张莉有哪些专著和论文？", "张莉有哪些专著和论文？"]
+      ["王宁写过哪些著作？", "王宁写过哪些著作"],
+      ["王立军的论文著作有哪些？", "王立军的著作论文"],
+      ["李小龙的古籍整理著作有哪些？", "李小龙的古籍整理"],
+      ["张莉有哪些专著和论文？", "张莉的专著和论文"]
     ];
     function setScope(sc, rerun) {
       currentScope = sc === "works" ? "works" : "lineage";
@@ -3438,8 +3442,8 @@
         b.classList.toggle("active", on);
         b.setAttribute("aria-pressed", on ? "true" : "false");
       });
-      scopeNote.textContent = currentScope === "works" ? "论文著作独立向量库（已入库作品 + 官网公开页直采题录，懒加载约 2MB）" : "师承模式检索 525 块已核验语料，不受补充题录干扰";
-      qInput.placeholder = currentScope === "works" ? "问某位学者的论文、专著或教材，如：王宁写过哪些著作？" : "问师承方法、多代传承关系或证据边界，如：黄侃怎么教陆宗达？";
+      scopeNote.textContent = "";
+      qInput.placeholder = currentScope === "works" ? "问某人著述，如：王宁写过哪些著作？" : "问师承问题，如：黄侃怎么教陆宗达？";
       chipList.innerHTML = (currentScope === "works" ? WORKS_CHIPS : LINEAGE_CHIPS).map(c => `<button type="button" class="rag-chip" data-q="${c[0]}">${c[1]}</button>`).join("");
       if (rerun && lastQuery) runQuery(qInput.value || lastQuery);
     }
@@ -3478,11 +3482,13 @@
     }
 
     function renderCited(text) {
-      return esc(text).replace(/\[(\d{1,2})\]/g, '<button type="button" class="rag-cite" data-cite="$1" title="跳到第 $1 条证据">[$1]</button>');
+      return String(text || "").split(/\n+/).filter(s => s.trim()).map(line =>
+        '<div class="rag-ans-line">' + esc(line).replace(/\[(\d{1,2})\]/g, '<button type="button" class="rag-cite" data-cite="$1" title="跳到第 $1 条证据">[$1]</button>') + '</div>'
+      ).join("");
     }
 
     function renderEvidence(res) {
-      evCount.textContent = `（共召回 ${res.returned} 条，检索 ${res.ms} ms）`;
+      evCount.textContent = `${res.returned} 条`;
       evList.innerHTML = res.results.map(r => {
         const jumpId = r.type === "edge" ? r.studentId : (r.nodeId || (r.entityIds && r.entityIds[0]) || "");
         const badges = [];
@@ -3492,17 +3498,21 @@
         if (r.pathEdge) badges.push('<span class="rag-badge is-path">图谱路径</span>');
         else if (r.viaGraph) badges.push('<span class="rag-badge is-graph">图谱扩展</span>');
         const yearHtml = r.type === "edge" ? `<span class="rag-year">${r.year ? esc(r.year) + "年" : "年份未载"}</span>` : "";
+        // 边卡已有「关系 + 强度 + 年份」，副行只在有传承载体时补充；作品副行去掉与顶部重复的 trust 字样
+        let metaLine = "";
+        if (r.type === "edge") metaLine = r.channel ? `载体：${r.channel}` : "";
+        else metaLine = String(r.meta || "").replace(/\s*·\s*(官网直采|已入库)$/, "");
         const libNote = (window.BNU && BNU.isLibraryHome && BNU.isLibraryHome(r.url))
-          ? '<div class="rag-lib-note">注：此处仅使用公开题录书目信息；链接为学位论文库首页（需统一身份认证），不抓取受保护全文。</div>' : "";
-        return `<article class="rag-ev-card" id="rag-ev-${r.ref}">
+          ? '<div class="rag-lib-note">公开题录书目信息（全文需入馆认证）</div>' : "";
+        const simTip = `title="相关度：LSA ${Number(r.cosLsa).toFixed(2)} / 词项 ${Number(r.cosTfIdf).toFixed(2)}"`;
+        return `<article class="rag-ev-card" id="rag-ev-${r.ref}" ${simTip}>
           <div class="rag-ev-top"><span class="rag-num">[${r.ref}]</span><b class="rag-ev-title">${esc(r.type === "edge" ? r.mentor + " → " + r.student : r.title)}</b>${badges.join("")}${yearHtml}</div>
-          <div class="rag-ev-meta">${esc(r.meta || "")}</div>
+          ${metaLine ? `<div class="rag-ev-meta">${esc(metaLine)}</div>` : ""}
           <div class="rag-quote">${esc(r.quote)}</div>
           <div class="rag-ev-foot">
-            <div class="rag-sim"><span>LSA 余弦 ${Number(r.cosLsa).toFixed(2)} ／ 词项 ${Number(r.cosTfIdf).toFixed(2)}</span><span class="rag-sim-bar"><i style="width:${Math.max(3, Math.min(100, Math.round(Math.max(0, r.cosLsa) * 100)))}%"></i></span></div>
             <div class="rag-ev-links">
               ${r.url ? `<a href="${esc(r.url)}" target="_blank" rel="noopener">一手出处 ↗</a>` : ""}
-              ${jumpId && r.type === "edge" ? `<button type="button" data-rag-jump="${esc(jumpId)}">在世表核对这条边 →</button>` : (jumpId ? `<button type="button" data-rag-jump="${esc(jumpId)}">在世表查看这位学者 →</button>` : "")}
+              ${jumpId && r.type === "edge" ? `<button type="button" data-rag-jump="${esc(jumpId)}">在世表核对</button>` : (jumpId ? `<button type="button" data-rag-jump="${esc(jumpId)}">查看学者</button>` : "")}
             </div>
           </div>${libNote}
         </article>`;
@@ -3512,10 +3522,10 @@
     function updateSparkBtn() {
       const ready = !!(window.IFLY && IFLY.sparkReady);
       sparkBtn.disabled = !lastRes || !lastRes.results.length || sparkBusy || !ready;
-      if (!lastRes) sparkBtn.textContent = "用星火综合这些证据回答 →";
-      else if (!ready) sparkBtn.textContent = "星火未配置（本地检索答案照常可用）";
-      else sparkBtn.textContent = sparkBusy ? "星火正在依据证据生成…" : "用星火综合这些证据回答 →";
-      if (ready && !sparkBusy) sparkBtn.classList.add("primary"); else sparkBtn.classList.remove("primary");
+      if (!lastRes) sparkBtn.textContent = "用星火综合 →";
+      else if (!ready) sparkBtn.textContent = "星火未配置";
+      else sparkBtn.textContent = sparkBusy ? "星火生成中…" : "用星火综合 →";
+      sparkBtn.classList.toggle("primary", ready && !sparkBusy && !sparkBtn.hidden);
     }
 
     async function runQuery(raw) {
@@ -3529,14 +3539,15 @@
         res.scope = currentScope;
         lastRes = res; lastQuery = q; sparkBusy = false;
         localAnswer = BNURag.composeLocalAnswer(q, res);
-        modeBadge.textContent = "本地检索答案（未调用大模型）";
+        modeBadge.textContent = "本地答案 · 未调用大模型";
         modeBadge.classList.remove("is-spark");
-        const nG = res.results.filter(r => r.viaGraph).length;
-        metaEl.textContent = currentScope === "works" ? `论文著作语料 ${res.totalDocs} 块 · 召回 ${res.returned} 条 · 向量 ${res.dim} 维 · 检索耗时 ${res.ms} ms` : `语料 ${res.totalDocs} 块 · 召回 ${res.returned} 条（图谱路径/邻域 ${nG} 条） · 向量 ${res.dim} 维 · 检索耗时 ${res.ms} ms`;
+        metaEl.textContent = `召回 ${res.returned} 条 · ${res.ms} ms`;
+        metaEl.title = `索引块数 ${res.totalDocs} · 128 维向量 + 词项混合余弦`;
         ansTxt.innerHTML = renderCited(localAnswer);
         renderEvidence(res);
         localBtn.hidden = true;
-        noteEl.textContent = "本答案由本地检索直接抽取证据字段组合而成，未调用生成模型；可逐条对照下方编号原文。";
+        sparkBtn.hidden = false;
+        noteEl.textContent = "直接抽取证据组合，点编号核对原文。";
         updateSparkBtn();
       } catch (e) {
         metaEl.textContent = "检索失败";
@@ -3582,26 +3593,32 @@
       try {
         const ctx = BNURag.buildSparkContext(lastQuery, lastRes, { limit: 6 });
         const ans = await IFLY.askSpark(lastQuery, ctx, "rag");
-        modeBadge.textContent = "星火 RAG 生成（基于本次检索证据）";
+        modeBadge.textContent = "星火 RAG · 据证据生成";
         modeBadge.classList.add("is-spark");
         ansTxt.innerHTML = renderCited(ans);
+        sparkBtn.hidden = true;
         localBtn.hidden = false;
-        noteEl.textContent = "由讯飞星火依据本次检索到的编号证据生成，未经人工核对；若与下方编号原文冲突，以原文与一手来源链接为准。";
+        noteEl.textContent = "据编号原文生成，未经人工核对，以原文为准。";
       } catch (e) {
-        modeBadge.textContent = "本地检索答案（星火调用失败，已回退本地结果）";
+        modeBadge.textContent = "已回退本地结果 · 未调用大模型";
         modeBadge.classList.remove("is-spark");
         ansTxt.innerHTML = renderCited(localAnswer);
-        noteEl.textContent = "星火暂时不可用（" + ((e && e.message) || e) + "）。本地检索答案不依赖网络，已为你保留。";
+        localBtn.hidden = true;
+        sparkBtn.hidden = false;
+        noteEl.title = "星火不可用原因：" + ((e && e.message) || e);
+        noteEl.textContent = "星火暂不可用，已保留本地答案。";
       } finally {
         sparkBusy = false; updateSparkBtn();
       }
     });
     localBtn.addEventListener("click", () => {
-      modeBadge.textContent = "本地检索答案（未调用大模型）";
+      modeBadge.textContent = "本地答案 · 未调用大模型";
       modeBadge.classList.remove("is-spark");
       ansTxt.innerHTML = renderCited(localAnswer);
       localBtn.hidden = true;
-      noteEl.textContent = "本答案由本地检索直接抽取证据字段组合而成，未调用生成模型。";
+      sparkBtn.hidden = false;
+      noteEl.textContent = "直接抽取证据组合，点编号核对原文。";
+      updateSparkBtn();
     });
 
     document.getElementById("rag-panel").addEventListener("click", ev => {

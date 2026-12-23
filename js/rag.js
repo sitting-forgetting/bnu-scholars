@@ -853,69 +853,60 @@
 
   function composeLocalAnswer(query, res) {
     const R = res.results || [];
-    if (!R.length) return "本次在已入库证据库中没有检索到足够相关的记录（可换用人名全称或补充关系关键词试试）。";
-    const sentences = [];
+    if (!R.length) return "已入库证据中没有足够相关的记录，可换用人名全称或补充关键词再试。";
+    const cleanT = t => String(t || "").replace(/[《》]/g, "");
     if (res.scope === "works") {
       const who = res.entities.length ? res.entities[0].name : "";
       const main = R.filter(r => r.trust !== "官网直采");
       const extra = R.filter(r => r.trust === "官网直采");
-      if (who) sentences.push(`在论文著作检索库中围绕「${who}」召回 ${res.returned} 条相关题录（其中已入库 ${main.length} 条、官网介绍页直采 ${extra.length} 条）：`);
-      else sentences.push(`在论文著作检索库中按主题「${query}」召回 ${res.returned} 条相关题录（含官网公开页直采记录）：`);
-      const listed = [];
-      for (const r of R.slice(0, 4)) {
-        const author = (r.meta || "").split(" · ")[0].replace(/著有$/, "");
+      const head = who
+        ? `${who}相关题录召回 ${res.returned} 条（已入库 ${main.length}、官网直采 ${extra.length}）：`
+        : `相关题录召回 ${res.returned} 条：`;
+      const lines = R.slice(0, 4).map(r => {
+        const parts = (r.meta || "").split(" · ");
+        const author = (parts[0] || "").replace(/著有$/, "");
+        const typeRole = parts[1] || "著作";
         const yr = r.year ? `${r.year}年` : "年份未载";
-        if (r.trust === "官网直采") {
-          const roleInfo = (r.meta || "").split(" · ")[1] || "著作";
-          listed.push(`${author}《${r.title.replace(/[《》]/g, "")}》（${roleInfo}${r.year ? "，" + yr : "，年份未载"}）[${r.ref}]`);
-        } else {
-          listed.push(`${author}《${r.title.replace(/[《》]/g, "")}》（${yr}，${r.trust}）[${r.ref}]`);
-        }
-      }
-      if (listed.length) sentences.push(listed.join("；") + "。");
-      if (extra.length) sentences.push(`提示：标「官网直采」的题录摘自文学院官网教师公开介绍页，每条附官网原句与链接，尚未逐条做人工语境审读，引用前请点开一手出处核对原句；官网未写明出版年份的一律留空。`);
-      return sentences.join("");
+        return `${author}《${cleanT(r.title)}》 · ${typeRole} · ${yr}[${r.ref}]`;
+      });
+      const tip = extra.length ? "\n注：标「官网直采」者摘自官网公开页，程序抽取、未做人工语境审读，引用前请核对原句；年份未载者官网未写明。" : "";
+      return head + "\n" + lines.join("\n") + tip;
     }
     const chainQuestions = /传|关系|路径|联系|影响|传承/.test(query);
-    if (res.paths && res.paths.length && chainQuestions) {
-      const chain = res.paths[0].split(" → ");
-      sentences.push(`按师承图谱检索，${chain[0]}到${chain[chain.length - 1]}存在一条 ${chain.length - 1} 跳的受业/师承路径：${res.paths[0]}。`);
-    }
     const edgeItems = R.filter(r => r.type === "edge");
     if (/的老师|师从谁|导师是谁|老师是谁/.test(query) && edgeItems.length) {
       const stu = res.entities.length ? res.entities[0].name : edgeItems[0].student;
       const parts = edgeItems.filter(r => r.student === stu).slice(0, 8).map(r => `${r.mentor}（${r.rel}${r.year ? "，" + r.year : "，年份未载"}）[${r.ref}]`);
-      if (parts.length) sentences.push(`据库内师承边记录，${stu}的老师包括：${parts.join("、")}。`);
+      if (parts.length) return `${stu}的老师（共 ${parts.length} 位有边记录）：` + parts.join("、") + "。";
     } else if (/的学生|学生有|哪些学生|弟子|门下/.test(query) && edgeItems.length) {
       const men = res.entities.length ? res.entities[0].name : edgeItems[0].mentor;
       const parts = edgeItems.filter(r => r.mentor === men).slice(0, 8).map(r => `${r.student}（${r.rel}${r.year ? "，" + r.year : "，年份未载"}）[${r.ref}]`);
-      if (parts.length) sentences.push(`据库内师承边记录，${men}门下已收录的学生有 ${parts.join("、")}（仅统计有证据入库的关系边）。`);
-    } else {
-      // 按召回 ref 顺序组合前 3 条主要证据；低于首条师承边综合分 55% 的图邻域补充项不写入正文以免干扰
-      if (!edgeItems.length && R.some(r => r.type === "work")) {
-        const worksR = R.filter(r => r.type === "work").slice(0, 6);
-        const itemsTxt = worksR.map(r => `${r.title}（${(r.meta || "").split(" · ").slice(0, 3).join(" · ")}）[${r.ref}]`);
-        const nExtra = worksR.filter(r => r.trust === "官网直采").length;
-        sentences.push(`检索到以下 ${worksR.length} 条相关著述题录：` + itemsTxt.join("；") + "。" + (nExtra ? "其中标「官网直采」的条目来自学者官网公开个人介绍页，程序抽取题录、未逐条人工审校语境，建议点开一手链接核对原句；" : "") + "431 条「待复核」题录未纳入检索。");
+      if (parts.length) return `${men}门下学生（${parts.length} 条入库关系）：` + parts.join("、") + "。";
+    } else if (!edgeItems.length && R.some(r => r.type === "work")) {
+      const worksR = R.filter(r => r.type === "work").slice(0, 4);
+      const lines = worksR.map(r => `${r.title}（${(r.meta || "").split(" · ").slice(0, 2).join(" · ")}）[${r.ref}]`);
+      const nExtra = worksR.filter(r => r.trust === "官网直采").length;
+      return lines.join("\n") + (nExtra ? "\n注：「官网直采」为程序抽取题录、未做人工语境审读，引用前请核对原句。" : "");
+    }
+    const out = [];
+    if (res.paths && res.paths.length && chainQuestions) {
+      const chain = res.paths[0].split(" → ");
+      out.push(`传承路径：${res.paths[0]}（${chain.length - 1} 跳）`);
+    }
+    const topEdgeScore = (edgeItems[0] && edgeItems[0].score) || 0;
+    const primary = R.filter(r => r.type !== "edge" || r.score >= topEdgeScore * 0.55 || r.pathEdge).slice(0, 3);
+    for (const r of primary) {
+      if (r.type === "edge") {
+        out.push(`${r.mentor} → ${r.student}（${r.rel}${r.year ? " · " + r.year : " · 年份未载"}）：${(r.quote.length > 85 ? r.quote.slice(0, 85) + "…" : r.quote)}[${r.ref}]`);
+      } else if (r.type === "work") {
+        out.push(`${r.title}：${(r.quote.length > 85 ? r.quote.slice(0, 85) + "…" : r.quote)}[${r.ref}]`);
       } else {
-        const topEdgeScore = (edgeItems[0] && edgeItems[0].score) || 0;
-        const primary = R.filter(r => r.type !== "edge" || r.score >= topEdgeScore * 0.55 || r.pathEdge).slice(0, 3);
-      for (const r of primary) {
-        if (r.type === "edge") {
-          const ch = r.channel ? `，传承载体为「${r.channel.slice(0, 60)}」` : "";
-          sentences.push(`${r.student}师从${r.mentor}（${r.rel}${r.year ? "·" + r.year : "·年份未载"}${ch}），相关记载：${r.quote}[${r.ref}]。`);
-        } else if (r.type === "work") {
-          sentences.push(r.trust === "官网直采" ? `官网著述题录 ${r.title}（${r.meta}）：官网原句「${r.quote}」[${r.ref}]。` : `著作记录：${r.quote}[${r.ref}]。`);
-
-        } else {
-          sentences.push(`学者简介（${r.title.split(" · ")[0]}）：${r.quote.slice(0, 110)}[${r.ref}]。`);
-        }
-        }
+        out.push(`${r.title.split(" · ")[0]}简介：${r.quote.slice(0, 80)}[${r.ref}]`);
       }
     }
-    let out = sentences.slice(0, 5).join(" ");
-    if (res.lowConfidence) out = "本次检索相关度偏低，以下仅为最接近的记录，请点开原文链接核对：" + out;
-    return out;
+    let text = out.join("\n");
+    if (res.lowConfidence) text = "相关度偏低，以下仅为最接近的记录，请核对原链接：\n" + text;
+    return text || "未检索到足够相关的记录。";
   }
 
   // 构造发给星火 RAG 的资料文本：严格对应 [1]–[K] 编号、附原文摘录与出处 URL，总长 ≤5600 字
