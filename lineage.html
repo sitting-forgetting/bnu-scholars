@@ -666,6 +666,76 @@
     .ctl .panel-bd { grid-template-columns: 1fr; }
     .ctl-acts { grid-template-columns: 1fr 1fr; }
   }
+
+  /* ---- 可溯源 RAG 证据问答面板（纸白底、印章红细线点缀） ---- */
+  #rag-mask { position: fixed; inset: 0; z-index: 120; background: rgba(32,28,22,.30); display: flex; align-items: center; justify-content: center; padding: 20px; }
+  #rag-mask[hidden] { display: none !important; }
+  .rag-panel { width: min(880px, 96vw); max-height: 90vh; display: flex; flex-direction: column; background: var(--paper); color: var(--ink); border: 1px solid var(--line-strong); border-radius: 5px; box-shadow: 0 18px 48px rgba(30,22,12,.22); overflow: hidden; }
+  .rag-hd { display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; padding: 15px 20px 12px; border-bottom: 2px solid var(--accent); background: var(--paper); }
+  .rag-hd h2 { margin: 0 0 4px; font-family: var(--f-serif); font-size: 19px; font-weight: 700; letter-spacing: 1px; color: var(--ink); }
+  .rag-hd p { margin: 0; font-family: var(--f-sans); font-size: 12px; color: var(--muted); line-height: 1.6; }
+  .rag-qbar { display: flex; gap: 8px; padding: 12px 20px 8px; }
+  .rag-qbar input { flex: 1; min-width: 0; padding: 9px 12px; border: 1px solid var(--line); border-radius: 3px; background: var(--paper); color: var(--ink); font-family: var(--f-sans); font-size: 14px; }
+  .rag-qbar input:focus { outline: none; border-color: var(--accent); box-shadow: 0 0 0 3px var(--accent-wash); }
+  .rag-qbar .mini-btn { padding: 8px 16px; font-size: 13px; }
+  .rag-chips { display: flex; flex-wrap: wrap; gap: 6px; padding: 0 20px 10px; align-items: center; }
+  .rag-chips .lab { font-family: var(--f-sans); font-size: 11.5px; color: var(--faint); margin-right: 2px; }
+  .rag-chip { font-family: var(--f-sans); font-size: 12px; padding: 4px 10px; border: 1px solid var(--line); background: var(--paper-2); color: var(--ink-2); border-radius: 14px; cursor: pointer; }
+  .rag-chip:hover { border-color: var(--accent); color: var(--accent); }
+  .rag-body { overflow-y: auto; padding: 0 20px 18px; }
+  .rag-ans-card { border: 1px solid var(--line); border-left: 3px solid var(--accent); border-radius: 3px; background: var(--paper); padding: 11px 14px 11px; }
+  .rag-ans-hd { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 7px; }
+  .rag-mode-badge { font-family: var(--f-sans); font-size: 11.5px; font-weight: 600; color: var(--accent-dark); background: var(--accent-wash); border: 1px solid var(--accent); border-radius: 2px; padding: 1px 7px; }
+  .rag-mode-badge.is-spark { color: var(--gold-deep); background: var(--gold-wash); border-color: #d8c39a; }
+  .rag-meta { font-family: var(--f-sans); font-size: 11px; color: var(--faint); }
+  .rag-ans-txt { font-family: var(--f-sans); font-size: 14px; line-height: 1.9; color: var(--ink); }
+  .rag-cite { display: inline-block; border: 0; background: none; padding: 0 1px; margin: 0 1px; color: var(--accent); font-family: var(--f-sans); font-size: 12px; font-weight: 700; cursor: pointer; vertical-align: baseline; }
+  .rag-cite:hover { text-decoration: underline; }
+  .rag-acts { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-top: 10px; padding-top: 8px; border-top: 1px dashed var(--line-soft); }
+  .rag-note { font-family: var(--f-sans); font-size: 11px; color: var(--faint); line-height: 1.5; flex: 1 1 260px; }
+  .rag-ev-hd { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 6px; margin: 14px 0 8px; font-family: var(--f-sans); font-size: 13px; font-weight: 600; color: var(--ink); }
+  .rag-ev-legend { font-size: 11px; font-weight: 400; color: var(--faint); }
+  .rag-ev-card { border: 1px solid var(--line); border-radius: 3px; background: var(--paper); padding: 10px 13px 10px; margin-bottom: 8px; transition: border-color .2s, box-shadow .2s; }
+  .rag-ev-card.flash { border-color: var(--accent); box-shadow: 0 0 0 3px var(--accent-wash); }
+  .rag-ev-top { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
+  .rag-num { font-family: var(--f-sans); font-size: 12.5px; font-weight: 700; color: var(--accent); }
+  .rag-ev-title { font-family: var(--f-serif); font-size: 14.5px; color: var(--ink); }
+  .rag-scope-bar { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; padding: 10px 20px 0; font-family: var(--f-sans); font-size: 12px; color: var(--muted); }
+  .rag-scope-bar .lab { font-size: 11.5px; color: var(--faint); }
+  .rag-scope-btn { border: 1px solid var(--line); background: var(--paper); color: var(--ink-2); border-radius: 2px; padding: 4px 10px; cursor: pointer; font-family: var(--f-sans); font-size: 12px; }
+  .rag-scope-btn.active { border-color: var(--accent); background: var(--accent-wash); color: var(--accent-dark); font-weight: 600; }
+  .rag-scope-note { font-size: 11px; color: var(--faint); }
+  body.dark .rag-badge.is-extra { color: #e2c688; background: rgba(216,195,154,.12); border-color: #6e5c36; }
+  .rag-badge { font-family: var(--f-sans); font-size: 11px; padding: 0 6px; border-radius: 2px; border: 1px solid var(--line); color: var(--muted); background: var(--paper-2); }
+  .rag-badge.is-memoir { color: #5c6b8a; background: #eef1f7; border-color: #ccd4e4; }
+  body.dark .rag-badge.is-memoir { color: #c9d2e6; background: #2a3040; border-color: #46506a; }
+  .rag-badge.is-extra { color: #8a6218; background: #faf3e3; border-color: #e3cfa3; }
+  .rag-badge.is-path { color: var(--accent-dark); border-color: var(--accent); background: var(--accent-wash); }
+  .rag-badge.is-graph { color: #2f6b52; border-color: #9ec9b8; background: rgba(47,107,82,.08); }
+  .rag-year { font-family: var(--f-sans); font-size: 11.5px; color: var(--muted); }
+  .rag-ev-meta { font-family: var(--f-sans); font-size: 11.5px; color: var(--muted); margin-top: 3px; }
+  .rag-quote { font-family: var(--f-serif); font-size: 13px; line-height: 1.8; color: var(--ink-2); background: var(--paper-2); border-radius: 2px; padding: 7px 10px; margin-top: 6px; }
+  .rag-ev-foot { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px; margin-top: 8px; }
+  .rag-sim { display: flex; align-items: center; gap: 8px; font-family: var(--f-sans); font-size: 11px; color: var(--faint); }
+  .rag-sim-bar { display: inline-block; width: 64px; height: 4px; background: var(--line-soft); border-radius: 2px; overflow: hidden; }
+  .rag-sim-bar i { display: block; height: 100%; background: var(--accent); }
+  .rag-ev-links { display: flex; align-items: center; gap: 12px; font-family: var(--f-sans); font-size: 12px; }
+  .rag-ev-links a { color: var(--accent); text-decoration: none; }
+  .rag-ev-links a:hover { text-decoration: underline; }
+  .rag-ev-links button { border: 0; background: none; color: var(--ink-2); cursor: pointer; font-family: var(--f-sans); font-size: 12px; padding: 0; }
+  .rag-ev-links button:hover { color: var(--accent); text-decoration: underline; }
+  .rag-lib-note { font-family: var(--f-sans); font-size: 11px; color: var(--faint); margin-top: 4px; }
+  .rag-foot-link { font-family: var(--f-sans); font-size: 11.5px; color: var(--muted); margin-top: 10px; text-align: right; }
+  .rag-foot-link a { color: var(--accent); text-decoration: none; }
+  .mini-btn.rag-entry { border-color: var(--accent); color: var(--accent-dark); }
+  .mini-btn.rag-entry:hover { background: var(--accent-wash); border-color: var(--accent); }
+  @media (max-width: 640px) {
+    #rag-mask { padding: 6px; align-items: stretch; }
+    .rag-panel { width: 100%; max-height: calc(100dvh - 12px); }
+    .rag-hd, .rag-body { padding-left: 12px; padding-right: 12px; }
+    .rag-qbar { padding-left: 12px; padding-right: 12px; }
+    .rag-chips { padding-left: 12px; padding-right: 12px; }
+  }
 </style>
 </head>
 <body class="app">
@@ -693,6 +763,7 @@
     </div>
     <div class="hud-acts">
       <button class="mini-btn primary" id="btn-path" title="任选两人，高亮最短师承链"><span class="btn-i">⇄</span> <span class="btn-t">查师承路径</span></button>
+      <button class="mini-btn rag-entry" id="btn-rag" title="可溯源智能问答（RAG）：向量检索相似证据片段，结合师承图谱扩展，逐条给出原文与出处" aria-expanded="false"><span class="btn-i">问</span> <span class="btn-t">证据问答</span></button>
       <button class="mini-btn" id="btn-zhanghuang" title="一键追 章太炎 → 黄侃 → 陆宗达 → 王宁，看每一代靠什么传下去"><span class="btn-i">章</span> <span class="btn-t">章黄一脉</span></button>
       <button class="mini-btn" id="btn-wenyixue" title="一键追 黄药眠 → 童庆炳 → 赵勇，看文艺学一脉如何用师承与博士点传下去"><span class="btn-i">文</span> <span class="btn-t">文艺学一脉</span></button>
       <button class="mini-btn" id="btn-struct" title="结构速览：学脉规模、兼师从的桥、库外导师"><span class="btn-i">▤</span> <span class="btn-t">结构</span></button>
@@ -876,13 +947,64 @@
   </div>
 </main>
 
+<!-- 可溯源 RAG 问答面板：向量嵌入检索 + 师承图谱扩展，答案逐条挂编号证据 -->
+<div id="rag-mask" hidden>
+  <section class="rag-panel" id="rag-panel" role="dialog" aria-modal="true" aria-labelledby="rag-title">
+    <header class="rag-hd">
+      <div>
+        <h2 id="rag-title">可溯源智能问答 · RAG</h2>
+        <p>128 维向量嵌入余弦检索 + 师承知识图谱扩展，召回相似证据片段并按置信度排序，回答逐条挂 [编号] 出处</p>
+      </div>
+      <button type="button" class="icon-btn" id="rag-close" aria-label="关闭证据问答">✕</button>
+    </header>
+    <div class="rag-scope-bar" id="rag-scope-bar">
+      <span class="lab">检索范围：</span>
+      <button type="button" class="rag-scope-btn active" data-scope="lineage" aria-pressed="true">师承与学术传承</button>
+      <button type="button" class="rag-scope-btn" data-scope="works" aria-pressed="false">论文著作（含官网直采）</button>
+      <span class="rag-scope-note" id="rag-scope-note">师承模式检索 525 块已核验语料，不受补充题录干扰</span>
+    </div>
+    <form class="rag-qbar" id="rag-form">
+      <input type="text" id="rag-q" placeholder="问师承方法、多代传承关系或证据边界，如：黄侃怎么教陆宗达？" autocomplete="off" aria-label="输入要检索的问题">
+      <button type="submit" class="mini-btn primary" id="rag-run">检索并回答</button>
+    </form>
+    <div class="rag-chips" id="rag-chips"><span class="lab">示例问题：</span><span id="rag-chip-list" style="display:contents">
+      <button type="button" class="rag-chip" data-q="黄药眠怎么批改童庆炳的作业？">黄药眠怎么批改童庆炳的作业？</button>
+      <button type="button" class="rag-chip" data-q="黄侃怎么教陆宗达？">黄侃怎么教陆宗达？</button>
+      <button type="button" class="rag-chip" data-q="章太炎的学问怎么传到王宁？">章太炎的学问怎么传到王宁？</button>
+      <button type="button" class="rag-chip" data-q="哪些师承关系是回忆转述的？">哪些师承关系是回忆转述的？</button></span>
+    </div>
+    <div class="rag-body">
+      <div class="rag-ans-card" id="rag-ans-card">
+        <div class="rag-ans-hd">
+          <span class="rag-mode-badge" id="rag-mode-badge">本地检索答案（未调用大模型）</span>
+          <span class="rag-meta" id="rag-meta">输入问题后按回车开始检索</span>
+        </div>
+        <div class="rag-ans-txt" id="rag-ans-txt">本问答只检索库内已核验的证据（273 条师承边、学者简介与 88 条已入库作品记录；431 条「待复核」题录不作回答依据）。可以先直接查看本地检索组合出的答案，也可以点击「用星火综合这些证据回答」让大模型基于同一批证据生成带编号引用的答案。</div>
+        <div class="rag-acts">
+          <button type="button" class="mini-btn primary" id="rag-spark" disabled>用星火综合这些证据回答 →</button>
+          <button type="button" class="mini-btn" id="rag-local-btn" hidden>切回本地检索答案</button>
+          <span class="rag-note" id="rag-note">证据原文与链接固定在下方，不随模型改写。星火模型不可用时本地检索答案照常可用。</span>
+        </div>
+      </div>
+      <div class="rag-ev-hd">
+        <span>检索证据片段 <span id="rag-ev-count"></span></span>
+        <span class="rag-ev-legend">向量相似度 = 128 维 LSA 余弦 ／ 词项 TF-IDF 余弦；「图」标表示由知识图谱路径或邻域召回</span>
+      </div>
+      <div class="rag-ev-list" id="rag-ev-list"></div>
+      <div class="rag-foot-link"><a href="data-sources.html" target="_blank" rel="noopener">数据许可、Closed Access 与证据分级说明 ↗</a>　<a href="build-guide.html" target="_blank" rel="noopener">RAG 构建与 AI 分工说明 ↗</a></div>
+    </div>
+  </section>
+</div>
+
+
 <script src="data/lineage.js?v=202612231419"></script>
 <script src="data/media.js?v=202612231419"></script>
 <script src="data/scholars.js?v=202612231419"></script>
 <script src="data/works.js"></script>
 <script src="js/common.js"></script>
 <script src="js/iflytek-config.js"></script>
-<script src="js/iflytek.js"></script>
+<script src="js/iflytek.js?v=20261224"></script>
+<script src="js/rag.js?v=20261224b"></script>
 <script>
 (function () {
   const data = window.LINEAGE_DATA;
@@ -2556,7 +2678,7 @@
     searchPop.classList.remove("hint-pop");
     const ans = qaAnswer(kw) || worksAnswer(kw);   // 先试问句：认出「谁·关系·限定」或作品库检索就出答案卡
     if (ans) {
-      searchPop.innerHTML = ans.html + (window.IFLY && IFLY.ready ? '<div class="qa-acts"><button type="button" class="qa-say" data-say="1" title="用讯飞语音把这段答案读出来">朗读</button></div>' : "");
+      searchPop.innerHTML = ans.html + '<div class="sp-ask"><button type="button" data-open-rag="' + esc(kw) + '">继续用 RAG 检索更多相关证据 →</button></div>' + (window.IFLY && IFLY.ready ? '<div class="qa-acts"><button type="button" class="qa-say" data-say="1" title="用讯飞语音把这段答案读出来">朗读</button></div>' : "");
       searchPop.classList.add("qa-pop");
       searchPop.style.display = "block";
       popHits = []; popIdx = -1; qaFirst = ans.first || null;
@@ -2577,6 +2699,9 @@
       </div>`;
     }).join("") || '<div class="sp-empty">无匹配（可试「王宁」，或拼音 wang / wn）</div>';
     // 本地模板认不出的问句：有讯飞配置时，给一个「问星火」的入口（资料仍取自本地世表）
+    if (/[?？]|谁|什么|哪|怎么|为什么|多少|几个|是否|有没有|吗|呢|代表|作|写|研究|传承|师承|方法/.test(kw)) {
+      searchPop.innerHTML += '<div class="sp-ask"><button type="button" data-open-rag="' + esc(kw) + '">用 RAG 检索证据回答（附原文出处）→</button></div>';
+    }
     if (window.IFLY && IFLY.sparkReady && /[?？]|谁|什么|哪|怎么|为什么|多少|几个|是否|有没有|吗|呢|代表作|著作|写过|研究什么|研究方向|是做什么|呢[?？]?$/.test(kw)) {
       searchPop.innerHTML += '<div class="sp-ask"><button type="button" id="sp-ask-btn">库里没答上？问星火 →</button></div>';
     }
@@ -3275,6 +3400,244 @@
     bar.hidden = false;
     document.getElementById("deep-bar-close").onclick = () => { bar.hidden = true; };
   }
+
+
+  /* ================= 可溯源 RAG 问答（向量嵌入检索 + 师承图谱扩展） ================= */
+  (function initRag() {
+    const mask = document.getElementById("rag-mask");
+    const qInput = document.getElementById("rag-q");
+    const form = document.getElementById("rag-form");
+    const ansTxt = document.getElementById("rag-ans-txt");
+    const modeBadge = document.getElementById("rag-mode-badge");
+    const metaEl = document.getElementById("rag-meta");
+    const sparkBtn = document.getElementById("rag-spark");
+    const localBtn = document.getElementById("rag-local-btn");
+    const noteEl = document.getElementById("rag-note");
+    const evList = document.getElementById("rag-ev-list");
+    const evCount = document.getElementById("rag-ev-count");
+    let searcherPromise = null, worksSearcherPromise = null, lastRes = null, lastQuery = "", localAnswer = "", sparkBusy = false, currentScope = "lineage";
+    const scopeBar = document.getElementById("rag-scope-bar");
+    const scopeNote = document.getElementById("rag-scope-note");
+    const chipList = document.getElementById("rag-chip-list");
+    const LINEAGE_CHIPS = [
+      ["黄药眠怎么批改童庆炳的作业？", "黄药眠怎么批改童庆炳的作业？"],
+      ["黄侃怎么教陆宗达？", "黄侃怎么教陆宗达？"],
+      ["章太炎的学问怎么传到王宁？", "章太炎的学问怎么传到王宁？"],
+      ["哪些师承关系是回忆转述的？", "哪些师承关系是回忆转述的？"]
+    ];
+    const WORKS_CHIPS = [
+      ["王宁写过哪些著作？", "王宁写过哪些著作？"],
+      ["王立军的论文著作有哪些？", "王立军的论文著作有哪些？"],
+      ["李小龙的古籍整理著作有哪些？", "李小龙的古籍整理著作有哪些？"],
+      ["张莉有哪些专著和论文？", "张莉有哪些专著和论文？"]
+    ];
+    function setScope(sc, rerun) {
+      currentScope = sc === "works" ? "works" : "lineage";
+      scopeBar.querySelectorAll(".rag-scope-btn").forEach(b => {
+        const on = b.getAttribute("data-scope") === currentScope;
+        b.classList.toggle("active", on);
+        b.setAttribute("aria-pressed", on ? "true" : "false");
+      });
+      scopeNote.textContent = currentScope === "works" ? "论文著作独立向量库（已入库作品 + 官网公开页直采题录，懒加载约 2MB）" : "师承模式检索 525 块已核验语料，不受补充题录干扰";
+      qInput.placeholder = currentScope === "works" ? "问某位学者的论文、专著或教材，如：王宁写过哪些著作？" : "问师承方法、多代传承关系或证据边界，如：黄侃怎么教陆宗达？";
+      chipList.innerHTML = (currentScope === "works" ? WORKS_CHIPS : LINEAGE_CHIPS).map(c => `<button type="button" class="rag-chip" data-q="${c[0]}">${c[1]}</button>`).join("");
+      if (rerun && lastQuery) runQuery(qInput.value || lastQuery);
+    }
+    function loadWorksRagIndex() {
+      if (!worksSearcherPromise) {
+        worksSearcherPromise = new Promise((resolve, reject) => {
+          function make() {
+            try { resolve(BNURag.createSearcher(window.RAG_WORKS_INDEX)); } catch (e) { reject(e); }
+          }
+          if (window.RAG_WORKS_INDEX) { make(); return; }
+          const sc = document.createElement("script");
+          sc.src = "data/rag_works_index.js?v=20261224b";
+          sc.onload = make;
+          sc.onerror = () => { worksSearcherPromise = null; reject(new Error("论文著作向量索引加载失败")); };
+          document.head.appendChild(sc);
+        });
+      }
+      return worksSearcherPromise;
+    }
+
+    function loadRagIndex() {
+      if (!searcherPromise) {
+        searcherPromise = new Promise((resolve, reject) => {
+          function make() {
+            try { resolve(BNURag.createSearcher(window.RAG_INDEX)); } catch (e) { reject(e); }
+          }
+          if (window.RAG_INDEX) { make(); return; }
+          const sc = document.createElement("script");
+          sc.src = "data/rag_index.js?v=20261224b";
+          sc.onload = make;
+          sc.onerror = () => { searcherPromise = null; reject(new Error("向量索引加载失败")); };
+          document.head.appendChild(sc);
+        });
+      }
+      return searcherPromise;
+    }
+
+    function renderCited(text) {
+      return esc(text).replace(/\[(\d{1,2})\]/g, '<button type="button" class="rag-cite" data-cite="$1" title="跳到第 $1 条证据">[$1]</button>');
+    }
+
+    function renderEvidence(res) {
+      evCount.textContent = `（共召回 ${res.returned} 条，检索 ${res.ms} ms）`;
+      evList.innerHTML = res.results.map(r => {
+        const jumpId = r.type === "edge" ? r.studentId : (r.nodeId || (r.entityIds && r.entityIds[0]) || "");
+        const badges = [];
+        if (r.rel) badges.push(`<span class="rag-badge">${esc(r.rel)}</span>`);
+        if (r.strength) badges.push(`<span class="rag-badge${r.strength === "回忆转述" ? " is-memoir" : ""}">${esc(r.strength)}</span>`);
+        if (r.trust) badges.push(`<span class="rag-badge${r.trust === "官网直采" ? " is-extra" : ""}">${esc(r.trust)}</span>`);
+        if (r.pathEdge) badges.push('<span class="rag-badge is-path">图谱路径</span>');
+        else if (r.viaGraph) badges.push('<span class="rag-badge is-graph">图谱扩展</span>');
+        const yearHtml = r.type === "edge" ? `<span class="rag-year">${r.year ? esc(r.year) + "年" : "年份未载"}</span>` : "";
+        const libNote = (window.BNU && BNU.isLibraryHome && BNU.isLibraryHome(r.url))
+          ? '<div class="rag-lib-note">注：此处仅使用公开题录书目信息；链接为学位论文库首页（需统一身份认证），不抓取受保护全文。</div>' : "";
+        return `<article class="rag-ev-card" id="rag-ev-${r.ref}">
+          <div class="rag-ev-top"><span class="rag-num">[${r.ref}]</span><b class="rag-ev-title">${esc(r.type === "edge" ? r.mentor + " → " + r.student : r.title)}</b>${badges.join("")}${yearHtml}</div>
+          <div class="rag-ev-meta">${esc(r.meta || "")}</div>
+          <div class="rag-quote">${esc(r.quote)}</div>
+          <div class="rag-ev-foot">
+            <div class="rag-sim"><span>LSA 余弦 ${Number(r.cosLsa).toFixed(2)} ／ 词项 ${Number(r.cosTfIdf).toFixed(2)}</span><span class="rag-sim-bar"><i style="width:${Math.max(3, Math.min(100, Math.round(Math.max(0, r.cosLsa) * 100)))}%"></i></span></div>
+            <div class="rag-ev-links">
+              ${r.url ? `<a href="${esc(r.url)}" target="_blank" rel="noopener">一手出处 ↗</a>` : ""}
+              ${jumpId && r.type === "edge" ? `<button type="button" data-rag-jump="${esc(jumpId)}">在世表核对这条边 →</button>` : (jumpId ? `<button type="button" data-rag-jump="${esc(jumpId)}">在世表查看这位学者 →</button>` : "")}
+            </div>
+          </div>${libNote}
+        </article>`;
+      }).join("");
+    }
+
+    function updateSparkBtn() {
+      const ready = !!(window.IFLY && IFLY.sparkReady);
+      sparkBtn.disabled = !lastRes || !lastRes.results.length || sparkBusy || !ready;
+      if (!lastRes) sparkBtn.textContent = "用星火综合这些证据回答 →";
+      else if (!ready) sparkBtn.textContent = "星火未配置（本地检索答案照常可用）";
+      else sparkBtn.textContent = sparkBusy ? "星火正在依据证据生成…" : "用星火综合这些证据回答 →";
+      if (ready && !sparkBusy) sparkBtn.classList.add("primary"); else sparkBtn.classList.remove("primary");
+    }
+
+    async function runQuery(raw) {
+      const q = String(raw || "").trim();
+      if (!q) { qInput.focus(); return; }
+      qInput.value = q;
+      metaEl.textContent = "正在计算问题向量并检索证据…";
+      try {
+        const s = currentScope === "works" ? await loadWorksRagIndex() : await loadRagIndex();
+        const res = s.search(q, { limit: 6 });
+        res.scope = currentScope;
+        lastRes = res; lastQuery = q; sparkBusy = false;
+        localAnswer = BNURag.composeLocalAnswer(q, res);
+        modeBadge.textContent = "本地检索答案（未调用大模型）";
+        modeBadge.classList.remove("is-spark");
+        const nG = res.results.filter(r => r.viaGraph).length;
+        metaEl.textContent = currentScope === "works" ? `论文著作语料 ${res.totalDocs} 块 · 召回 ${res.returned} 条 · 向量 ${res.dim} 维 · 检索耗时 ${res.ms} ms` : `语料 ${res.totalDocs} 块 · 召回 ${res.returned} 条（图谱路径/邻域 ${nG} 条） · 向量 ${res.dim} 维 · 检索耗时 ${res.ms} ms`;
+        ansTxt.innerHTML = renderCited(localAnswer);
+        renderEvidence(res);
+        localBtn.hidden = true;
+        noteEl.textContent = "本答案由本地检索直接抽取证据字段组合而成，未调用生成模型；可逐条对照下方编号原文。";
+        updateSparkBtn();
+      } catch (e) {
+        metaEl.textContent = "检索失败";
+        ansTxt.textContent = "向量索引加载或检索失败：" + ((e && e.message) || e);
+      }
+    }
+
+    function openPanel(prefill, autoRun) {
+      mask.hidden = false;
+      document.getElementById("btn-rag").setAttribute("aria-expanded", "true");
+      updateSparkBtn();
+      loadRagIndex().catch(() => {});
+      if (prefill) {
+        qInput.value = prefill;
+        if (autoRun) runQuery(prefill);
+      }
+      setTimeout(() => qInput.focus(), 30);
+    }
+    function closePanel() {
+      mask.hidden = true;
+      document.getElementById("btn-rag").setAttribute("aria-expanded", "false");
+    }
+
+    document.getElementById("btn-rag").addEventListener("click", () => { if (mask.hidden) openPanel("", false); else closePanel(); });
+    document.getElementById("rag-close").addEventListener("click", closePanel);
+    mask.addEventListener("mousedown", ev => { if (ev.target === mask) closePanel(); });
+    document.addEventListener("keydown", ev => { if (ev.key === "Escape" && !mask.hidden) closePanel(); });
+
+    scopeBar.addEventListener("click", ev => {
+      const b = ev.target.closest(".rag-scope-btn");
+      if (b) setScope(b.getAttribute("data-scope"), true);
+    });
+    form.addEventListener("submit", ev => { ev.preventDefault(); runQuery(qInput.value); });
+    document.getElementById("rag-chips").addEventListener("click", ev => {
+      const b = ev.target.closest("[data-q]");
+      if (b) runQuery(b.getAttribute("data-q"));
+    });
+
+    sparkBtn.addEventListener("click", async () => {
+      if (!lastRes || !lastRes.results.length || sparkBusy || !(window.IFLY && IFLY.sparkReady)) return;
+      sparkBusy = true; updateSparkBtn();
+      ansTxt.innerHTML = '<span style="color:var(--muted)">星火正在阅读本次召回的 ' + Math.min(6, lastRes.results.length) + ' 条编号证据并撰写带引用的回答…</span>';
+      try {
+        const ctx = BNURag.buildSparkContext(lastQuery, lastRes, { limit: 6 });
+        const ans = await IFLY.askSpark(lastQuery, ctx, "rag");
+        modeBadge.textContent = "星火 RAG 生成（基于本次检索证据）";
+        modeBadge.classList.add("is-spark");
+        ansTxt.innerHTML = renderCited(ans);
+        localBtn.hidden = false;
+        noteEl.textContent = "由讯飞星火依据本次检索到的编号证据生成，未经人工核对；若与下方编号原文冲突，以原文与一手来源链接为准。";
+      } catch (e) {
+        modeBadge.textContent = "本地检索答案（星火调用失败，已回退本地结果）";
+        modeBadge.classList.remove("is-spark");
+        ansTxt.innerHTML = renderCited(localAnswer);
+        noteEl.textContent = "星火暂时不可用（" + ((e && e.message) || e) + "）。本地检索答案不依赖网络，已为你保留。";
+      } finally {
+        sparkBusy = false; updateSparkBtn();
+      }
+    });
+    localBtn.addEventListener("click", () => {
+      modeBadge.textContent = "本地检索答案（未调用大模型）";
+      modeBadge.classList.remove("is-spark");
+      ansTxt.innerHTML = renderCited(localAnswer);
+      localBtn.hidden = true;
+      noteEl.textContent = "本答案由本地检索直接抽取证据字段组合而成，未调用生成模型。";
+    });
+
+    document.getElementById("rag-panel").addEventListener("click", ev => {
+      const cite = ev.target.closest(".rag-cite");
+      if (cite) {
+        const n = cite.getAttribute("data-cite");
+        const card = document.getElementById("rag-ev-" + n);
+        if (card) {
+          card.scrollIntoView({ behavior: "smooth", block: "nearest" });
+          card.classList.add("flash");
+          setTimeout(() => card.classList.remove("flash"), 1100);
+        }
+        return;
+      }
+      const jmp = ev.target.closest("[data-rag-jump]");
+      if (jmp) {
+        closePanel();
+        qaGo(jmp.getAttribute("data-rag-jump"));
+      }
+    });
+
+    // 主搜索框里的自然语言问句也可一键转入 RAG 检索证据
+    searchPop.addEventListener("click", ev => {
+      const b = ev.target.closest("[data-open-rag]");
+      if (b) { searchPop.style.display = "none"; openPanel(b.getAttribute("data-open-rag"), true); }
+    });
+
+    window.__rag = { open: openPanel, close: closePanel, run: runQuery, getLast: () => lastRes, isOpen: () => !mask.hidden, setScope, getScope: () => currentScope };
+
+    // 深链：lineage.html?rag=1 直接打开面板；&q=... 自动检索该问题
+    const params = new URLSearchParams(location.search);
+    if (params.get("scope") === "works") setScope("works", false);
+    if (params.get("rag")) {
+      openPanel(params.get("q") || "", !!params.get("q"));
+    }
+  })();
 
   window.__lineage = { data, X, Y, view, layout, effCard, expanded, fitView, fitHeight, relayout, toggleExpand, collapseAll, showNode, markSelected,
     getSelectedId: () => selectedId,

@@ -157,7 +157,7 @@
 
     /* ---- 星火大模型（OpenAI 兼容接口）----
      * question 为原话，context 为由本地世表检索出的资料片段。只让模型依据资料作答。 */
-    async askSpark(question, context) {
+    async askSpark(question, context, mode) {
       if (!CFG || !CFG.sparkRelay) throw new Error("未配置星火中转地址");
       // 星火网关不返回跨域头，浏览器不能直连；由本地 server/spark-relay.js 转发（同源或 localhost 均可）
       let r;
@@ -165,7 +165,7 @@
         r = await fetch(CFG.sparkRelay, {
           method: "POST",
           headers: { "Content-Type": "application/json" },
-          body: JSON.stringify({ question, context }),
+          body: JSON.stringify({ question, context, mode: mode || "" }),
         });
       } catch (e) {
         throw new Error("连不上星火中转，请稍后再试");

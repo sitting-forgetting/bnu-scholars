@@ -35,6 +35,8 @@
   }
   .reltype tr:last-child td { border-bottom: 0; }
   .reltype .sw { display: inline-block; width: 26px; height: 0; border-top-width: 1.5px; border-top-style: solid; margin-right: 8px; vertical-align: 3px; }
+  .reltype code { overflow-wrap: anywhere; word-break: break-word; }
+  @media (max-width: 760px) { .chart-box, .step { overflow-x: auto; } }
 </style>
 </head>
 <body>
@@ -190,8 +192,14 @@
         <td>tests/test_qa.js 共 23 项：逐条把答案里的数字与 site/data/lineage.js 现场比对；答案中的计数全部运行时计算，页面不存数字</td>
       </tr>
       <tr>
+        <td><strong>可溯源 RAG 智能问答（核心考核功能）</strong></td>
+        <td>离线脚本 <code>scripts/build_rag_index.js</code> 把 273 条师承边、164 块学者简介与 88 条「已入库」作品记录计算为 128 维 TF-IDF-LSA 向量与稀疏 TF-IDF 词项向量；用户提问时在浏览器本地计算问题向量，按余弦相似度召回最相近的证据片段，并由知识图谱补充多跳最短路径或 1 跳师承邻域；点击「用星火综合这些证据回答」时，把召回的 Top-6 编号证据原文、关系/年份/强度元数据与来源 URL 发给星火模型生成综合回答</td>
+        <td>整理者划定「只许索引已核验入库的边与已入库作品」，431 条「待复核」题录不进语料；本体关系类型与约束校验规则由人制定；回答中的师承判断由人最终确认</td>
+        <td>① 默认先给不调用模型的「本地检索答案」；② 星火答案固定标「星火 RAG 生成（基于本次检索证据）」，句末强制带 [编号] 引用（如 [1][2]），点击编号直接高亮下方原文证据卡；③ 所有证据卡附 LSA/词项相似度数值、一手外链与「在世表核对这条边」深链；④ 星火失败自动回退本地答案；⑤ 双范围向量库隔离（师承主库 525 块 / 论文著作专用库 1733 块）；<code>tests/test_rag.js</code> 28 项 + <code>tests/test_works_extra.js</code> 20 项自动化验收</td>
+      </tr>
+      <tr>
         <td>星火问答兜底（生成式）</td>
-        <td>本地规则与作品库都没答上、且句式像问句时，若已配置星火中转地址，搜索面板底部才出现「库里没答上？问星火 →」按钮；用户点击后，把本地抽出的上下文交给讯飞星火模型生成回答</td>
+        <td>主搜索框本地规则与作品库都没答上、且句式像问句时，若已配置星火中转地址，搜索面板底部另保留「库里没答上？问星火 →」快速兜底按钮（与上方 RAG 面板相互独立）；用户点击后，把本地抽出的上下文交给讯飞星火模型生成回答</td>
         <td>划定喂给模型的资料只取自本地（问句涉及人最多 6 位，每人师承边最多 16 条、方向、代表作前 10、经历前 6 条，外加全库规模，总长截断 3200 字），不让模型自由外查编故事</td>
         <td>答案固定带「星火生成」标签并注明「未经人工核对；确切的师承关系请以上方答案卡与详情页证据为准」；星火调用经本地 server/spark-relay.js 或线上 Cloudflare Worker（限 Origin 域名）中转，网页前端不存星火密钥</td>
       </tr>
@@ -229,6 +237,103 @@
     <p style="font-size:13.5px;line-height:1.9;margin:10px 0 0;color:var(--muted)">
       无法核实的内容，AI 不补、人工也不猜——这是「宁可留空，也不推断」在分工上的落实。
     </p>
+  </div>
+
+
+  <div class="chart-box" id="rag-method-box" style="margin-top:24px">
+    <h2>可溯源 RAG 的工程原理与取舍（对应向量嵌入、向量库与 GraphRAG 讲义）</h2>
+    <p class="chart-desc">
+      RAG（检索增强生成）的标准链路是：用户提问 → 问题向量化 → 从库中检索相似证据片段并按置信度排序 → 大模型依据证据生成答案并列出出处。
+      讲义强调「RAG 效果不好的核心原因通常是数据集不行」「元数据越丰富越容易匹配」。本库把这条链路完整实现在世表页面
+      <a href="lineage.html?rag=1">「证据问答」面板</a>（直达链接 <code>lineage.html?rag=1</code>，深链 <code>?rag=1&amp;q=问题</code> 可一键演示指定问题）。
+    </p>
+    <table class="reltype">
+      <tr><th style="width:125px">环节</th><th>本库实现与原理</th><th style="width:240px">为什么这样做（工程权衡）</th></tr>
+      <tr>
+        <td>语料与元数据</td>
+        <td>525 块证据语料：273 条师承边（含关系类型、年份、传承载体、证据强度、多条原文证据及其各自 URL）、164 块有实质研究方向的学者简介、88 条已入库作品</td>
+        <td>数据集质量决定 RAG 上限。只把「已入库」作品放进索引，431 条模型清洗但未复核的题录被明确排除，避免模型把未核实书目当成事实讲出去。</td>
+      </tr>
+      <tr>
+        <td>向量嵌入</td>
+        <td>中文二字词 + 领域同义词概念记号（如「拜师/拜门/师从/受业」折叠为同一概念）构成 TF-IDF 向量，离线经随机化截断奇异值分解（SVD）降维至 <strong>128 维</strong>；查询端用同一词表与投影矩阵算查询向量并做 L2 归一化</td>
+        <td>嵌入维度常见 128–4096，是表达能力与计算/加载成本的权衡，并非数学定律。选用纯前端可算的 128 维 LSA 向量：浏览器计算一个查询向量只需约 20 次乘加×128 维，无需下载几十 MB 神经模型，完全离线可用、重跑结果逐位一致。代价是对极长或跨语种抽象句的语义泛化不如大型预训练嵌入模型。</td>
+      </tr>
+      <tr>
+        <td>相似度检索</td>
+        <td>混合余弦相似度：0.62 × LSA 潜在语义向量余弦 + 0.38 × 稀疏 TF-IDF 词项向量余弦；再叠加人名实体链接命中加权与元数据条件（年份缺失、回忆转述档位、师生方向）修正</td>
+        <td>讲义指出余弦相似度适合文本语义搜索与文档相似度（欧氏距离偏图像与地理位置、点积偏推荐系统），故统一用余弦而不混用欧氏距离。混合稀疏项能兜住 LSA 对专名（人名、书名、年份数字）的潜在漂移。</td>
+      </tr>
+      <tr>
+        <td>图谱扩展（GraphRAG 思路）</td>
+        <td>向量检索擅长「找相似片段」，图检索擅长「跨文档关系」。当问题提到 ≥2 个人物实体时，在师承图上做 BFS 最短路径查找，把沿途师承边强制按链条顺序纳入证据；问单人的老师/学生时按关系方向在图上取直接邻接边</td>
+        <td>例如「章太炎的学问怎么传到王宁？」单靠向量片段很难一次召回完整三代链，图谱 BFS 能稳定给出「章太炎 → 黄侃 → 陆宗达 → 王宁」三跳证据。节点用唯一 ID 对齐，避免同名实体错连。</td>
+      </tr>
+      <tr>
+        <td>生成与溯源</td>
+        <td>双轨生成：① 本地抽取式答案直接把召回边的关系、年份、载体与最相关原句子串（句级 TF-IDF 选句）组合成带 [编号] 的答案，零外部请求；② 星火 RAG 把 Top-6 证据原文（每条 ≤500 字）与出处 URL 打包进上下文，要求逐句标 [编号]、证据不足直说、总长 ≤5800 字</td>
+        <td>既能在无网络、无密钥环境展示 RAG 检索证据能力，又能在配置星火时发挥大模型跨证据归纳能力。引用编号 [n] 与下方证据卡一一对应，点编号即高亮原文。</td>
+      </tr>
+      <tr>
+        <td>加载与体验约束</td>
+        <td><code>rag_index.js</code>（约 1MB，含压缩投影矩阵与元数据）采用<strong>懒加载</strong>：世表首次打开不下载，只有点开「证据问答」面板时才加载一次并常驻内存</td>
+        <td>讲义提醒模型或重资源加载慢会影响用户体验与评分——工程追求多约束下的最优解，而不是单一算法指标最大化。检索本身在实测中单次仅约 1–30ms。</td>
+      </tr>
+      <tr>
+        <td>GraphRAG 未做部分</td>
+        <td>暂未做图社区发现（Community Detection）与社区摘要</td>
+        <td>本库师承主图为 273 条边的中小型稀疏网络，社区算法容易把跨代大分支切碎成无意义小组；全局结构概览已由世表「结构速览」与章黄/文艺学两条叙事承担，如实声明而不堆砌伪概念。</td>
+      </tr>
+    </table>
+    <div class="warn" style="margin-top:12px">
+      <strong>一键复跑与测试：</strong>在项目根目录运行 <code>node scripts/build_rag_index.js</code> 即可从 <code>lineage.js</code>、<code>scholars.js</code>、<code>works.js</code>、<code>works_extra.js</code> 同时重新生成两套索引 <code>site/data/rag_index.js</code>（师承主库，约 2 秒）与 <code>site/data/rag_works_index.js</code>（论文著作库，约 6 秒），无需安装第三方依赖、无需下载模型；离线重算补充题录运行 <code>node scripts/build_works_extra.js</code>。回归测试运行 <code>node tests/test_rag.js</code>（28 项）与 <code>node tests/test_works_extra.js</code>（20 项）。
+      本地自建知识库若希望用大模型抽取新知识，务必遵循上文约束——先限定抽取字段、回原文核实关系并人工校对后再入图。
+    </div>
+  </div>
+
+  <div class="chart-box" id="works-extra-box" style="margin-top:24px">
+    <h2>按老师建议补充「学者论文著作」：采集方法、规模与诚实边界（2026-12-24）</h2>
+    <p class="chart-desc">
+      老师建议「搜集库里学者的相关论文著作补充进行」。我们**没有**去抓取知网论文全文或付费数据库，而是把库里学者**已经公开发表在高校官网个人介绍页上的代表作/论文列表**采集回来做成可溯源的补充题录层，并在世表 RAG 面板提供独立的「论文著作」检索范围（直达演示：<a href="lineage.html?rag=1&amp;scope=works&amp;q=%E7%8E%8B%E7%AB%8B%E5%86%9B%E5%86%99%E8%BF%87%E5%93%AA%E4%BA%9B%E8%91%97%E4%BD%9C%EF%BC%9F">lineage.html?rag=1&amp;scope=works&amp;q=王立军写过哪些著作？</a>）。
+    </p>
+    <table class="reltype">
+      <tr><th style="width:125px">环节</th><th>实际做法与真实规模</th><th style="width:260px">边界与诚信声明</th></tr>
+      <tr>
+        <td>目标与抓源</td>
+        <td>覆盖库内 <strong>205 位非外源学者</strong>。对 <code>scholars.js</code> 中 <code>source</code> 指向研究所列表页（<code>index.htm</code>）或旧链失效的学者，先解析研究所师资列表页自动匹配姓名对应的个人详情链接，再抓取其个人介绍页 HTML 正文（<code>&lt;div class="v_news_content"&gt;</code>，非标准容器回退至去导航正文）。最终成功取得并缓存 <strong>171 份</strong>个人教师介绍页纯文本。</td>
+        <td>只发普通公开 GET 请求（并发 5、间隔约 100ms），不登录、不绕过任何身份认证、不破解反爬；来源 URL 保留在每条记录的 <code>urls</code> 中。17 位学者官网页正文极短或为空（疑仅挂附件简历或未更新正文）及个别 404 链接未硬凑数据，已在采集日志中逐一列出原因。</td>
+      </tr>
+      <tr>
+        <td>题录抽取与清洗</td>
+        <td>离线抽取器 <code>scripts/build_works_extra.js</code> 做平衡书名号最外层《…》匹配（内层书名号转单书名号〈〉），结合前后语境识别角色（著/主编/参编/译/整理）与类型。规则降噪：排除常见期刊名（如《文学评论》《方言》）与转载出处书、未点校的古籍经典引书（如《论语》《说文》）、学生或本人早期学位论文题目、课题基金项目名、课程标准与规范文件、会议名称，以及非个人介绍页来源（新闻/访谈文章页文末参考文献、期刊论文详情页、百科词条、团队名单页）。与主库 <code>works.js</code> 按「作者姓名 + 规范化题名」去重。</td>
+        <td>HTML 实体循环解码（解决 <code>&amp;ldquo;</code> 二次编码残留），题名不增删字，<code>quote</code> 保留原文连续句子。姓名消歧直接继承该学者个人 URL 归属，并强制校验正文包含该学者姓名，跨站同名异人风险大幅降低。</td>
+      </tr>
+      <tr>
+        <td>补充规模</td>
+        <td>净增「官网直采」题录 <strong>1645 条</strong>（专著 837、论文 742、教材 35、译著 31；其中官网原文明确年份者 458 条，其余留空不推断），覆盖 <strong>90 位</strong>学者净增；为 <strong>41 位</strong>原先 <code>works.js</code> 零作品记录的学者首次补上著述。合并后，库内有作品/著述记录的作者由 <strong>104 位增至 145 位</strong>。主作品库原有 <strong>88 已入库 + 431 待复核 = 519 条</strong>原封不动。</td>
+        <td>以上是「官网公开页代表作/列表题录」，不等于学者全部论文全集（官网本身只列代表作，且各页详尽程度差异大——这种可见度差异本身就是一种来源偏差）。</td>
+      </tr>
+      <tr>
+        <td>三档作品状态标签</td>
+        <td>① <strong>已入库</strong>（88 条）：人工核验后入库；② <strong>待复核</strong>（431 条）：模型从简介抽取、未人工复核，<strong>不进任何 RAG 索引</strong>；③ <strong>官网直采</strong>（1645 条）：题名逐字摘自官方个人介绍页、作者归属由页面 URL 确定，但由程序规则抽取、<strong>未逐条人工审校语境</strong>，全部附上原句 <code>quote</code> 供核查。</td>
+        <td>「官网直采」高于纯大模型臆造（因为题名与出处 URL 客观存在），但低于人工逐条审读（例如把《文化研究导论》归专著还是译著、某书是独著还是参编章节，机器只凭语境词判断，仍可能有个别归类偏差，所以证据卡明确带「官网直采」标签并提示核对原句）。</td>
+      </tr>
+      <tr>
+        <td>双索引隔离设计</td>
+        <td>构建两套独立向量索引：① 师承主索引 <code>rag_index.js</code> 仍为 <strong>525 块</strong>（273 师承边 + 164 简介 + 88 已入库作品），<strong>不含任何一条官网直采题录</strong>；② 论文著作专用索引 <code>rag_works_index.js</code> 为 <strong>1733 块</strong>（88 已入库 + 1645 官网直采），128 维 LSA 与词表（2600 词）独立建模，外加译著/论文/教材元数据加权。面板切换「师承与学术传承 / 论文著作」时才按需懒加载对应索引。</td>
+        <td>若把 1645 条题录直接混进 525 块师承向量库，问「黄侃怎么教陆宗达」时向量空间会被大批书名挤偏。物理分离向量空间比事后调权重更彻底：师承问答精度不受补充库影响（<code>test_rag.js</code> 28 项原样全过），问著作时又能完整检索 1733 块题录。</td>
+      </tr>
+      <tr>
+        <td>Closed Access 合规</td>
+        <td>只采集公开 HTML 教师个人介绍页上的题录与短句摘录；学位论文库首页链接（需统一身份认证）在证据卡中仍提示「仅使用公开题录书目信息，不抓取受保护全文」。</td>
+        <td>明确不抓：知网付费/机构授权全文 PDF、学位论文库统一身份认证后的全文、受版权保护的电子书正文；也不安装需要 OAuth 授权的付费文献下载插件来批量下载正文。公开题录的引用为学术综述与索引目的，单条摘录以必要短句为限。</td>
+      </tr>
+      <tr>
+        <td>数据与脚本落盘</td>
+        <td>脚本：<code>scripts/fetch_scholar_works.js</code>（联网补抓未缓存 URL）→ 调用离线构建器 <code>scripts/build_works_extra.js</code>（纯本地缓存秒级重建）。产物：<code>site/data/works_extra.js</code>、<code>数据/论文著作官网补充_20261224.json</code>、采集日志 <code>数据/论文著作官网补充采集日志.txt</code>、正文缓存与 URL 映射 JSON。</td>
+        <td>离线复跑不需要联网：解压源码后只要有 <code>site/data/works_extra.js</code>，直接运行 <code>node scripts/build_rag_index.js</code> 即可确定性重建 1733 块著作索引；若带上了缓存 JSON，还可离线重算 <code>works_extra.js</code>。</td>
+      </tr>
+    </table>
   </div>
 
   <div class="chart-box" style="margin-top:24px">
