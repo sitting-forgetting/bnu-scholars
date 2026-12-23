@@ -1,6 +1,6 @@
 /* 由 scripts/build_data.py 自动生成，请勿手改；更新数据请改 Excel 后重新运行脚本 */
 window.BNU_DATA = {
- "generatedAt": "2026-12-09",
+ "generatedAt": "2026-12-23",
  "scholars": [
   {
    "id": "bnu-001",
