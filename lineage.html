@@ -3512,7 +3512,7 @@
           <div class="rag-ev-foot">
             <div class="rag-ev-links">
               ${r.url ? `<a href="${esc(r.url)}" target="_blank" rel="noopener">一手出处 ↗</a>` : ""}
-              ${jumpId && r.type === "edge" ? `<button type="button" data-rag-jump="${esc(jumpId)}">在世表核对</button>` : (jumpId ? `<button type="button" data-rag-jump="${esc(jumpId)}">查看学者</button>` : "")}
+              ${jumpId && r.type === "edge" ? `<button type="button" data-rag-jump="${esc(jumpId)}">在世表核对</button>` : (jumpId ? `<button type="button" data-rag-jump="${esc(jumpId)}">查看这位学者</button>` : "")}
             </div>
           </div>${libNote}
         </article>`;
